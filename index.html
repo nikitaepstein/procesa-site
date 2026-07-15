@@ -62,6 +62,7 @@
 
   <!-- HERO -->
   <section class="hero">
+    <div class="hero__grid" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
         <p class="eyebrow reveal" data-seq="1">DI SPRENDIMAI GAMYBOS ĮMONĖMS</p>
@@ -76,7 +77,7 @@
         </p>
         <div class="hero-cta reveal" data-seq="6">
           <a href="#kontaktai" class="btn btn--primary btn--lg">Susitarti dėl pokalbio</a>
-          <a href="#parama" class="btn btn--ghost btn--lg">Apie ES paramą →</a>
+          <a href="#parama" class="btn btn--ghost btn--lg">Apie ES paramą <span class="btn__arrow">→</span></a>
         </div>
       </div>
 
@@ -86,6 +87,7 @@
           <span class="data-plate__bolt data-plate__bolt--tr" aria-hidden="true"></span>
           <span class="data-plate__bolt data-plate__bolt--bl" aria-hidden="true"></span>
           <span class="data-plate__bolt data-plate__bolt--br" aria-hidden="true"></span>
+          <span class="data-plate__sheen" aria-hidden="true"></span>
 
           <div class="data-plate__header">
             <span class="data-plate__kicker">ES PARAMA</span>
@@ -131,15 +133,15 @@
   <section class="fact-strip reveal-on-scroll">
     <div class="wrap fact-strip__inner">
       <div class="fact">
-        <span class="fact__num">2–4 sav.</span>
+        <span class="fact__num"><span class="counter" data-to="2">2</span>–<span class="counter" data-to="4">4</span> sav.</span>
         <span class="fact__label">nuo pokalbio iki veikiančio sprendimo</span>
       </div>
       <div class="fact">
-        <span class="fact__num">3–5 mėn.</span>
+        <span class="fact__num"><span class="counter" data-to="3">3</span>–<span class="counter" data-to="5">5</span> mėn.</span>
         <span class="fact__label">tipinis sprendimo atsipirkimas</span>
       </div>
       <div class="fact">
-        <span class="fact__num fact__num--accent">iki 70 000 €</span>
+        <span class="fact__num fact__num--accent">iki <span class="counter" data-to="70000" data-step="1000">70 000</span> €</span>
         <span class="fact__label">ES parama gamybos MVĮ nuo 2027 m. sausio</span>
       </div>
     </div>
@@ -205,18 +207,18 @@
       </div>
 
       <div class="parama-grid">
-        <div class="timeline reveal-on-scroll">
-          <div class="timeline__item">
+        <div class="timeline">
+          <div class="timeline__item reveal-on-scroll">
             <span class="timeline__date">DABAR — 2026 RUDUO</span>
             <h3>Procesų įvertinimas ir pasiruošimas</h3>
             <p>Peržiūrime Jūsų procesus, įvertiname atitikimą kriterijams ir suplanuojame projektą. Mažesnius sprendimus, kurie atsiperka patys, galima diegti jau dabar.</p>
           </div>
-          <div class="timeline__item">
+          <div class="timeline__item reveal-on-scroll">
             <span class="timeline__date">2026 RUDUO</span>
             <h3>Skelbiamos galutinės sąlygos</h3>
             <p>Paskelbus kvietimo aprašą, patiksliname paraišką pagal galutinius kriterijus — kol kiti tik pradeda skaityti.</p>
           </div>
-          <div class="timeline__item timeline__item--accent">
+          <div class="timeline__item timeline__item--accent reveal-on-scroll">
             <span class="timeline__date">2027-01-29</span>
             <h3>Paraiškų priėmimas</h3>
             <p>Jūsų dokumentai pateikiami pirmosiomis kvietimo dienomis. Atranka konkursinė — pasiruošimas iš anksto yra realus pranašumas.</p>
@@ -226,11 +228,11 @@
         <div class="criteria reveal-on-scroll">
           <h3 class="criteria__title">Pagrindiniai kriterijai gavėjams<sup>1</sup></h3>
           <ul class="criteria__list">
-            <li><span class="criteria__check" aria-hidden="true">✓</span>Gamybos įmonė (apdirbamoji gamyba — EVRK C sekcija)</li>
-            <li><span class="criteria__check" aria-hidden="true">✓</span>Veikia ne trumpiau kaip 2 metus</li>
-            <li><span class="criteria__check" aria-hidden="true">✓</span>Metinės pajamos ne mažesnės kaip 145 000 €</li>
-            <li><span class="criteria__check" aria-hidden="true">✓</span>MVĮ statusas (iki 250 darbuotojų)</li>
-            <li><span class="criteria__check" aria-hidden="true">✓</span>Be skolų VMI ir Sodrai</li>
+            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span>Gamybos įmonė (apdirbamoji gamyba — EVRK C sekcija)</li>
+            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span>Veikia ne trumpiau kaip 2 metus</li>
+            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span>Metinės pajamos ne mažesnės kaip 145 000 €</li>
+            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span>MVĮ statusas (iki 250 darbuotojų)</li>
+            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span>Be skolų VMI ir Sodrai</li>
           </ul>
           <p class="criteria__footnote">
             <sup>1</sup> Pagal ankstesnio analogiško kvietimo (Nr. 02-126-K) sąlygas. Galutiniai 2027 m. kvietimo kriterijai bus paskelbti 2026 m. rudenį. Nemokamai patikriname, ar Jūsų įmonė atitinka.
