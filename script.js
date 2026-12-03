@@ -8,346 +8,470 @@
      ========================================================= */
   var translations = {
     lt: {
-      'meta.title': 'Procesa — DI sprendimai gamybos įmonėms | ES parama iki 70 000 €',
-      'meta.description': 'Diegiame dirbtinio intelekto sprendimus gamybos įmonėms — užklausų apdorojimas, sąmatos, dokumentai. Padedame pasiruošti ES paramai iki 70 000 € nuo 2027 m.',
-      'a11y.skip': 'Praleisti į turinį',
-      'nav.paslaugos': 'Paslaugos',
-      'nav.skaiciuokle': 'Skaičiuoklė',
-      'nav.parama': 'ES parama',
-      'nav.kainos': 'Kainos',
-      'nav.kontaktai': 'Kontaktai',
-      'nav.cta': 'Nemokamas įvertinimas',
-      'hero.eyebrow': 'DI SPRENDIMAI GAMYBOS IR PREKYBOS ĮMONĖMS',
-      'hero.h1_1': 'Automatizuojame procesus,',
-      'hero.h1_2': 'kurie kasdien valgo Jūsų',
-      'hero.h1_3': 'komandos laiką',
-      'hero.lead': 'Užklausų apdorojimas, pasiūlymų ruošimas, dokumentų paketai — diegiame dirbtinio intelekto sprendimus, kurie atsiperka per kelis mėnesius. Ir padedame pasiruošti ES paramai iki 70 000 €.',
-      'hero.cta1': 'Susitarti dėl pokalbio',
-      'hero.cta2': 'Apie ES paramą',
-      'hero.calc.kicker': 'SKAIČIUOKLĖ',
-      'hero.calc.question': 'Kiek kainuotų automatizavimas jūsų įmonei?',
-      'hero.calc.pricelabel': 'Orientacinė kaina',
-      'hero.calc.cta': 'Tikslus paskaičiavimas',
-      'facts.unit1': 'sav.',
-      'facts.label1': 'nuo pokalbio iki veikiančio sprendimo',
-      'facts.unit2': 'mėn.',
-      'facts.label2': 'tipinis sprendimo atsipirkimas',
-      'facts.upto': 'iki',
-      'facts.label3': 'ES parama gamybos MVĮ nuo 2027 m. sausio',
-      'honesty.title': 'Ar jums tikrai reikia DI?',
-      'honesty.body': 'Ne kiekvienam verslui automatizavimas apsimoka — ir mes tai pasakome atvirai. Jei gaunate mažiau nei 30–50 užklausų per mėnesį, o rutininiai darbai atima mažiau nei valandą per dieną — DI sprendimas jums greičiausiai bus brangi dekoracija, ir mes taip ir pasakysime per pirmą pokalbį. Bet jei jūsų žmonės kasdien perrašinėja duomenis iš laiškų, ruošia pasiūlymus ranka ar atsakinėja į tuos pačius klausimus — skaičiuokite toliau.',
-      'services.tag': 'PASLAUGOS',
-      'services.title': 'Ką automatizuojame.',
-      'services.lead': 'Ne abstraktus „dirbtinis intelektas“, o konkretūs procesai, kuriuos Jūsų žmonės šiandien daro rankomis.',
-      'services.s1.cat': 'PARDAVIMAI',
-      'services.s1.title': 'Užklausų apdorojimas',
-      'services.s1.body': 'DI asistentas perskaito gaunamas užklausas — el. paštu ar iš svetainės, bet kokia kalba — atpažįsta pozicijas, kiekius ir specifikacijas, ir perduoda struktūruotus duomenis Jūsų komandai.',
-      'services.s1.metriclabel': 'Atsakymo laikas:',
-      'services.s1.metric': 'nuo dienų iki minučių',
-      'services.s2.cat': 'SĄMATOS',
-      'services.s2.title': 'Pasiūlymų ir sąmatų ruošimas',
-      'services.s2.body': 'Individualūs užsakymai reikalauja individualių skaičiavimų. DI įrankis pagal užklausą parengia pasiūlymo juodraštį pagal Jūsų kainodarą — vadybininkas ar inžinierius tik peržiūri ir išsiunčia.',
-      'services.s3.cat': 'DOKUMENTAI',
-      'services.s3.title': 'Dokumentų paketai užsakymams',
-      'services.s3.body': 'Sąskaitos, važtaraščiai, kokybės deklaracijos, eksporto dokumentai — generuojami automatiškai iš užsakymo duomenų, be perrašinėjimo ranka.',
-      'services.s4.cat': 'APTARNAVIMAS',
-      'services.s4.title': 'Klientų klausimai 24/7',
-      'services.s4.body': 'Pasikartojantys klausimai — likučiai, terminai, priežiūra, garantija — atsakomi automatiškai lietuvių ir anglų kalbomis. Sudėtingesni perduodami žmogui su visu kontekstu.',
-      'calc.tag': 'SKAIČIUOKLĖ',
-      'calc.title': 'Kiek kainuotų jūsų sprendimas?',
-      'calc.lead': 'Pasirinkite, kas aktualu — kaina ir terminas persiskaičiuoja gyvai. Tai orientacinis įvertinimas, tikslų gausite po nemokamo pokalbio.',
-      'calc.step1.title': 'Ką norite automatizuoti?',
-      'calc.step1.hint': '(galima kelis)',
-      'calc.opt.uzklausos.title': 'Užklausų apdorojimas',
-      'calc.opt.pasiulymai.title': 'Pasiūlymų ir sąmatų ruošimas',
-      'calc.opt.dokumentai.title': 'Dokumentų generavimas',
-      'calc.opt.asistentas.title': 'Klientų aptarnavimo asistentas 24/7',
-      'calc.step2.title': 'Priedai',
-      'calc.addon.kalbos.title': 'Kelios kalbos',
-      'calc.addon.integracija.title': 'Integracija su ERP / esama sistema',
-      'calc.addon.mokymai.title': 'Komandos mokymai',
-      'calc.step3.title': 'Mėnesinė priežiūra',
-      'calc.step3.hint': 'Įeina: sprendimo stebėjimas, atnaujinimai ir mėnesio ataskaita, kiek valandų sutaupyta.',
-      'calc.result.total': 'Viso (vienkartinis diegimas)',
-      'calc.result.from': 'nuo',
-      'calc.result.weeks': 'Terminas',
-      'calc.result.maintenance': 'Mėnesinė priežiūra',
-      'calc.result.empty': 'Pasirinkite bent vieną procesą',
-      'calc.parama.question': 'Ar jūsų įmonė gamybinė (EVRK C), veikia 2+ metus, o pajamos viršija 145 000 €?',
-      'calc.parama.eligible': 'Jūsų projektas gali atitikti ES paramą (kvietimas 02-132-K, 2027 m. sausis). Kompleksiniams projektams nuo ~21 000 € parama gali dengti dalį investicijos. Galutinis finansavimo intensyvumas bus paskelbtas 2026 m. rudenį — nemokamai patikriname jūsų atitikimą.',
-      'calc.parama.smaller': 'Mažesni sprendimai diegiami be paramos — jie atsiperka patys per 3–5 mėn.',
-      'calc.cta': 'Gauti tikslų pasiūlymą',
-      'calc.disclaimer': 'Kainos orientacinės. Tiksli — po nemokamo pokalbio, atsakome per 24 val.',
-      'calc.mail.subject': 'Pasiūlymo užklausa iš skaičiuoklės',
-      'calc.mail.processes': 'Pasirinkti procesai',
-      'calc.mail.addons': 'Priedai',
-      'calc.mail.none': 'nepasirinkta',
-      'calc.mail.maintenance': 'Mėnesinė priežiūra',
-      'calc.mail.price': 'Orientacinė kaina',
-      'calc.mail.weeks': 'Terminas',
-      'calc.mail.parama': 'Domina ES parama',
-      'parama.tag': 'ES PARAMA',
-      'parama.title': 'ES parama: valstybė dengia dalį diegimo',
-      'parama.lead': '2027 m. sausį atsidaro kvietimas „Dirbtinio intelekto sprendimų diegimas“ gamybos įmonėms. Mes sekame sąlygas, ruošiame paraiškas ir diegiame pačius sprendimus — visas procesas vienose rankose.',
-      'parama.t1.date': 'DABAR — 2026 RUDUO',
-      'parama.t1.title': 'Procesų įvertinimas ir pasiruošimas',
-      'parama.t1.body': 'Peržiūrime Jūsų procesus, įvertiname atitikimą kriterijams ir suplanuojame projektą. Mažesnius sprendimus, kurie atsiperka patys, galima diegti jau dabar.',
-      'parama.t2.date': '2026 RUDUO',
-      'parama.t2.title': 'Skelbiamos galutinės sąlygos',
-      'parama.t2.body': 'Paskelbus kvietimo aprašą, patiksliname paraišką pagal galutinius kriterijus — kol kiti tik pradeda skaityti.',
-      'parama.t3.date': '2027-01-29',
-      'parama.t3.title': 'Paraiškų priėmimas',
-      'parama.t3.body': 'Jūsų dokumentai pateikiami pirmosiomis kvietimo dienomis. Atranka konkursinė — pasiruošimas iš anksto yra realus pranašumas.',
-      'parama.criteria.title': 'Pagrindiniai kriterijai gavėjams',
-      'parama.criteria.c1': 'Gamybos įmonė (apdirbamoji gamyba — EVRK C sekcija)',
-      'parama.criteria.c2': 'Veikia ne trumpiau kaip 2 metus',
-      'parama.criteria.c3': 'Metinės pajamos ne mažesnės kaip 145 000 €',
-      'parama.criteria.c4': 'MVĮ statusas (iki 250 darbuotojų)',
-      'parama.criteria.c5': 'Be skolų VMI ir Sodrai',
-      'parama.criteria.footnote': 'Pagal ankstesnio analogiško kvietimo (Nr. 02-126-K) sąlygas. Galutiniai 2027 m. kvietimo kriterijai bus paskelbti 2026 m. rudenį. Nemokamai patikriname, ar Jūsų įmonė atitinka.',
-      'pricing.tag': 'KAINOS',
-      'pricing.title': 'Aiškios kainos, be paslėptų mokesčių.',
-      'pricing.p1.name': 'Vienas procesas',
-      'pricing.p1.f1': '1 konkretus procesas',
-      'pricing.p1.f2': 'Lietuvių k. optimizacija',
-      'pricing.p1.f3': '2–3 sav. diegimas',
-      'pricing.p1.f4': 'Mokymai komandai',
-      'pricing.p2.name': 'DI asistentas',
-      'pricing.p2.f1': 'Apmokytas ant jūsų duomenų',
-      'pricing.p2.f2': 'Lietuvių ir anglų kalbomis',
-      'pricing.p2.f3': 'Integracija į svetainę ar el. paštą',
-      'pricing.p2.f4': '3–5 sav. diegimas',
-      'pricing.badge': 'ES parama',
-      'pricing.p3.name': 'Kompleksinė skaitmenizacija',
-      'pricing.p3.f1': 'Keli procesai ir integracijos',
-      'pricing.p3.f2': 'Tinka ES paramai — Jūsų dalis gali būti nuo ~50 %',
-      'pricing.p3.f3': '8–12 sav. diegimas',
-      'pricing.footnote': '+ mėnesinė priežiūra 200–400 €/mėn. Jokių paslėptų mokesčių.',
-      'process.tag': 'PROCESAS',
-      'process.title': 'Kaip dirbame.',
-      'process.lead': 'Trys žingsniai nuo pirmo pokalbio iki veikiančio sprendimo. Pradžia Jums nekainuoja nieko.',
-      'process.p1.title': 'Pokalbis',
-      'process.p1.body': 'Atvažiuojame pas Jus arba susiskambiname. Išsiaiškiname, kaip šiandien vyksta procesai ir kur dingsta daugiausiai laiko.',
-      'process.p1.meta': '30 min · nemokamai',
-      'process.p2.title': 'Įvertinimas su skaičiais',
-      'process.p2.body': 'Parengiame konkretų įvertinimą: kiek valandų ir eurų per mėnesį galima susigrąžinti, ką siūlome automatizuoti pirmiausia ir ar tinkate ES paramai.',
-      'process.p2.meta': '3–5 d. · nemokamai',
-      'process.p3.title': 'Diegimas ir priežiūra',
-      'process.p3.body': 'Sprendimą diegiame neliečiant Jūsų esamų sistemų, apmokome komandą ir toliau prižiūrime. Galutinį žodį visada turi Jūsų žmogus.',
-      'process.p3.meta': '2–4 sav.',
-      'why.tag': 'KODĖL MES',
-      'why.title': 'Kodėl mes.',
-      'why.c1.title': 'Gamyba — mūsų fokusas',
-      'why.c1.body': 'Dirbame ne „su visais“, o su gamybos ir didmenos įmonėmis: sąmatos, užsakymai, eksporto dokumentai — suprantame šiuos procesus iš vidaus.',
-      'why.c2.title': 'Parama ir diegimas vienose rankose',
-      'why.c2.body': 'Nesame nei „tik konsultantai“, nei „tik programuotojai“. Įvertiname, parengiame paraišką ir įdiegiame sprendimą — be tarpininkų grandinės.',
-      'why.c3.title': 'Fiksuotos kainos, aiškus atsipirkimas',
-      'why.c3.body': 'Prieš pradedant darbus žinote tikslią kainą ir numatomą sutaupymą. Sprendimai nuo 1 500 €. Prieš pradedant — aiški investicijos grąža skaičiais.',
-      'why.c4.title': 'Dirbame lietuviškai, atvažiuojame patys',
-      'why.c4.body': 'Susitinkame Jūsų gamykloje — Jonavoje, Marijampolėje ar Varėnoje. Kalbame lietuvių, anglų ir rusų kalbomis.',
-      'team.tag': 'KAS MES',
-      'team.title': 'Kas mes.',
-      'team.intro': 'Esame dviejų žmonių komanda — procesai ir technologijos vienose rankose. Dirbame be tarpininkų: tie patys žmonės, kurie įvertina Jūsų procesus, paruošia paraišką ir įdiegia sprendimą.',
-      'team.a.title': 'Procesai ir ES parama',
-      'team.a.body': 'Finansų ir verslo procesų specialistas. Analizuoja įmonių procesus, rengia paraiškas ES paramai, veda projektus nuo pirmo pokalbio iki rezultato. Kalba lietuvių, anglų ir rusų kalbomis.',
-      'team.b.title': 'Technologijos ir diegimas',
-      'team.b.body': 'DI sprendimų inžinierius. Kuria ir diegia automatizavimo sprendimus, integruoja juos į įmonės darbo eigą ir prižiūri po paleidimo.',
-      'faq.tag': 'D.U.K.',
-      'faq.title': 'Dažniausiai užduodami klausimai.',
-      'faq.q1.q': 'Kiek kainuoja DI sprendimas?',
-      'faq.q1.a': 'Vieno proceso automatizavimas — nuo 1 500 €. DI asistentas — nuo 2 500 €. Kompleksinė skaitmenizacija — nuo 15 000 €, jai gali būti taikoma ES parama. Prie projekto prisideda mėnesinė priežiūra 200–400 €. Tiksli kaina — po nemokamo pokalbio.',
-      'faq.q2.q': 'Ar DI supranta lietuviškai?',
-      'faq.q2.a': 'Taip. Šiuolaikiniai modeliai puikiai supranta ir rašo lietuviškai. Visus sprendimus papildomai optimizuojame lietuvių kalbai ir jūsų srities terminologijai.',
-      'faq.q3.q': 'Kas yra ES parama ir ar mano įmonė tinka?',
-      'faq.q3.a': '2027 m. sausį planuojamas kvietimas „DI sprendimų diegimas“ (Nr. 02-132-K): iki 70 000 € gamybos MVĮ. Pagrindiniai kriterijai pagal ankstesnį kvietimą: gamybos veikla, 2+ metai, pajamos nuo 145 000 €. Nemokamai patikriname jūsų atitikimą — galutinės sąlygos bus paskelbtos rudenį.',
-      'faq.q4.q': 'Ar reikės keisti mūsų esamas sistemas?',
-      'faq.q4.a': 'Ne. Sprendimai diegiami šalia esamų sistemų ir jungiasi prie jų — nieko perrašinėti nereikia.',
-      'faq.q5.q': 'Kiek trunka diegimas?',
-      'faq.q5.a': 'Vienas procesas — 2–3 savaitės. Asistentas — 3–5 savaitės. Kompleksiniai projektai — 8–12 savaičių.',
-      'faq.q6.q': 'Ar DI pakeis mūsų darbuotojus?',
-      'faq.q6.a': 'Ne — jis perima rutiną: duomenų suvedimą, juodraščius, tipinius atsakymus. Galutinį žodį visada turi jūsų žmogus. Darbuotojai gauna laiko darbams, kurie kuria vertę.',
-      'faq.q7.q': 'Kas prižiūri sprendimą po paleidimo?',
-      'faq.q7.a': 'Mes. Mėnesinė priežiūra apima stebėjimą, atnaujinimus ir patobulinimus pagal realų naudojimą + mėnesio ataskaitą, kiek valandų sutaupyta.',
-      'contact.title': 'Pradėkime nuo pusvalandžio pokalbio',
-      'contact.body': 'Papasakosite, kaip vyksta Jūsų procesai — mes parodysime, ką galima automatizuoti ir kiek tai sutaupytų. Jokių įsipareigojimų. Jei matysime prasmę — iki sausio paruošime ir paraišką ES paramai.',
-      'contact.phone_label': 'Telefonas',
-      'contact.email_label': 'El. paštas',
-      'contact.hours_label': 'Darbo laikas',
-      'contact.hours_value': 'I–V 8:00–18:00',
-      'contact.region_label': 'Regionas',
-      'contact.region_value': 'Visa Lietuva — atvažiuojame patys',
-      'footer.tagline': 'DI sprendimai ir ES paramos konsultacijos'
+      'meta.title': "Procesaa — DI automatizavimas gamybos ir didmeninės prekybos įmonėms",
+      'meta.description': "Automatizuojame rankinį darbą gamybos ir didmeninės prekybos įmonėse: užsakymai iš el. pašto, pasiūlymai, dokumentai, klientų klausimai. Diegimas per 2–4 savaites.",
+      'a11y.skip': "Praleisti į turinį",
+      'nav.paslaugos': "Paslaugos",
+      'nav.skaiciuokle': "Skaičiuoklė",
+      'nav.parama': "ES parama",
+      'nav.kainos': "Kainos",
+      'nav.kontaktai': "Kontaktai",
+      'nav.cta': "Nemokamas įvertinimas",
+      'hero.eyebrow': "DI SPRENDIMAI GAMYBOS IR DIDMENINĖS PREKYBOS ĮMONĖMS",
+      'hero.h1': "Automatizuojame procesus, kurie kasdien valgo Jūsų komandos laiką",
+      'hero.lead': "Užsakymus iš el. pašto, komercinius pasiūlymus, sąskaitas ir važtaraščius paruošia sistema, o Jūsų žmonės tik patikrina. Diegimas per 2–4 savaites.",
+      'hero.cta1': "Susitarti dėl pokalbio",
+      'hero.cta2': "Paskaičiuoti kainą",
+      'hero.phone': "arba skambinkite",
+      'hero.calc.q': "Kiek kainuotų vienas procesas?",
+      'hero.calc.s1': "Užsakymai",
+      'hero.calc.s2': "Pasiūlymai",
+      'hero.calc.s3': "Dokumentai",
+      'hero.calc.s4': "Asistentas",
+      'demo.title': "Užsakymų apdorojimas",
+      'demo.tag': "Demonstracija",
+      'demo.s1': "Perskaityta",
+      'demo.s2': "Atpažinta",
+      'demo.s3': "Sutikrinta su kainoraščiu",
+      'demo.s4': "Paruošta",
+      'demo.col.item': "Prekė",
+      'demo.col.qty': "Kiekis",
+      'demo.col.price': "Kaina",
+      'demo.col.sum': "Suma",
+      'demo.client': "Klientas",
+      'demo.pricelist': "sutartinės kainos",
+      'demo.total': "Iš viso be PVM",
+      'demo.stamp': "Paruošta",
+      'demo.review': "Juodraštis laukia patvirtinimo",
+      'demo.caption': "Demonstracija: kliento el. laiškas automatiškai paverčiamas užsakymo eilutėmis su prekių kodais, kiekiais ir sutartinėmis kainomis.",
+      'hero.calc.cta': "Tikslus paskaičiavimas",
+      'story.title': "Vienas užsakymas. Dvi versijos.",
+      'story.lead': "Tipinis užsakymas iš el. laiško: kiek laiko jis užima šiandien ir kiek su automatizacija. Skaičiai iliustraciniai, Jūsų įmonės skaičius paskaičiuojame per įvertinimą.",
+      'story.clock': "Vienam užsakymui",
+      'story.bar1': "Šiandien",
+      'story.bar2': "Su automatizacija",
+      'story.week': "Kai per savaitę ateina 30 tokių užsakymų:",
+      'story.week1': "8 val.",
+      'story.week2': "1 val.",
+      'story.manual': "Šiandien: rankomis",
+      'story.auto': "Su mumis: automatiškai",
+      'story.m1': "Perskaityti laišką ir suprasti, ko nori klientas",
+      'story.m2': "Rasti prekes kataloge, sutikrinti kodus",
+      'story.m3': "Pasitikrinti kliento sutartines kainas",
+      'story.m4': "Suvesti eilutes į ERP ranka",
+      'story.m5': "Parengti ir išsiųsti patvirtinimą",
+      'story.risk': "klaidos rizika",
+      'story.sum': "Iš viso",
+      'story.a1': "Laiškas perskaitomas, prekės atpažįstamos",
+      'story.a2': "Kodai ir sutartinės kainos sutikrinamos",
+      'story.a3': "Užsakymo juodraštis atsiranda ERP",
+      'story.a4': "Vadybininkas peržiūri ir patvirtina",
+      'story.autolabel': "automatiškai",
+      'facts.unit1': "sav.",
+      'facts.label1': "nuo pokalbio iki veikiančio sprendimo",
+      'facts.unit2': "mėn.",
+      'facts.label2': "tipinis sprendimo atsipirkimas",
+      'facts.upto': "iki",
+      'facts.label3': "už vieno proceso automatizavimą",
+      'honesty.title': "Ar jums tikrai reikia DI?",
+      'honesty.body': "Ne kiekvienam verslui automatizavimas apsimoka, ir mes tai pasakome atvirai. Jei gaunate mažiau nei 30–50 užklausų per mėnesį, o rutininiai darbai atima mažiau nei valandą per dieną, DI sprendimas Jums greičiausiai bus brangi dekoracija. Taip ir pasakysime per pirmą pokalbį. Bet jei Jūsų žmonės kasdien perrašinėja duomenis iš laiškų, ruošia pasiūlymus ranka ar atsakinėja į tuos pačius klausimus, skaičiuokite toliau.",
+      'services.title': "Ką automatizuojame",
+      'services.lead': "Ne abstraktus „dirbtinis intelektas“, o konkretūs procesai, kuriuos Jūsų žmonės šiandien daro rankomis.",
+      'services.s1.title': "Užsakymų priėmimas iš el. pašto",
+      'services.s1.body': "Sistema perskaito gaunamus užsakymus bet kokia forma ir kalba, atpažįsta pozicijas ir kiekius, sutikrina su katalogu bei kliento sutartinėmis kainomis ir paruošia užsakymo juodraštį.",
+      'services.s1.metric': "Atsakymas klientui: nuo valandų iki minučių",
+      'services.s2.title': "Komerciniai pasiūlymai ir sąmatos",
+      'services.s2.body': "Pagal užklausą ir Jūsų kainodarą sistema parengia pasiūlymo juodraštį su skaičiavimais. Vadybininkas ar inžinierius tik peržiūri ir išsiunčia.",
+      'services.s3.title': "Dokumentai užsakymams",
+      'services.s3.body': "Sąskaitos, važtaraščiai, kokybės ir eksporto dokumentai generuojami automatiškai iš užsakymo duomenų, be perrašinėjimo ranka.",
+      'services.s4.title': "Klientų klausimai 24/7",
+      'services.s4.body': "Likučiai, terminai, priežiūra, garantija: tipiniai klausimai atsakomi automatiškai lietuvių ir anglų kalbomis. Sudėtingesni perduodami žmogui su visu kontekstu.",
+      'calc.title': "Kiek kainuotų Jūsų sprendimas?",
+      'calc.lead': "Pasirinkite, kas aktualu: kaina ir terminas persiskaičiuoja iškart. Tai orientacinis įvertinimas, tikslią kainą pateikiame po nemokamo pokalbio.",
+      'calc.step1.title': "Ką norite automatizuoti?",
+      'calc.step1.hint': "galima pasirinkti kelis",
+      'calc.opt.uzklausos.title': "Užsakymų priėmimas iš el. pašto",
+      'calc.opt.uzklausos.note': "el. paštas, svetainės formos",
+      'calc.opt.pasiulymai.title': "Pasiūlymai ir sąmatos",
+      'calc.opt.pasiulymai.note': "kainodaros logika, skaičiavimai",
+      'calc.opt.dokumentai.title': "Dokumentų generavimas",
+      'calc.opt.dokumentai.note': "šablonai, duomenų perkėlimas",
+      'calc.opt.asistentas.title': "Klientų asistentas 24/7",
+      'calc.opt.asistentas.note': "atsakymai pagal Jūsų duomenis, LT/EN",
+      'calc.step2.title': "Priedai",
+      'calc.addon.kalbos.title': "Kelios kalbos",
+      'calc.addon.integracija.title': "Integracija su ERP ar esama sistema",
+      'calc.addon.mokymai.title': "Komandos mokymai",
+      'calc.step3.title': "Mėnesinė priežiūra",
+      'calc.step3.unit': "per mėnesį",
+      'calc.step3.i1': "Sprendimo stebėjimas",
+      'calc.step3.i2': "Atnaujinimai ir patobulinimai pagal realų naudojimą",
+      'calc.step3.i3': "Mėnesio ataskaita, kiek valandų sutaupyta",
+      'calc.step3.note': "Tiksli suma priklauso nuo procesų skaičiaus ir apimties. Ją užfiksuojame pasiūlyme.",
+      'calc.result.total': "Viso, vienkartinis diegimas",
+      'calc.result.from': "nuo",
+      'calc.result.weeks': "Terminas",
+      'calc.result.maintenance': "Priežiūra",
+      'calc.dock.label': 'Orientacinė kaina',
+      'calc.dock.go': 'Sąmata',
+      'calc.result.empty': "Pasirinkite bent vieną procesą",
+      'calc.result.discount': "Kelių procesų nuolaida",
+      'calc.parama.question': "Mūsų įmonė gamybinė (EVRK C), veikia 2+ metus, metinės pajamos nuo 145 000 €",
+      'calc.parama.eligible': "Pagal ankstesnio kvietimo sąlygas toks projektas gali atitikti ES paramą: iki 50 % tinkamų išlaidų, iki 70 000 € projektui. Paraiškos priimamos 2027-01-29 – 2027-04-29. Galutinės ir regioninės sąlygos dar nepaskelbtos, atitikimą patikriname nemokamai.",
+      'calc.parama.smaller': "Pasirinktas sprendimas mažesnės apimties: tokie diegiami be paramos ir atsiperka patys. Paramai labiau tinka kompleksiniai projektai nuo ~15 000 €.",
+      'calc.cta': "Gauti tikslų pasiūlymą",
+      'calc.disclaimer': "Kainos orientacinės. Tikslią pateikiame po nemokamo pokalbio, atsakome per 24 val.",
+      'calc.mail.subject': "Pasiūlymo užklausa iš skaičiuoklės",
+      'calc.mail.processes': "Pasirinkti procesai",
+      'calc.mail.addons': "Priedai",
+      'calc.mail.none': "nepasirinkta",
+      'calc.mail.maintenance': "Mėnesinė priežiūra",
+      'calc.mail.price': "Orientacinė kaina",
+      'calc.mail.weeks': "Terminas",
+      'calc.mail.parama': "Domina ES parama",
+      'calc.mail.discount': "Taikyta kelių procesų nuolaida −10%",
+      'parama.title': "ES parama: iki pusės diegimo išlaidų",
+      'parama.lead': "Gamybos įmonėms planuojamas kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K. Įvertiname atitikimą, parengiame paraišką ir įdiegiame patį sprendimą. Svarbiausia vis tiek automatizavimas, kuris atsiperka pats, parama tik sumažina investiciją.",
+      'parama.t1.date': "Dabar",
+      'parama.t1.title': "Procesų įvertinimas ir projekto planas",
+      'parama.t1.body': "Peržiūrime Jūsų procesus, įvertiname atitikimą žinomiems kriterijams ir suplanuojame projektą. Mažesnius sprendimus, kurie atsiperka patys, galima diegti jau dabar.",
+      'parama.t2.date': "Paskelbus kvietimo aprašą",
+      'parama.t2.title': "Paraiška pagal galutines sąlygas",
+      'parama.t2.body': "Galutinės kvietimo sąlygos dar nepaskelbtos. Kai tik bus paskelbtos, patiksliname paraišką pagal jas.",
+      'parama.t3.title': "Paraiškų priėmimas",
+      'parama.t3.body': "Atranka konkursinė, todėl pasiruošimas iš anksto yra realus pranašumas.",
+      'parama.criteria.title': "Kas gali gauti paramą",
+      'parama.criteria.c1': "Gamybos MVĮ (apdirbamoji gamyba, EVRK C sekcija)",
+      'parama.criteria.c2': "Veikia ne trumpiau kaip 2 metus",
+      'parama.criteria.c3': "Metinės pajamos nuo 145 000 €",
+      'parama.criteria.c4': "Regioninės sąlygos bus patikslintos kvietimo apraše",
+      'parama.criteria.footnote': "Pagal ankstesnio kvietimo sąlygas. Galutinės 2027 m. kvietimo sąlygos dar nepaskelbtos. Nemokamai patikriname, ar Jūsų įmonė atitinka.",
+      'pricing.title': "Aiškios kainos, be paslėptų mokesčių",
+      'pricing.p1.name': "Vienas procesas",
+      'pricing.p1.f1': "1 konkretus procesas, pvz., užsakymų priėmimas",
+      'pricing.p1.f2': "Pritaikyta lietuvių kalbai ir Jūsų terminams",
+      'pricing.p1.f3': "Diegimas per 2–3 savaites",
+      'pricing.p1.f4': "Komandos mokymai",
+      'pricing.p2.name': "DI asistentas",
+      'pricing.p2.f1': "Atsako pagal Jūsų duomenis ir dokumentus",
+      'pricing.p2.f2': "Lietuvių ir anglų kalbomis",
+      'pricing.p2.f3': "Svetainėje ar el. pašte",
+      'pricing.p2.f4': "Diegimas per 3–5 savaites",
+      'pricing.p3.name': "Keli procesai su integracijomis",
+      'pricing.p3.f1': "Keli procesai, integracija su ERP",
+      'pricing.p3.f2': "Gamybos įmonėms gali būti taikoma ES parama",
+      'pricing.p3.f3': "Diegimas per 8–12 savaičių",
+      'pricing.footnote': "Priežiūra",
+      'process.title': "Kaip dirbame",
+      'process.lead': "Nuo pirmo pokalbio iki veikiančio sprendimo. Pirmi du žingsniai Jums nekainuoja nieko.",
+      'process.p1.title': "Pokalbis",
+      'process.p1.body': "Atvažiuojame pas Jus arba susiskambiname. Išsiaiškiname, kaip šiandien vyksta procesai ir kur dingsta daugiausia laiko.",
+      'process.p1.meta': "30 min, nemokamai",
+      'process.p2.title': "Įvertinimas su skaičiais",
+      'process.p2.body': "Konkrečiai: kiek valandų ir eurų per mėnesį galima susigrąžinti, ką automatizuoti pirmiausia ir ar tinkate ES paramai.",
+      'process.p2.meta': "3–5 d., nemokamai",
+      'process.p3.title': "Diegimas",
+      'process.p3.body': "Sprendimas jungiasi prie Jūsų esamų sistemų, nieko perrašinėti nereikia. Apmokome komandą. Galutinį žodį visada turi Jūsų žmogus.",
+      'process.p3.meta': "2–4 sav.",
+      'why.title': "Kodėl mes",
+      'why.c1.title': "Gamyba ir didmena — mūsų fokusas",
+      'why.c1.body': "Dirbame ne „su visais“, o su gamybos ir didmeninės prekybos įmonėmis: užsakymai, sąmatos, eksporto dokumentai. Šiuos procesus suprantame iš vidaus.",
+      'why.c2.title': "Procesai ir technologijos vienose rankose",
+      'why.c2.body': "Nesame nei „tik konsultantai“, nei „tik programuotojai“. Įvertiname, įdiegiame ir prižiūrime be tarpininkų grandinės.",
+      'why.c3.title': "Fiksuota kaina, aiškus atsipirkimas",
+      'why.c3.body': "Prieš pradedant darbus žinote tikslią kainą ir numatomą sutaupymą skaičiais. Sprendimai nuo 1 500 €.",
+      'why.c4.title': "Lietuviškai, atvažiuojame patys",
+      'why.c4.body': "Susitinkame Jūsų įmonėje, Vilniuje ar regionuose. Kalbame lietuvių, anglų ir rusų kalbomis.",
+      'team.title': "Kas mes",
+      'team.intro': "Dviejų žmonių komanda, ir tai sąmoningas pasirinkimas. Tie patys žmonės įvertina Jūsų procesus, įdiegia sprendimą ir atsako į skambutį po paleidimo.",
+      'team.a.title': "Procesai, pardavimai ir ES parama",
+      'team.a.body': "Finansų ir verslo procesų specialistas. Analizuoja įmonių procesus, skaičiuoja atsipirkimą, rengia paraiškas ES paramai ir veda projektą nuo pirmo pokalbio iki rezultato.",
+      'team.b.title': "Technologijos ir diegimas",
+      'team.b.body': "DI sprendimų inžinierius. Kuria automatizavimo sprendimus ir integracijas, diegia juos į įmonės darbo eigą ir prižiūri po paleidimo.",
+      'faq.title': "Dažniausi klausimai",
+      'faq.q1.q': "Kiek kainuoja DI sprendimas?",
+      'faq.q1.a': "Vieno proceso automatizavimas nuo 1 500 €, DI asistentas nuo 2 500 €, keli procesai su integracijomis nuo 15 000 €. Prie to prisideda mėnesinė priežiūra 200–400 €. Tikslią kainą pateikiame po nemokamo pokalbio.",
+      'faq.q2.q': "Ar DI supranta lietuviškai?",
+      'faq.q2.a': "Taip. Šiuolaikiniai modeliai gerai supranta ir rašo lietuviškai. Kiekvieną sprendimą papildomai pritaikome Jūsų srities terminams ir prekių pavadinimams.",
+      'faq.q3.q': "Ar mano įmonė gali gauti ES paramą?",
+      'faq.q3.a': "Parama skirta tik gamybos MVĮ (EVRK C), veikiančioms 2+ metus, su metinėmis pajamomis nuo 145 000 €. Kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K: paraiškos 2027-01-29 – 2027-04-29, iki 70 000 € projektui, iki 50 % tinkamų išlaidų. Galutinės ir regioninės sąlygos dar nepaskelbtos, atitikimą patikriname nemokamai.",
+      'faq.q4.q': "Ar reikės keisti mūsų esamas sistemas?",
+      'faq.q4.a': "Ne. Sprendimai diegiami šalia esamų sistemų ir jungiasi prie jų, nieko perrašinėti nereikia.",
+      'faq.q5.q': "Kiek trunka diegimas?",
+      'faq.q5.a': "Vienas procesas 2–3 savaites, asistentas 3–5 savaites, keli procesai su integracijomis 8–12 savaičių.",
+      'faq.q6.q': "Ar DI pakeis mūsų darbuotojus?",
+      'faq.q6.a': "Ne. Jis perima rutiną: duomenų suvedimą, juodraščius, tipinius atsakymus. Galutinį žodį visada turi Jūsų žmogus, o darbuotojai gauna laiko darbams, kurie kuria vertę.",
+      'faq.q7.q': "Kas prižiūri sprendimą po paleidimo?",
+      'faq.q7.a': "Mes. Mėnesinė priežiūra apima stebėjimą, atnaujinimus ir patobulinimus pagal realų naudojimą, plius mėnesio ataskaitą, kiek valandų sutaupyta.",
+      'contact.title': "Pradėkime nuo pusvalandžio pokalbio",
+      'contact.body': "Papasakosite, kaip vyksta Jūsų procesai, o mes parodysime, ką galima automatizuoti ir kiek tai sutaupytų. Jokių įsipareigojimų.",
+      'contact.phone_label': "Telefonas",
+      'contact.email_label': "El. paštas",
+      'contact.hours_label': "Darbo laikas",
+      'contact.hours_value': "I–V 8:00–18:00",
+      'contact.region_label': "Regionas",
+      'contact.region_value': "Visa Lietuva, atvažiuojame patys",
+      'footer.contact': "Kontaktai",
+      'footer.sheet': "Lapas",
+      'footer.scale': "Mastelis",
+      'footer.place': "Vieta, metai",
+      'footer.tagline': "DI sprendimai gamybos ir didmeninės prekybos įmonėms",
+      'footer.legal': "UAB „Polana“ prekės ženklas",
+      'footer.code': "Įmonės kodas",
+      'footer.vat': "PVM kodas",
+      'facts.from': "nuo",
+      'services.s5.title': "Priminimai apie pakartotinius užsakymus",
+      'services.s5.body': "Pagal pirkimų istoriją sistema mato, kada klientui laikas vėl užsakyti, ir paruošia priminimą su jo įprastomis prekėmis. Papildomi pardavimai be papildomų skambučių.",
+      'services.s6.title': "Vėluojantys mokėjimai",
+      'services.s6.body': "Mandagūs automatiniai priminimai klientams apie pradelstas sąskaitas ir savaitės suvestinė vadovui: kas, kiek ir kiek dienų vėluoja.",
+      'calc.opt.pakartotiniai.title': "Pakartotinių užsakymų priminimai",
+      'calc.opt.pakartotiniai.note': "pagal pirkimų istoriją",
+      'calc.opt.mokejimai.title': "Vėluojančių mokėjimų priminimai",
+      'calc.opt.mokejimai.note': "priminimai ir suvestinė vadovui",
+      'calc.step2.hint': "Priedai atsiranda pasirinkus bent vieną procesą.",
+      'calc.result.title': "Orientacinė sąmata",
+      'parama.for': "Tik gamybos įmonėms",
+      'parama.fig1': "vienam projektui",
+      'parama.fig2': "tinkamų išlaidų",
+      'parama.fig3': "paraiškų priėmimas",
+      'pricing.lead': "Kaina fiksuojama prieš pradedant darbus. Prie kiekvieno sprendimo prisideda mėnesinė priežiūra.",
+      'pricing.month': "mėn.",
+      'process.p4.title': "Priežiūra",
+      'process.p4.body': "Stebime, atnaujiname ir tobuliname pagal realų naudojimą. Kas mėnesį gaunate ataskaitą, kiek valandų sutaupyta.",
+      'process.p4.meta': "200–400 €/mėn."
     },
     en: {
-      'meta.title': 'Procesa — AI solutions for manufacturers | EU grant up to €70,000',
-      'meta.description': 'We deploy AI solutions for manufacturing companies — inquiry handling, quotes, documents. We help you prepare for EU grant funding up to €70,000 from 2027.',
-      'a11y.skip': 'Skip to content',
-      'nav.paslaugos': 'Services',
-      'nav.skaiciuokle': 'Calculator',
-      'nav.parama': 'EU grant',
-      'nav.kainos': 'Pricing',
-      'nav.kontaktai': 'Contact',
-      'nav.cta': 'Free assessment',
-      'hero.eyebrow': 'AI SOLUTIONS FOR MANUFACTURERS AND TRADERS',
-      'hero.h1_1': 'We automate the processes',
-      'hero.h1_2': 'that quietly eat your team’s',
-      'hero.h1_3': 'time, every single day',
-      'hero.lead': 'Inquiry handling, quote preparation, document packs — we build AI solutions that pay for themselves within months. And we help you prepare for EU grant funding up to €70,000.',
-      'hero.cta1': 'Book a call',
-      'hero.cta2': 'About the EU grant',
-      'hero.calc.kicker': 'CALCULATOR',
-      'hero.calc.question': 'What would automation cost your company?',
-      'hero.calc.pricelabel': 'Estimated price',
-      'hero.calc.cta': 'Get a precise estimate',
-      'facts.unit1': 'wks',
-      'facts.label1': 'from first call to a working solution',
-      'facts.unit2': 'mo.',
-      'facts.label2': 'typical payback period',
-      'facts.upto': 'up to',
-      'facts.label3': 'EU grant for manufacturing SMEs from Jan 2027',
-      'honesty.title': 'Do you actually need AI?',
-      'honesty.body': 'Automation doesn’t pay off for every business — and we’ll say so plainly. If you get fewer than 30–50 inquiries a month, and routine work takes less than an hour a day, an AI solution will likely be an expensive decoration for you — and that’s exactly what we’ll tell you on the first call. But if your people spend their days retyping data from emails, drafting quotes by hand, or answering the same questions over and over — keep scrolling and start calculating.',
-      'services.tag': 'SERVICES',
-      'services.title': 'What we automate.',
-      'services.lead': 'Not abstract "AI" — concrete processes your people are doing by hand today.',
-      'services.s1.cat': 'SALES',
-      'services.s1.title': 'Inquiry handling',
-      'services.s1.body': 'An AI assistant reads incoming inquiries — by email or from your website, in any language — recognises line items, quantities and specifications, and passes structured data to your team.',
-      'services.s1.metriclabel': 'Response time:',
-      'services.s1.metric': 'from days to minutes',
-      'services.s2.cat': 'QUOTES',
-      'services.s2.title': 'Quote and estimate preparation',
-      'services.s2.body': 'Custom orders need custom calculations. An AI tool drafts a quote from the inquiry using your own pricing — your manager or engineer just reviews and sends it.',
-      'services.s3.cat': 'DOCUMENTS',
-      'services.s3.title': 'Order document packs',
-      'services.s3.body': 'Invoices, waybills, quality declarations, export documents — generated automatically from order data, with no manual re-typing.',
-      'services.s4.cat': 'SUPPORT',
-      'services.s4.title': 'Customer questions, 24/7',
-      'services.s4.body': 'Recurring questions — stock, lead times, maintenance, warranty — answered automatically in Lithuanian and English. Anything more complex is handed to a person with full context.',
-      'calc.tag': 'CALCULATOR',
-      'calc.title': 'What would your solution cost?',
-      'calc.lead': 'Pick what’s relevant — price and timeline recalculate live. This is an estimate; you’ll get an exact figure after a free call.',
-      'calc.step1.title': 'What do you want to automate?',
-      'calc.step1.hint': '(pick one or more)',
-      'calc.opt.uzklausos.title': 'Inquiry handling',
-      'calc.opt.pasiulymai.title': 'Quote and estimate preparation',
-      'calc.opt.dokumentai.title': 'Document generation',
-      'calc.opt.asistentas.title': 'Customer support assistant 24/7',
-      'calc.step2.title': 'Add-ons',
-      'calc.addon.kalbos.title': 'Multiple languages',
-      'calc.addon.integracija.title': 'ERP / existing system integration',
-      'calc.addon.mokymai.title': 'Team training',
-      'calc.step3.title': 'Monthly maintenance',
-      'calc.step3.hint': 'Includes: monitoring the solution, updates, and a monthly report on hours saved.',
-      'calc.result.total': 'Total (one-off setup)',
-      'calc.result.from': 'from',
-      'calc.result.weeks': 'Timeline',
-      'calc.result.maintenance': 'Monthly maintenance',
-      'calc.result.empty': 'Pick at least one process',
-      'calc.parama.question': 'Is your company a manufacturer (NACE C), trading for 2+ years, with revenue above €145,000?',
-      'calc.parama.eligible': 'Your project may qualify for the EU grant (call 02-132-K, January 2027). For complex projects from ~€21,000, the grant can cover part of the investment. The final funding rate will be published in autumn 2026 — we check your eligibility for free.',
-      'calc.parama.smaller': 'Smaller solutions are deployed without a grant — they pay for themselves within 3–5 months.',
-      'calc.cta': 'Get a precise quote',
-      'calc.disclaimer': 'Prices are indicative. An exact figure follows a free call — we reply within 24 hours.',
-      'calc.mail.subject': 'Quote request from the calculator',
-      'calc.mail.processes': 'Selected processes',
-      'calc.mail.addons': 'Add-ons',
-      'calc.mail.none': 'none selected',
-      'calc.mail.maintenance': 'Monthly maintenance',
-      'calc.mail.price': 'Estimated price',
-      'calc.mail.weeks': 'Timeline',
-      'calc.mail.parama': 'Interested in the EU grant',
-      'parama.tag': 'EU GRANT',
-      'parama.title': 'EU grant: the state covers part of the rollout',
-      'parama.lead': 'In January 2027, the "AI solution deployment" call opens for manufacturing companies. We track the conditions, prepare the application, and deploy the solution itself — the whole process in one pair of hands.',
-      'parama.t1.date': 'NOW — AUTUMN 2026',
-      'parama.t1.title': 'Process assessment and preparation',
-      'parama.t1.body': 'We review your processes, assess eligibility against the criteria, and plan the project. Smaller solutions that pay for themselves can already be deployed now.',
-      'parama.t2.date': 'AUTUMN 2026',
-      'parama.t2.title': 'Final conditions are published',
-      'parama.t2.body': 'Once the call description is published, we fine-tune the application to the final criteria — while others are just starting to read it.',
-      'parama.t3.date': '29 JAN 2027',
-      'parama.t3.title': 'Applications open',
-      'parama.t3.body': 'Your documents are submitted in the first days of the call. Selection is competitive — preparing in advance is a real advantage.',
-      'parama.criteria.title': 'Key eligibility criteria',
-      'parama.criteria.c1': 'Manufacturing company (processing industry — NACE section C)',
-      'parama.criteria.c2': 'Operating for at least 2 years',
-      'parama.criteria.c3': 'Annual revenue of at least €145,000',
-      'parama.criteria.c4': 'SME status (up to 250 employees)',
-      'parama.criteria.c5': 'No debts to the tax or social security authorities',
-      'parama.criteria.footnote': 'Based on the conditions of the previous, comparable call (No. 02-126-K). The final 2027 call criteria will be published in autumn 2026. We check your eligibility for free.',
-      'pricing.tag': 'PRICING',
-      'pricing.title': 'Clear prices, no hidden fees.',
-      'pricing.p1.name': 'A single process',
-      'pricing.p1.f1': '1 specific process',
-      'pricing.p1.f2': 'Lithuanian-language optimisation',
-      'pricing.p1.f3': '2–3 wk rollout',
-      'pricing.p1.f4': 'Team training',
-      'pricing.p2.name': 'AI assistant',
-      'pricing.p2.f1': 'Trained on your own data',
-      'pricing.p2.f2': 'Lithuanian and English',
-      'pricing.p2.f3': 'Integrated into your site or inbox',
-      'pricing.p2.f4': '3–5 wk rollout',
-      'pricing.badge': 'EU grant',
-      'pricing.p3.name': 'Complex digitalisation',
-      'pricing.p3.f1': 'Multiple processes and integrations',
-      'pricing.p3.f2': 'Eligible for the EU grant — your share can be from ~50%',
-      'pricing.p3.f3': '8–12 wk rollout',
-      'pricing.footnote': '+ monthly maintenance €200–400/mo. No hidden fees.',
-      'process.tag': 'PROCESS',
-      'process.title': 'How we work.',
-      'process.lead': 'Three steps from the first call to a working solution. The start costs you nothing.',
-      'process.p1.title': 'Call',
-      'process.p1.body': 'We come to you or call. We find out how your processes run today and where most of the time disappears.',
-      'process.p1.meta': '30 min · free',
-      'process.p2.title': 'Assessment with numbers',
-      'process.p2.body': 'We prepare a concrete assessment: how many hours and euros a month you could recover, what to automate first, and whether you qualify for the EU grant.',
-      'process.p2.meta': '3–5 days · free',
-      'process.p3.title': 'Rollout and support',
-      'process.p3.body': 'We deploy the solution without touching your existing systems, train your team, and keep supporting it. Your people always have the final word.',
-      'process.p3.meta': '2–4 wks',
-      'why.tag': 'WHY US',
-      'why.title': 'Why us.',
-      'why.c1.title': 'Manufacturing is our focus',
-      'why.c1.body': 'We don’t work with "everyone" — we work with manufacturing and wholesale companies: quotes, orders, export documents. We understand these processes from the inside.',
-      'why.c2.title': 'Grant and rollout, in one pair of hands',
-      'why.c2.body': 'We’re neither "just consultants" nor "just developers." We assess, prepare the application, and deploy the solution — no chain of intermediaries.',
-      'why.c3.title': 'Fixed prices, clear payback',
-      'why.c3.body': 'Before work starts, you know the exact price and expected savings. Solutions from €1,500. A clear return on investment, in numbers, before you commit.',
-      'why.c4.title': 'We work in Lithuanian, and come to you',
-      'why.c4.body': 'We meet at your plant — in Jonava, Marijampolė or Varėna. We speak Lithuanian, English and Russian.',
-      'team.tag': 'ABOUT US',
-      'team.title': 'Who we are.',
-      'team.intro': 'We’re a two-person team — process expertise and technology in one pair of hands. We work with no middlemen: the same people who assess your processes prepare the application and deploy the solution.',
-      'team.a.title': 'Process and EU grants',
-      'team.a.body': 'A business and finance process specialist. Analyses company processes, prepares EU grant applications, and runs projects from the first call to the result. Speaks Lithuanian, English and Russian.',
-      'team.b.title': 'Technology and rollout',
-      'team.b.body': 'An AI solutions engineer. Builds and deploys automation solutions, integrates them into your workflow, and maintains them after launch.',
-      'faq.tag': 'FAQ',
-      'faq.title': 'Frequently asked questions.',
-      'faq.q1.q': 'How much does an AI solution cost?',
-      'faq.q1.a': 'Automating a single process — from €1,500. An AI assistant — from €2,500. Complex digitalisation — from €15,000, and may qualify for the EU grant. Every project also carries monthly maintenance of €200–400. The exact price follows a free call.',
-      'faq.q2.q': 'Does the AI understand Lithuanian?',
-      'faq.q2.a': 'Yes. Modern models read and write Lithuanian very well. We additionally tune every solution for Lithuanian and your industry’s own terminology.',
-      'faq.q3.q': 'What is the EU grant, and does my company qualify?',
-      'faq.q3.a': 'In January 2027, the "AI solution deployment" call (No. 02-132-K) is expected to open: up to €70,000 for manufacturing SMEs. Key criteria under the previous call: manufacturing activity, 2+ years in business, revenue from €145,000. We check your eligibility for free — final conditions will be published in autumn.',
-      'faq.q4.q': 'Will we need to change our existing systems?',
-      'faq.q4.a': 'No. Solutions are deployed alongside your existing systems and connect to them — nothing needs to be rebuilt.',
-      'faq.q5.q': 'How long does deployment take?',
-      'faq.q5.a': 'A single process — 2–3 weeks. An assistant — 3–5 weeks. Complex projects — 8–12 weeks.',
-      'faq.q6.q': 'Will AI replace our employees?',
-      'faq.q6.a': 'No — it takes over the routine: data entry, drafts, standard replies. Your people always have the final word. Employees get time back for work that actually creates value.',
-      'faq.q7.q': 'Who maintains the solution after launch?',
-      'faq.q7.a': 'We do. Monthly maintenance includes monitoring, updates and improvements based on real usage, plus a monthly report on hours saved.',
-      'contact.title': 'Let’s start with a 30-minute call',
-      'contact.body': 'Tell us how your processes work today — we’ll show you what can be automated and how much it would save. No commitment. If it makes sense, we’ll have the EU grant application ready by January too.',
-      'contact.phone_label': 'Phone',
-      'contact.email_label': 'Email',
-      'contact.hours_label': 'Hours',
-      'contact.hours_value': 'Mon–Fri 8:00–18:00',
-      'contact.region_label': 'Region',
-      'contact.region_value': 'All of Lithuania — we come to you',
-      'footer.tagline': 'AI solutions and EU grant consulting'
+      'meta.title': "Procesaa — AI automation for manufacturers and wholesalers",
+      'meta.description': "We automate the manual work in manufacturing and wholesale companies: orders from email, quotes, documents, customer questions. Up and running in 2–4 weeks.",
+      'a11y.skip': "Skip to content",
+      'nav.paslaugos': "Services",
+      'nav.skaiciuokle': "Calculator",
+      'nav.parama': "EU grant",
+      'nav.kainos': "Pricing",
+      'nav.kontaktai': "Contact",
+      'nav.cta': "Free assessment",
+      'hero.eyebrow': "AI SOLUTIONS FOR MANUFACTURERS AND WHOLESALERS",
+      'hero.h1': "We automate the processes that eat your team’s time every day",
+      'hero.lead': "Orders from email, quotes, invoices and delivery notes are prepared by the system — your people only check them. Up and running in 2–4 weeks.",
+      'hero.cta1': "Book a call",
+      'hero.cta2': "Estimate the cost",
+      'hero.phone': "or call",
+      'hero.calc.q': "What would one process cost?",
+      'hero.calc.s1': "Orders",
+      'hero.calc.s2': "Quotes",
+      'hero.calc.s3': "Documents",
+      'hero.calc.s4': "Assistant",
+      'demo.title': "Order intake",
+      'demo.tag': "Demo",
+      'demo.s1': "Read",
+      'demo.s2': "Recognised",
+      'demo.s3': "Matched to price list",
+      'demo.s4': "Ready",
+      'demo.col.item': "Item",
+      'demo.col.qty': "Qty",
+      'demo.col.price': "Price",
+      'demo.col.sum': "Total",
+      'demo.client': "Customer",
+      'demo.pricelist': "contract prices",
+      'demo.total': "Total excl. VAT",
+      'demo.stamp': "Ready",
+      'demo.review': "Draft awaiting approval",
+      'demo.caption': "Demo: a customer email is automatically turned into order lines with item codes, quantities and contract prices.",
+      'hero.calc.cta': "Get a precise estimate",
+      'story.title': "One order. Two ways.",
+      'story.lead': "A typical order arriving by email: how long it takes today and how long once it is automated. The figures are illustrative — we work out your company’s numbers during the assessment.",
+      'story.clock': "Per order",
+      'story.bar1': "Today",
+      'story.bar2': "Automated",
+      'story.week': "At 30 such orders a week:",
+      'story.week1': "8 h",
+      'story.week2': "1 h",
+      'story.manual': "Today: by hand",
+      'story.auto': "With us: automated",
+      'story.m1': "Read the email and work out what the customer wants",
+      'story.m2': "Find the items in the catalogue, check the codes",
+      'story.m3': "Look up the customer’s contract prices",
+      'story.m4': "Type the lines into the ERP by hand",
+      'story.m5': "Prepare and send the confirmation",
+      'story.risk': "error risk",
+      'story.sum': "Total",
+      'story.a1': "Email read, items recognised",
+      'story.a2': "Codes and contract prices matched",
+      'story.a3': "Order draft appears in the ERP",
+      'story.a4': "Manager reviews and approves",
+      'story.autolabel': "automatic",
+      'facts.unit1': "wks",
+      'facts.label1': "from first call to a working solution",
+      'facts.unit2': "mo.",
+      'facts.label2': "typical payback period",
+      'facts.upto': "up to",
+      'facts.label3': "to automate a single process",
+      'honesty.title': "Do you actually need AI?",
+      'honesty.body': "Automation doesn’t pay off for every business, and we say so plainly. If you get fewer than 30–50 inquiries a month and routine work takes less than an hour a day, an AI solution will most likely be an expensive decoration — and that is exactly what we’ll tell you on the first call. But if your people retype data from emails every day, prepare quotes by hand or answer the same questions over and over, keep reading.",
+      'services.title': "What we automate",
+      'services.lead': "Not abstract \"AI\" — concrete processes your people are doing by hand today.",
+      'services.s1.title': "Order intake from email",
+      'services.s1.body': "The system reads incoming orders in any format and language, recognises the items and quantities, checks them against your catalogue and the customer’s contract prices, and prepares an order draft.",
+      'services.s1.metric': "Reply to the customer: from hours to minutes",
+      'services.s2.title': "Quotes and estimates",
+      'services.s2.body': "From the inquiry and your pricing, the system drafts a quote with the calculations. Your manager or engineer just reviews and sends it.",
+      'services.s3.title': "Order documents",
+      'services.s3.body': "Invoices, delivery notes, quality and export documents are generated automatically from the order data, with no retyping.",
+      'services.s4.title': "Customer questions, 24/7",
+      'services.s4.body': "Stock, lead times, maintenance, warranty: routine questions are answered automatically in Lithuanian and English. Anything more complex goes to a person with the full context.",
+      'calc.title': "What would your solution cost?",
+      'calc.lead': "Pick what’s relevant: price and timeline update instantly. This is an estimate — the exact price follows a free call.",
+      'calc.step1.title': "What do you want to automate?",
+      'calc.step1.hint': "pick one or more",
+      'calc.opt.uzklausos.title': "Order intake from email",
+      'calc.opt.uzklausos.note': "email, website forms",
+      'calc.opt.pasiulymai.title': "Quotes and estimates",
+      'calc.opt.pasiulymai.note': "pricing logic, calculations",
+      'calc.opt.dokumentai.title': "Document generation",
+      'calc.opt.dokumentai.note': "templates, data transfer",
+      'calc.opt.asistentas.title': "Customer assistant 24/7",
+      'calc.opt.asistentas.note': "answers from your data, LT/EN",
+      'calc.step2.title': "Add-ons",
+      'calc.addon.kalbos.title': "Multiple languages",
+      'calc.addon.integracija.title': "Integration with ERP or existing system",
+      'calc.addon.mokymai.title': "Team training",
+      'calc.step3.title': "Monthly maintenance",
+      'calc.step3.unit': "per month",
+      'calc.step3.i1': "Monitoring of the solution",
+      'calc.step3.i2': "Updates and improvements based on real use",
+      'calc.step3.i3': "Monthly report on hours saved",
+      'calc.step3.note': "The exact amount depends on the number and scope of processes. We fix it in the proposal.",
+      'calc.result.total': "Total, one-off setup",
+      'calc.result.from': "from",
+      'calc.result.weeks': "Timeline",
+      'calc.result.maintenance': "Maintenance",
+      'calc.dock.label': 'Estimate',
+      'calc.dock.go': 'Details',
+      'calc.result.empty': "Pick at least one process",
+      'calc.result.discount': "Multi-process discount",
+      'calc.parama.question': "We are a manufacturer (NACE C), trading 2+ years, annual revenue from €145,000",
+      'calc.parama.eligible': "Under the previous call’s conditions, a project like this may qualify for the EU grant: up to 50% of eligible costs, up to €70,000 per project. Applications run 29 Jan – 29 Apr 2027. Final and regional conditions are not yet published; we check eligibility for free.",
+      'calc.parama.smaller': "This solution is smaller in scope: projects like it are deployed without a grant and pay for themselves. The grant suits complex projects from ~€15,000.",
+      'calc.cta': "Get a precise quote",
+      'calc.disclaimer': "Prices are indicative. The exact price follows a free call; we reply within 24 hours.",
+      'calc.mail.subject': "Quote request from the calculator",
+      'calc.mail.processes': "Selected processes",
+      'calc.mail.addons': "Add-ons",
+      'calc.mail.none': "none selected",
+      'calc.mail.maintenance': "Monthly maintenance",
+      'calc.mail.price': "Estimated price",
+      'calc.mail.weeks': "Timeline",
+      'calc.mail.parama': "Interested in the EU grant",
+      'calc.mail.discount': "Multi-process discount applied (−10%)",
+      'parama.title': "EU grant: up to half of the rollout cost",
+      'parama.lead': "A call for manufacturing companies is planned: “Dirbtinio intelekto sprendimų diegimas” (AI solution deployment), No. 02-132-K. We assess eligibility, prepare the application and deploy the solution itself. Automation that pays for itself still comes first — the grant only lowers the investment.",
+      'parama.t1.date': "Now",
+      'parama.t1.title': "Process assessment and project plan",
+      'parama.t1.body': "We review your processes, check eligibility against the known criteria and plan the project. Smaller solutions that pay for themselves can be deployed right away.",
+      'parama.t2.date': "Once the call is published",
+      'parama.t2.title': "Application to the final conditions",
+      'parama.t2.body': "The final call conditions have not been published yet. As soon as they are, we fine-tune the application to them.",
+      'parama.t3.title': "Applications open",
+      'parama.t3.body': "Selection is competitive, so preparing in advance is a real advantage.",
+      'parama.criteria.title': "Who can apply",
+      'parama.criteria.c1': "Manufacturing SME (NACE section C)",
+      'parama.criteria.c2': "Operating for at least 2 years",
+      'parama.criteria.c3': "Annual revenue from €145,000",
+      'parama.criteria.c4': "Regional conditions will be specified in the call description",
+      'parama.criteria.footnote': "Based on the previous call’s conditions. The final 2027 call conditions are not yet published. We check your eligibility for free.",
+      'pricing.title': "Clear prices, no hidden fees",
+      'pricing.p1.name': "A single process",
+      'pricing.p1.f1': "1 specific process, e.g. order intake",
+      'pricing.p1.f2': "Tuned for Lithuanian and your terminology",
+      'pricing.p1.f3': "Rollout in 2–3 weeks",
+      'pricing.p1.f4': "Team training",
+      'pricing.p2.name': "AI assistant",
+      'pricing.p2.f1': "Answers from your own data and documents",
+      'pricing.p2.f2': "Lithuanian and English",
+      'pricing.p2.f3': "On your website or by email",
+      'pricing.p2.f4': "Rollout in 3–5 weeks",
+      'pricing.p3.name': "Several processes with integrations",
+      'pricing.p3.f1': "Several processes, ERP integration",
+      'pricing.p3.f2': "Manufacturers may qualify for the EU grant",
+      'pricing.p3.f3': "Rollout in 8–12 weeks",
+      'pricing.footnote': "Maintenance",
+      'process.title': "How we work",
+      'process.lead': "From the first call to a working solution. The first two steps cost you nothing.",
+      'process.p1.title': "Call",
+      'process.p1.body': "We come to you or call. We find out how your processes run today and where most of the time goes.",
+      'process.p1.meta': "30 min, free",
+      'process.p2.title': "Assessment with numbers",
+      'process.p2.body': "In concrete terms: how many hours and euros a month you can recover, what to automate first, and whether you qualify for the EU grant.",
+      'process.p2.meta': "3–5 days, free",
+      'process.p3.title': "Rollout",
+      'process.p3.body': "The solution connects to your existing systems — nothing gets rebuilt. We train your team. Your people always have the final word.",
+      'process.p3.meta': "2–4 wks",
+      'why.title': "Why us",
+      'why.c1.title': "Manufacturing and wholesale are our focus",
+      'why.c1.body': "We don’t work with “everyone” — we work with manufacturing and wholesale companies: orders, estimates, export documents. We understand these processes from the inside.",
+      'why.c2.title': "Process and technology in one pair of hands",
+      'why.c2.body': "We’re neither “just consultants” nor “just developers”. We assess, deploy and maintain, with no chain of intermediaries.",
+      'why.c3.title': "Fixed price, clear payback",
+      'why.c3.body': "Before work starts you know the exact price and the expected savings in numbers. Solutions from €1,500.",
+      'why.c4.title': "In Lithuanian, and we come to you",
+      'why.c4.body': "We meet at your company, in Vilnius or in the regions. We speak Lithuanian, English and Russian.",
+      'team.title': "Who we are",
+      'team.intro': "A two-person team, by choice. The same people assess your processes, deploy the solution and pick up the phone after launch.",
+      'team.a.title': "Process, sales and EU grants",
+      'team.a.body': "A finance and business process specialist. Analyses company processes, calculates payback, prepares EU grant applications and runs the project from the first call to the result.",
+      'team.b.title': "Technology and rollout",
+      'team.b.body': "An AI solutions engineer. Builds automation and integrations, deploys them into the company’s workflow and maintains them after launch.",
+      'faq.title': "Frequently asked questions",
+      'faq.q1.q': "How much does an AI solution cost?",
+      'faq.q1.a': "Automating a single process from €1,500, an AI assistant from €2,500, several processes with integrations from €15,000. Monthly maintenance of €200–400 comes on top. The exact price follows a free call.",
+      'faq.q2.q': "Does the AI understand Lithuanian?",
+      'faq.q2.a': "Yes. Modern models read and write Lithuanian well. We additionally tune every solution to your industry’s terms and product names.",
+      'faq.q3.q': "Can my company get the EU grant?",
+      'faq.q3.a': "The grant is for manufacturing SMEs (NACE C) only, trading 2+ years, with annual revenue from €145,000. Call “Dirbtinio intelekto sprendimų diegimas” No. 02-132-K: applications 29 Jan – 29 Apr 2027, up to €70,000 per project, up to 50% of eligible costs. Final and regional conditions are not yet published; we check eligibility for free.",
+      'faq.q4.q': "Will we need to change our existing systems?",
+      'faq.q4.a': "No. Solutions are deployed alongside your existing systems and connect to them — nothing needs to be rebuilt.",
+      'faq.q5.q': "How long does deployment take?",
+      'faq.q5.a': "A single process 2–3 weeks, an assistant 3–5 weeks, several processes with integrations 8–12 weeks.",
+      'faq.q6.q': "Will AI replace our employees?",
+      'faq.q6.a': "No. It takes over the routine: data entry, drafts, standard replies. Your people always have the final word, and get time back for work that creates value.",
+      'faq.q7.q': "Who maintains the solution after launch?",
+      'faq.q7.a': "We do. Monthly maintenance covers monitoring, updates and improvements based on real use, plus a monthly report on hours saved.",
+      'contact.title': "Let’s start with a 30-minute call",
+      'contact.body': "Tell us how your processes run today and we’ll show you what can be automated and how much it would save. No commitment.",
+      'contact.phone_label': "Phone",
+      'contact.email_label': "Email",
+      'contact.hours_label': "Hours",
+      'contact.hours_value': "Mon–Fri 8:00–18:00",
+      'contact.region_label': "Region",
+      'contact.region_value': "All of Lithuania, we come to you",
+      'footer.contact': "Contact",
+      'footer.sheet': "Sheet",
+      'footer.scale': "Scale",
+      'footer.place': "Place, year",
+      'footer.tagline': "AI solutions for manufacturers and wholesalers",
+      'footer.legal': "a trade name of UAB „Polana“",
+      'footer.code': "Company code",
+      'footer.vat': "VAT code",
+      'facts.from': "from",
+      'services.s5.title': "Repeat-order reminders",
+      'services.s5.body': "From purchase history the system sees when a customer is due to reorder and prepares a reminder with their usual items. Extra sales without extra calls.",
+      'services.s6.title': "Overdue payments",
+      'services.s6.body': "Polite automatic reminders to customers about overdue invoices, plus a weekly summary for management: who owes what, and how many days late.",
+      'calc.opt.pakartotiniai.title': "Repeat-order reminders",
+      'calc.opt.pakartotiniai.note': "based on purchase history",
+      'calc.opt.mokejimai.title': "Overdue payment reminders",
+      'calc.opt.mokejimai.note': "reminders plus a management summary",
+      'calc.step2.hint': "Add-ons become available once you pick at least one process.",
+      'calc.result.title': "Estimate",
+      'parama.for': "Manufacturers only",
+      'parama.fig1': "per project",
+      'parama.fig2': "of eligible costs",
+      'parama.fig3': "application window",
+      'pricing.lead': "The price is fixed before work starts. Every solution comes with monthly maintenance.",
+      'pricing.month': "mo",
+      'process.p4.title': "Maintenance",
+      'process.p4.body': "We monitor, update and improve it based on real use. Every month you get a report on hours saved.",
+      'process.p4.meta': "€200–400/mo"
     }
   };
 
@@ -355,7 +479,7 @@
     var dict = translations[lang] || translations.lt;
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var key = el.getAttribute('data-i18n');
-      if (dict[key] !== undefined) {
+      if (dict[key] !== undefined && el.textContent !== dict[key]) {
         el.textContent = dict[key];
       }
     });
@@ -363,6 +487,7 @@
     var metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc && dict['meta.description']) metaDesc.setAttribute('content', dict['meta.description']);
     document.documentElement.setAttribute('lang', lang);
+    try { document.dispatchEvent(new CustomEvent('procesa:lang', { detail: lang })); } catch (e) {}
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
     });
@@ -405,11 +530,13 @@
     burger.setAttribute('aria-expanded', 'false');
     mobileNav.classList.remove('is-open');
     mobileNav.setAttribute('aria-hidden', 'true');
+    mobileNav.setAttribute('inert', '');
   }
   function openMenu() {
     burger.setAttribute('aria-expanded', 'true');
     mobileNav.classList.add('is-open');
     mobileNav.setAttribute('aria-hidden', 'false');
+    mobileNav.removeAttribute('inert');
   }
   if (burger && mobileNav) {
     burger.addEventListener('click', function () {
@@ -463,8 +590,10 @@
   /* =========================================================
      Count-up counters (fact strip)
      ========================================================= */
+  /* Thousands separated by a space, as in Lithuanian; no Intl start-up cost. */
   function formatNumber(n) {
-    return n.toLocaleString('lt-LT').replace(/\xa0/g, ' ');
+    var str = String(Math.round(n));
+    return str.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   }
   function animateCounter(el) {
     var to = parseFloat(el.getAttribute('data-to'));
@@ -517,181 +646,248 @@
   }
 
   /* =========================================================
-     Calculator
+     Calculator — order-sheet style estimate
      ========================================================= */
+  var STRIP = '<span class="odo__s"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span>';
+  function setOdo(el, value) {
+    var str = formatNumber(value);
+    var target = str.replace(/\D/g, '').split('').map(Number);
+    var shape = str.replace(/\d/g, '0');
+    var prev = el._digits || [];
+    if (el._shape !== shape) {
+      /* Rebuild columns; each starts on the digit that sat in the same
+         place (counted from the right) and rolls to its new value. */
+      var html = '', di = 0, n = target.length;
+      for (var i = 0; i < str.length; i++) {
+        var ch = str[i];
+        if (/\d/.test(ch)) {
+          var start = prev[prev.length - n + di];
+          html += '<span class="odo__d">' + STRIP.replace('class="odo__s"', 'class="odo__s" style="transform:translateY(' + (-(start || 0)) + 'em)"') + '</span>';
+          di++;
+        } else {
+          html += '<span class="odo__c">' + (ch === ' ' ? '\u2009' : ch) + '</span>';
+        }
+      }
+      el.innerHTML = html;
+      el._shape = shape;
+    }
+    var strips = el.querySelectorAll('.odo__s');
+    var apply = function () { strips.forEach(function (s, idx) { s.style.transform = 'translateY(' + (-target[idx]) + 'em)'; }); };
+    if (el._digits) requestAnimationFrame(function () { requestAnimationFrame(apply); }); else apply();
+    el._digits = target;
+  }
+
   var calcSection = document.getElementById('skaiciuokle');
-  if (calcSection) {
-    var processButtons = Array.prototype.slice.call(calcSection.querySelectorAll('.calc-option[data-id]:not(.calc-option--addon)'));
+  if (calcSection) (function () {
+    var processButtons = Array.prototype.slice.call(calcSection.querySelectorAll('.calc-option:not(.calc-option--addon)'));
     var addonButtons = Array.prototype.slice.call(calcSection.querySelectorAll('.calc-option--addon'));
-    var maintenanceInput = document.getElementById('calc-maintenance');
-    var maintenanceValueEl = document.getElementById('calc-maintenance-value');
+    var addonHint = document.getElementById('calc-addon-hint');
     var maintenanceEchoEl = document.getElementById('calc-maintenance-echo');
+    var linesEl = document.getElementById('calc-lines');
+    var emptyEl = document.getElementById('calc-empty');
     var minEl = document.getElementById('calc-min');
     var maxEl = document.getElementById('calc-max');
     var weeksEl = document.getElementById('calc-weeks');
+    var discountEl = document.getElementById('calc-discount');
     var paramaToggle = document.getElementById('parama-toggle');
     var paramaResult = document.getElementById('calc-parama-result');
     var paramaEligibleEl = document.getElementById('calc-parama-eligible');
     var paramaSmallerEl = document.getElementById('calc-parama-smaller');
     var ctaEl = document.getElementById('calc-cta');
-    var totalValueEl = ctaEl ? ctaEl.closest('.calc-result').querySelector('.calc-result__value') : null;
+    var receipt = calcSection.querySelector('.receipt');
+    var valueEl = calcSection.querySelector('.receipt__value');
 
-    var PARAMA_THRESHOLD = 21000;
+    var PARAMA_THRESHOLD = 15000;
+    var BUNDLE_DISCOUNT = 0.1;
 
-    function toggleOption(btn) {
-      var pressed = btn.getAttribute('aria-pressed') === 'true';
-      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
-      recalc();
+    /* Mobile dock: keeps the running total visible while the receipt is off screen. */
+    var dock = document.getElementById('calc-dock');
+    var dockSum = document.getElementById('calc-dock-sum');
+    var sectionVisible = false, receiptVisible = false, hasSelection = false;
+    function updateDock() {
+      if (!dock) return;
+      var on = sectionVisible && !receiptVisible && hasSelection && window.innerWidth <= 1080;
+      dock.classList.toggle('is-on', on);
+      dock.setAttribute('aria-hidden', on ? 'false' : 'true');
+      dock.tabIndex = on ? 0 : -1;
     }
-    processButtons.concat(addonButtons).forEach(function (btn) {
-      btn.addEventListener('click', function () { toggleOption(btn); });
-    });
+    if (dock && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { sectionVisible = e[0].isIntersecting; updateDock(); }, { rootMargin: '-30% 0px -30% 0px' }).observe(calcSection.querySelector('.calculator'));
+      new IntersectionObserver(function (e) { receiptVisible = e[0].isIntersecting; updateDock(); }, { threshold: 0.15 }).observe(receipt);
+      window.addEventListener('resize', updateDock);
+    }
 
-    if (maintenanceInput) {
-      maintenanceInput.addEventListener('input', function () {
-        var val = maintenanceInput.value + ' €/mėn.';
-        if (maintenanceValueEl) maintenanceValueEl.textContent = val;
-        if (maintenanceEchoEl) maintenanceEchoEl.textContent = val;
-        updateMailto();
+    function dict() { return translations[currentLang] || translations.lt; }
+    function pressed(list) { return list.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; }); }
+    function title(b) { return b.querySelector('.calc-option__title').textContent.trim(); }
+    function range(b) { return [parseInt(b.getAttribute('data-price-min'), 10), parseInt(b.getAttribute('data-price-max'), 10)]; }
+    function money(a, b) { return (a === b ? formatNumber(a) : formatNumber(a) + '–' + formatNumber(b)) + ' €'; }
+    function wk(a, b) { return '~' + a + '–' + b + (currentLang === 'en' ? ' wks' : ' sav.'); }
+
+    function updateAddonAvailability() {
+      var any = pressed(processButtons).length > 0;
+      addonButtons.forEach(function (b) {
+        b.disabled = !any;
+        if (!any) b.setAttribute('aria-pressed', 'false');
+      });
+      if (addonHint) addonHint.hidden = any;
+    }
+
+    function computeTermTier(sel) {
+      var count = sel.length;
+      if (count === 0) return [0, 0];
+      var hasAsistentas = sel.some(function (b) { return b.getAttribute('data-id') === 'asistentas'; });
+      var hasIntegracija = pressed(addonButtons).some(function (b) { return b.getAttribute('data-id') === 'integracija'; });
+      if (count >= 3 || hasAsistentas) return [4, 6];
+      if (count === 2 || (count === 1 && hasIntegracija)) return [3, 5];
+      return [2, 3];
+    }
+
+    function computeTotals(sel, addons) {
+      var pMin = 0, pMax = 0, aMin = 0, aMax = 0;
+      sel.forEach(function (b) { var r = range(b); pMin += r[0]; pMax += r[1]; });
+      var discounted = sel.length >= 2;
+      if (discounted) { pMin = Math.round(pMin * (1 - BUNDLE_DISCOUNT)); pMax = Math.round(pMax * (1 - BUNDLE_DISCOUNT)); }
+      addons.forEach(function (b) { var r = range(b); aMin += r[0]; aMax += r[1]; });
+      var tier = computeTermTier(sel);
+      return { min: pMin + aMin, max: pMax + aMax, weeksMin: tier[0], weeksMax: tier[1], discounted: discounted };
+    }
+
+    function renderLines(items) {
+      var existing = {};
+      Array.prototype.forEach.call(linesEl.children, function (li) { existing[li.getAttribute('data-id')] = li; });
+      var keep = {};
+      items.forEach(function (b, idx) {
+        var id = b.getAttribute('data-id');
+        keep[id] = true;
+        var li = existing[id];
+        var r = range(b);
+        var isAddon = b.classList.contains('calc-option--addon');
+        var text = '<span class="receipt__name">' + (isAddon ? '+ ' : '') + title(b) + '</span><span class="receipt__amt">' + money(r[0], r[1]) + '</span>';
+        if (!li || li.classList.contains('is-leaving')) {
+          li = document.createElement('li');
+          li.setAttribute('data-id', id);
+          li.className = 'receipt__line is-entering';
+          li.innerHTML = text;
+          var next = linesEl.children[idx];
+          linesEl.insertBefore(li, next || null);
+          requestAnimationFrame(function () { requestAnimationFrame(function () { li.classList.remove('is-entering'); }); });
+        } else {
+          li.innerHTML = text;
+        }
+      });
+      Object.keys(existing).forEach(function (id) {
+        if (!keep[id]) {
+          var li = existing[id];
+          if (li.classList.contains('is-leaving')) return;
+          li.classList.add('is-leaving');
+          setTimeout(function () { if (li.parentNode) li.parentNode.removeChild(li); }, prefersReducedMotion ? 0 : 280);
+        }
       });
     }
 
-    if (paramaToggle) {
-      paramaToggle.addEventListener('change', function () {
-        recalc();
-      });
-    }
-
-    function buildMailBody(selectedProcessTitles, selectedAddonTitles, min, max, weeksMin, weeksMax, maintenance, paramaInterested) {
-      var dict = translations[currentLang] || translations.lt;
-      var lines = [];
-      lines.push(dict['calc.mail.processes'] + ': ' + (selectedProcessTitles.length ? selectedProcessTitles.join(', ') : dict['calc.mail.none']));
-      lines.push(dict['calc.mail.addons'] + ': ' + (selectedAddonTitles.length ? selectedAddonTitles.join(', ') : dict['calc.mail.none']));
-      lines.push(dict['calc.mail.maintenance'] + ': ' + maintenance + ' €/mėn.');
+    function buildMailBody(sel, addons, t, maintenance, paramaInterested) {
+      var d = dict(), lines = [];
+      lines.push(d['calc.mail.processes'] + ': ' + (sel.length ? sel.map(title).join(', ') : d['calc.mail.none']));
+      lines.push(d['calc.mail.addons'] + ': ' + (addons.length ? addons.map(title).join(', ') : d['calc.mail.none']));
+      lines.push(d['calc.mail.maintenance'] + ': ' + maintenanceLabel());
       lines.push('');
-      lines.push(dict['calc.mail.price'] + ': ' + formatNumber(min) + '–' + formatNumber(max) + ' €');
-      lines.push(dict['calc.mail.weeks'] + ': ~' + weeksMin + '–' + weeksMax + (currentLang === 'en' ? ' wks' : ' sav.'));
-      if (paramaInterested) {
-        lines.push('');
-        lines.push(dict['calc.mail.parama']);
-      }
-      return lines.join('\n');
+      lines.push(d['calc.mail.price'] + ': ' + formatNumber(t.min) + '–' + formatNumber(t.max) + ' €');
+      if (t.discounted) lines.push(d['calc.mail.discount']);
+      lines.push(d['calc.mail.weeks'] + ': ' + wk(t.weeksMin, t.weeksMax));
+      if (paramaInterested) { lines.push(''); lines.push(d['calc.mail.parama']); }
+      return lines.join('\r\n');
     }
 
-    function updateMailto() {
-      if (!ctaEl) return;
-      var selectedProcesses = processButtons.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; });
-      var selectedAddons = addonButtons.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; });
-      var titles = function (list) { return list.map(function (b) { return b.querySelector('.calc-option__title').textContent.trim(); }); };
-      var dict = translations[currentLang] || translations.lt;
-
-      if (selectedProcesses.length === 0) {
-        ctaEl.setAttribute('aria-disabled', 'true');
-        ctaEl.setAttribute('href', '#skaiciuokle');
-        return;
-      }
-      ctaEl.removeAttribute('aria-disabled');
-
-      var totals = computeTotals(selectedProcesses, selectedAddons);
-      var maintenance = maintenanceInput ? maintenanceInput.value : 300;
-      var body = buildMailBody(
-        titles(selectedProcesses), titles(selectedAddons),
-        totals.min, totals.max, totals.weeksMin, totals.weeksMax,
-        maintenance, paramaToggle && paramaToggle.checked
-      );
-      var subject = dict['calc.mail.subject'];
-      ctaEl.setAttribute('href', 'mailto:nikita@procesaa.lt?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body));
-    }
-
-    function computeTotals(selectedProcesses, selectedAddons) {
-      var min = 0, max = 0, weeksMin = 0, weeksMax = 0;
-      selectedProcesses.forEach(function (b) {
-        min += parseInt(b.getAttribute('data-price-min'), 10);
-        max += parseInt(b.getAttribute('data-price-max'), 10);
-        weeksMin = Math.max(weeksMin, parseInt(b.getAttribute('data-weeks-min'), 10));
-        weeksMax = Math.max(weeksMax, parseInt(b.getAttribute('data-weeks-max'), 10));
-      });
-      selectedAddons.forEach(function (b) {
-        min += parseInt(b.getAttribute('data-price-min'), 10);
-        max += parseInt(b.getAttribute('data-price-max'), 10);
-        var wMin = b.getAttribute('data-weeks-min');
-        var wMax = b.getAttribute('data-weeks-max');
-        if (wMin && wMax) { weeksMin += parseInt(wMin, 10); weeksMax += parseInt(wMax, 10); }
-      });
-      if (selectedProcesses.length >= 2) { weeksMin += 1; weeksMax += 2; }
-      return { min: min, max: max, weeksMin: weeksMin, weeksMax: weeksMax };
-    }
+    function maintenanceLabel() { return '200–400 €/' + (currentLang === 'en' ? 'mo' : 'mėn.'); }
 
     function recalc() {
-      var selectedProcesses = processButtons.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; });
-      var selectedAddons = addonButtons.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; });
-      var dict = translations[currentLang] || translations.lt;
-
-      if (selectedProcesses.length === 0) {
-        if (totalValueEl) totalValueEl.textContent = dict['calc.result.empty'];
-        if (weeksEl) weeksEl.textContent = '—';
-      } else {
-        var totals = computeTotals(selectedProcesses, selectedAddons);
-        if (minEl && maxEl) {
-          if (totalValueEl && !totalValueEl.querySelector('#calc-min')) {
-            totalValueEl.innerHTML = '<span data-i18n="calc.result.from">' + dict['calc.result.from'] + '</span> <span id="calc-min" class="calc-result__num">0</span> – <span id="calc-max" class="calc-result__num">0</span> €';
-            minEl = document.getElementById('calc-min');
-            maxEl = document.getElementById('calc-max');
-          }
-          animateValueTo(minEl, totals.min, 500);
-          animateValueTo(maxEl, totals.max, 500);
-        }
-        if (weeksEl) weeksEl.textContent = '~' + totals.weeksMin + '–' + totals.weeksMax + (currentLang === 'en' ? ' wks' : ' sav.');
-      }
+      var sel = pressed(processButtons), addons = pressed(addonButtons);
+      var t = computeTotals(sel, addons);
+      var empty = sel.length === 0;
+      renderLines(sel.concat(addons));
+      emptyEl.hidden = !empty;
+      receipt.classList.toggle('is-empty', empty);
+      setOdo(minEl, t.min);
+      setOdo(maxEl, t.max);
+      valueEl.setAttribute('aria-label', empty ? dict()['calc.result.empty'] : formatNumber(t.min) + '–' + formatNumber(t.max) + ' €');
+      weeksEl.textContent = empty ? '—' : wk(t.weeksMin, t.weeksMax);
+      discountEl.hidden = !t.discounted;
+      maintenanceEchoEl.textContent = maintenanceLabel();
 
       if (paramaToggle && paramaToggle.checked) {
         paramaResult.hidden = false;
-        var totals2 = computeTotals(selectedProcesses, selectedAddons);
-        if (totals2.max >= PARAMA_THRESHOLD) {
-          paramaEligibleEl.hidden = false;
-          paramaSmallerEl.hidden = true;
-        } else {
-          paramaEligibleEl.hidden = true;
-          paramaSmallerEl.hidden = false;
-        }
+        var big = t.max >= PARAMA_THRESHOLD;
+        paramaEligibleEl.hidden = !big;
+        paramaSmallerEl.hidden = big;
       } else if (paramaResult) {
         paramaResult.hidden = true;
       }
 
-      updateMailto();
+      if (dockSum) dockSum.textContent = empty ? '—' : formatNumber(t.min) + '–' + formatNumber(t.max) + ' €';
+      hasSelection = !empty;
+      updateDock();
+      if (empty) {
+        ctaEl.setAttribute('aria-disabled', 'true');
+        ctaEl.setAttribute('href', '#skaiciuokle');
+      } else {
+        ctaEl.removeAttribute('aria-disabled');
+        var body = buildMailBody(sel, addons, t, null, paramaToggle && paramaToggle.checked);
+        ctaEl.setAttribute('href', 'mailto:info@procesaa.lt?subject=' + encodeURIComponent(dict()['calc.mail.subject']) + '&body=' + encodeURIComponent(body));
+      }
     }
 
-    window.__procesaRecalcCalculator = recalc;
+    function toggle(btn, force) {
+      var on = force !== undefined ? force : btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      updateAddonAvailability();
+      recalc();
+    }
+    processButtons.concat(addonButtons).forEach(function (btn) {
+      btn.addEventListener('click', function () { toggle(btn); });
+    });
+
+    if (paramaToggle) paramaToggle.addEventListener('change', recalc);
+    ctaEl.addEventListener('click', function (e) { if (ctaEl.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+
+    window.__procesaRecalcCalculator = function () { recalc(); };
+    updateAddonAvailability();
     recalc();
 
-    /* Hero teaser */
+    /* Hero quick-estimate rail: same prices as the full calculator, and
+       picking a process there pre-selects it here. */
     var teaserButtons = Array.prototype.slice.call(document.querySelectorAll('.calc-teaser__opt'));
     var teaserMinEl = document.getElementById('teaser-min');
     var teaserMaxEl = document.getElementById('teaser-max');
-    var teaserRanges = {
-      uzklausos: [1500, 2500],
-      pasiulymai: [2000, 3500],
-      dokumentai: [1500, 2500],
-      asistentas: [2500, 4000]
-    };
     teaserButtons.forEach(function (btn) {
       btn.addEventListener('click', function () {
         teaserButtons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
         btn.setAttribute('aria-pressed', 'true');
         var id = btn.getAttribute('data-teaser-id');
-        var range = teaserRanges[id];
-        if (range && teaserMinEl && teaserMaxEl) {
-          animateValueTo(teaserMinEl, range[0], 350);
-          animateValueTo(teaserMaxEl, range[1], 350);
-        }
         var target = processButtons.filter(function (b) { return b.getAttribute('data-id') === id; })[0];
-        if (target && target.getAttribute('aria-pressed') !== 'true') {
-          target.setAttribute('aria-pressed', 'true');
-          recalc();
-        }
+        if (!target) return;
+        var r = range(target);
+        animateValueTo(teaserMinEl, r[0], 400);
+        animateValueTo(teaserMaxEl, r[1], 400);
+        if (target.getAttribute('aria-pressed') !== 'true') toggle(target, true);
       });
     });
-  }
+  })();
+
+  /* =========================================================
+     In-view markers for drawn lines (spec strip, grant dates)
+     ========================================================= */
+  (function () {
+    var els = document.querySelectorAll('.spec-strip, .pfig--dates');
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('is-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.4 });
+    els.forEach(function (el) { io.observe(el); });
+  })();
 
   /* =========================================================
      FAQ accordion
@@ -702,4 +898,486 @@
       trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
     });
   });
+
+  /* =========================================================
+     Hero demo — an incoming email becomes order lines.
+     Time only advances while the panel is on screen and the tab
+     is visible; reduced-motion users get the finished state.
+     ========================================================= */
+  var SCENARIOS = [
+    {
+      avatar: 'R', from: 'Rasa', org: 'UAB „Švaros linija“', clock: '08:47',
+      body: ['Laba diena, atvežkit ', ['10 dėžių', 1], ' ', ['nitrilinių pirštinių M', 1, true], ' ir ', ['5 rulonus', 2], ' ', ['stretch plėvelės 500 mm', 2, true], '. Jei galima — ', ['iki penktadienio', 0], '. Ačiū!'],
+      rows: [
+        { name: { lt: 'Nitrilinės pirštinės M, 100 vnt.', en: 'Nitrile gloves M, 100 pcs' }, code: 'PIR-NIT-M', qty: { lt: '10 dėž.', en: '10 box' }, n: 10, price: 5.9 },
+        { name: { lt: 'Stretch plėvelė 500 mm, 23 µm', en: 'Stretch film 500 mm, 23 µm' }, code: 'PLV-STR-500', qty: { lt: '5 rul.', en: '5 rolls' }, n: 5, price: 12.4 }
+      ]
+    },
+    {
+      avatar: 'T', from: 'Tomas', org: 'UAB „Statmeta“', clock: '09:12',
+      body: ['Sveiki, reikėtų ', ['40 vnt.', 1], ' ', ['kvadratinio vamzdžio 40×40×2', 1, true], ' ir ', ['12 lakštų', 2], ' ', ['cinkuotos skardos 2 mm', 2, true], '. Pristatymas į Kauną ', ['kitą savaitę', 0], '.'],
+      rows: [
+        { name: { lt: 'Vamzdis kvadratinis 40×40×2, 6 m', en: 'Square tube 40×40×2, 6 m' }, code: 'VMZ-40402-6', qty: { lt: '40 vnt.', en: '40 pcs' }, n: 40, price: 23.6 },
+        { name: { lt: 'Skarda cinkuota 2 mm, 1250×2500', en: 'Galvanised sheet 2 mm, 1250×2500' }, code: 'SKR-ZN2-1225', qty: { lt: '12 lak.', en: '12 sht' }, n: 12, price: 78 }
+      ]
+    },
+    {
+      avatar: 'A', from: 'Anna', org: 'SIA „Baltic Sew“', clock: '10:05',
+      body: ['Hello, please send ', ['300 m', 1], ' of ', ['cotton canvas 280 g/m²', 1, true], ', natural, and ', ['1 200 pcs', 2], ' ', ['metal buttons 15 mm', 2, true], '. Delivery to Riga ', ['by 14 March', 0], '.'],
+      rows: [
+        { name: { lt: 'Medvilninis brezentas 280 g/m², natūralus', en: 'Cotton canvas 280 g/m², natural' }, code: 'AUD-CNV-280N', qty: { lt: '300 m', en: '300 m' }, n: 300, price: 4.85 },
+        { name: { lt: 'Metalinės sagos 15 mm', en: 'Metal buttons 15 mm' }, code: 'SAG-MET-15', qty: { lt: '1 200 vnt.', en: '1,200 pcs' }, n: 1200, price: 0.09 }
+      ]
+    }
+  ];
+
+  function fmtMoney(v) {
+    if (currentLang === 'en') {
+      return '€' + v.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+    return v.toLocaleString('lt-LT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace(/[   ]/g, ' ') + ' €';
+  }
+
+  var demo = document.getElementById('demo');
+  if (demo) (function () {
+    var bodyEl = document.getElementById('demo-body');
+    var rowsEl = document.getElementById('demo-rows');
+    var stepsEl = document.getElementById('demo-steps');
+    var stepItems = stepsEl ? Array.prototype.slice.call(stepsEl.children) : [];
+    var clientEl = document.getElementById('demo-client');
+    var clientNameEl = document.getElementById('demo-client-name');
+    var totalEl = document.getElementById('demo-total');
+    var fromEl = document.getElementById('demo-from');
+    var orgEl = document.getElementById('demo-org');
+    var avatarEl = document.getElementById('demo-avatar');
+    var clockEl = document.getElementById('demo-clock');
+    var current = null;
+    var currentTotal = 0;
+
+    var inView = false;
+    var playing = function () { return inView && !document.hidden; };
+
+    /* A sleep that only counts time while the demo is actually visible. */
+    function wait(ms) {
+      return new Promise(function (resolve) {
+        var left = ms, last = performance.now();
+        (function tick() {
+          var now = performance.now();
+          if (playing()) left -= (now - last);
+          last = now;
+          if (left <= 0) resolve();
+          else setTimeout(tick, Math.min(left, 120));
+        })();
+      });
+    }
+
+    function setSteps(n) {
+      stepsEl.style.setProperty('--p', n / 4);
+      stepItems.forEach(function (li, i) {
+        li.classList.toggle('is-done', i < n);
+        li.classList.toggle('is-current', i === Math.max(n - 1, 0));
+      });
+    }
+
+    function rowHTML(r, i) {
+      var sum = r.n * r.price;
+      return '<span class="c-n"><i>' + (i + 1) + '</i></span>' +
+        '<span class="c-item"><b data-row-name>' + r.name[currentLang] + '</b><code>' + r.code + '</code></span>' +
+        '<span class="c-qty" data-row-qty>' + r.qty[currentLang] + '</span>' +
+        '<span class="c-price" data-row-price>' + fmtMoney(r.price) + '</span>' +
+        '<span class="c-sum" data-row-sum>' + fmtMoney(sum) + '</span>';
+    }
+
+    function buildBody(sc) {
+      bodyEl.textContent = '';
+      return sc.body.map(function (seg) {
+        var isTok = Array.isArray(seg);
+        var span = document.createElement('span');
+        var text = document.createTextNode('');
+        span.appendChild(text);
+        if (isTok) {
+          span.className = 'tok';
+          span.setAttribute('data-row', seg[1]);
+          if (seg[2]) {
+            var n = document.createElement('span');
+            n.className = 'tok__n';
+            n.textContent = seg[1];
+            span.appendChild(n);
+            span.setAttribute('data-n', '1');
+          }
+        }
+        bodyEl.appendChild(span);
+        return { el: span, text: text, full: isTok ? seg[0] : seg };
+      });
+    }
+
+    function setMeta(sc) {
+      fromEl.textContent = sc.from;
+      orgEl.textContent = sc.org;
+      avatarEl.textContent = sc.avatar;
+      clockEl.textContent = sc.clock;
+      clientNameEl.textContent = sc.org;
+    }
+
+    function reset() {
+      demo.classList.remove('is-ready');
+      clientEl.classList.remove('is-in');
+      rowsEl.textContent = '';
+      bodyEl.textContent = '';
+      currentTotal = 0;
+      totalEl.textContent = fmtMoney(0);
+      setSteps(0);
+    }
+
+    function countTo(el, to, ms) {
+      return new Promise(function (resolve) {
+        var start = null;
+        function tick(now) {
+          if (start === null) start = now;
+          var p = Math.min((now - start) / ms, 1);
+          var e = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmtMoney(to * e);
+          if (p < 1) requestAnimationFrame(tick); else { el.textContent = fmtMoney(to); resolve(); }
+        }
+        requestAnimationFrame(tick);
+      });
+    }
+
+    function renderFinal(sc) {
+      reset();
+      current = sc;
+      setMeta(sc);
+      var segs = buildBody(sc);
+      segs.forEach(function (s) { s.text.nodeValue = s.full; });
+      bodyEl.querySelectorAll('.tok').forEach(function (t) { t.classList.add('is-found', 'is-linked'); });
+      clientEl.classList.add('is-in');
+      sc.rows.forEach(function (r, i) {
+        var row = document.createElement('div');
+        row.className = 'demo__row is-in';
+        row.innerHTML = rowHTML(r, i);
+        rowsEl.appendChild(row);
+        currentTotal += r.n * r.price;
+      });
+      totalEl.textContent = fmtMoney(currentTotal);
+      setSteps(4);
+      demo.classList.add('is-ready');
+    }
+
+    async function play(sc) {
+      reset();
+      current = sc;
+      setMeta(sc);
+      await wait(350);
+
+      var segs = buildBody(sc);
+      var caret = document.createElement('span');
+      caret.className = 'caret';
+      for (var s = 0; s < segs.length; s++) {
+        var seg = segs[s];
+        seg.el.insertBefore(caret, seg.el.firstChild.nextSibling);
+        for (var c = 0; c < seg.full.length; c++) {
+          seg.text.nodeValue += seg.full[c];
+          var ch = seg.full[c];
+          var d = 24 + Math.random() * 22;
+          if (ch === ',' || ch === '.' || ch === '!') d += 170;
+          await wait(d);
+        }
+      }
+      await wait(250);
+      caret.remove();
+      setSteps(1);
+      await wait(450);
+
+      var toks = Array.prototype.slice.call(bodyEl.querySelectorAll('.tok'));
+      for (var t = 0; t < toks.length; t++) {
+        toks[t].classList.add('is-found');
+        await wait(190);
+      }
+      setSteps(2);
+      await wait(500);
+      clientEl.classList.add('is-in');
+      await wait(600);
+      setSteps(3);
+      await wait(250);
+
+      for (var r = 0; r < sc.rows.length; r++) {
+        var row = document.createElement('div');
+        row.className = 'demo__row';
+        row.innerHTML = rowHTML(sc.rows[r], r);
+        rowsEl.appendChild(row);
+        void row.offsetWidth;
+        row.classList.add('is-in');
+        bodyEl.querySelectorAll('.tok[data-row="' + (r + 1) + '"]').forEach(function (el) { el.classList.add('is-linked'); });
+        currentTotal += sc.rows[r].n * sc.rows[r].price;
+        await wait(800);
+      }
+      await countTo(totalEl, currentTotal, 650);
+      setSteps(4);
+      demo.classList.add('is-ready');
+      await wait(4600);
+      demo.classList.add('is-fading');
+      await wait(480);
+      demo.classList.remove('is-fading');
+    }
+
+    var started = false;
+    async function loop() {
+      var i = 0;
+      while (true) {
+        await play(SCENARIOS[i % SCENARIOS.length]);
+        i++;
+      }
+    }
+
+    document.addEventListener('procesa:lang', function () {
+      if (!current) return;
+      var rows = rowsEl.querySelectorAll('.demo__row');
+      rows.forEach(function (row, i) {
+        var r = current.rows[i];
+        if (!r) return;
+        row.querySelector('[data-row-name]').textContent = r.name[currentLang];
+        row.querySelector('[data-row-qty]').textContent = r.qty[currentLang];
+        row.querySelector('[data-row-price]').textContent = fmtMoney(r.price);
+        row.querySelector('[data-row-sum]').textContent = fmtMoney(r.n * r.price);
+      });
+      totalEl.textContent = fmtMoney(currentTotal);
+    });
+
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      inView = true;
+      renderFinal(SCENARIOS[0]);
+      return;
+    }
+
+    reset();
+    setMeta(SCENARIOS[0]);
+    new IntersectionObserver(function (entries) {
+      inView = entries[0].isIntersecting;
+      if (inView && !started) {
+        started = true;
+        setTimeout(loop, 900);
+      }
+    }, { threshold: 0.25 }).observe(demo);
+  })();
+
+  /* =========================================================
+     Segmented control thumb (quick estimate rail)
+     ========================================================= */
+  var seg = document.getElementById('teaser-seg');
+  if (seg) (function () {
+    var thumb = seg.querySelector('.seg__thumb');
+    function place(animate) {
+      var btn = seg.querySelector('[aria-pressed="true"]');
+      if (!btn || !thumb) return;
+      if (!animate) thumb.style.transition = 'none';
+      thumb.style.width = btn.offsetWidth + 'px';
+      thumb.style.height = btn.offsetHeight + 'px';
+      thumb.style.transform = 'translate(' + btn.offsetLeft + 'px,' + btn.offsetTop + 'px)';
+      if (!animate) { void thumb.offsetWidth; thumb.style.transition = ''; }
+    }
+    seg.addEventListener('click', function (e) {
+      if (e.target.closest('.seg__opt')) requestAnimationFrame(function () { place(true); });
+    });
+    window.addEventListener('resize', function () { place(false); });
+    document.addEventListener('procesa:lang', function () { place(false); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { place(false); });
+    place(false);
+  })();
+
+
+
+  /* =========================================================
+     Motion layer — GSAP is loaded after the page has rendered,
+     in idle time, so it never competes with the first paint.
+     ========================================================= */
+  function initMotion() {
+    /* =========================================================
+       Story — pinned, scrubbed scene on desktop; simple reveals
+       on smaller screens and for reduced motion.
+       ========================================================= */
+    var story = document.getElementById('kaip');
+    if (story) (function () {
+      var clock = document.getElementById('story-clock');
+      var manualRows = story.querySelectorAll('.ledger--manual .ledger__row');
+      var autoRows = story.querySelectorAll('.ledger--auto .ledger__row');
+      var ledgerManual = story.querySelector('.ledger--manual');
+      var ledgerAuto = story.querySelector('.ledger--auto');
+      var fillManual = story.querySelector('.sbar--manual .sbar__track i');
+      var fillAuto = story.querySelector('.sbar--auto .sbar__track i');
+      var bars = story.querySelector('.story__bars');
+      var week = story.querySelector('.story__week');
+      var sums = story.querySelectorAll('.ledger__sum');
+      var steps = [2, 4, 3, 5, 2];
+
+      function fmtClock(min) {
+        var total = Math.round(min * 60);
+        var m = Math.floor(total / 60), s = total % 60;
+        return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+      }
+
+      function simpleReveal() {
+        if (!('IntersectionObserver' in window) || prefersReducedMotion) {
+          story.querySelectorAll('.ledger, .story__bars').forEach(function (el) { el.classList.add('is-in'); });
+          return;
+        }
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.3 });
+        story.querySelectorAll('.ledger, .story__bars').forEach(function (el) { io.observe(el); });
+      }
+
+      if (!(window.gsap && window.ScrollTrigger) || prefersReducedMotion) { simpleReveal(); return; }
+
+      var mm = gsap.matchMedia();
+      mm.add('(min-width: 981px) and (min-height: 640px)', function () {
+        story.classList.add('story--pinned');
+        var t = { v: 0 };
+        var render = function () { clock.textContent = fmtClock(t.v); };
+
+        gsap.set(manualRows, { opacity: 0, y: 14 });
+        gsap.set(autoRows, { opacity: 0, y: 14 });
+        gsap.set(ledgerAuto, { opacity: 0, y: 40 });
+        gsap.set(sums, { opacity: 0 });
+        gsap.set(week, { opacity: 0, y: 10 });
+        gsap.set(fillManual, { '--f': 0 });
+        gsap.set(fillAuto, { '--f': 0 });
+        gsap.set(manualRows, { '--s': 0 });
+        render();
+
+        var tl = gsap.timeline({
+          defaults: { ease: 'power2.out' },
+          scrollTrigger: {
+            trigger: story,
+            start: 'top top',
+            end: '+=230%',
+            pin: story.querySelector('.story__pin'),
+            scrub: 1,
+            anticipatePin: 1,
+            invalidateOnRefresh: true
+          }
+        });
+
+        var acc = 0;
+        manualRows.forEach(function (row, i) {
+          acc += steps[i];
+          var at = i * 0.9;
+          tl.to(row, { opacity: 1, y: 0, duration: 0.6 }, at)
+            .to(t, { v: acc, duration: 0.9, ease: 'none', onUpdate: render }, at)
+            .to(fillManual, { '--f': acc / 16, duration: 0.9, ease: 'none' }, at);
+        });
+        tl.to(sums[0], { opacity: 1, duration: 0.5 }, 4.6)
+          .to({}, { duration: 0.8 })
+          .to(manualRows, { '--s': 1, opacity: 0.45, duration: 0.5, stagger: 0.12, ease: 'power1.inOut' }, 6)
+          .to(ledgerManual, { opacity: 0, y: -36, duration: 0.8, ease: 'power2.in' }, 7)
+          .to(ledgerAuto, { opacity: 1, y: 0, duration: 0.8 }, 7.4)
+          .to(autoRows, { opacity: 1, y: 0, duration: 0.5, stagger: 0.18 }, 7.6)
+          .to(t, { v: 2, duration: 1.2, ease: 'power1.inOut', onUpdate: render }, 7.6)
+          .fromTo(fillAuto, { '--f': 0 }, { '--f': 0.125, duration: 1.2 }, 7.6)
+          .to(sums[1], { opacity: 1, duration: 0.5 }, 8.6)
+          .to(week, { opacity: 1, y: 0, duration: 0.6 }, 9)
+          .to({}, { duration: 1 });
+
+        return function () {
+          story.classList.remove('story--pinned');
+          gsap.set([manualRows, autoRows, ledgerAuto, ledgerManual, sums, week, fillManual, fillAuto], { clearProps: 'all' });
+        };
+      });
+      mm.add('(max-width: 980px), (max-height: 639px)', function () {
+        simpleReveal();
+      });
+    })();
+
+    if (window.ScrollTrigger) {
+      ScrollTrigger.addEventListener('refresh', function () { document.dispatchEvent(new CustomEvent('procesa:remeasure')); });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ScrollTrigger.refresh(); });
+      ScrollTrigger.refresh();
+    }
+  }
+
+
+  /* =========================================================
+     Parallax + drawn lines — one passive scroll listener with
+     eased catch-up (the "slow float"), no library needed.
+     ========================================================= */
+  function initDrift() {
+    if (prefersReducedMotion) return;
+    var items = [];
+    document.querySelectorAll('[data-parallax]').forEach(function (el) {
+      items.push({ el: el, sec: el.closest('section') || el.closest('footer') || document.body, k: parseFloat(el.getAttribute('data-parallax')) * 0.55, cur: 0, mode: 'y' });
+    });
+    document.querySelectorAll('[data-parallax-self]').forEach(function (el) {
+      items.push({ el: el.querySelector('.demo__chrome') || el, sec: el.closest('section'), k: parseFloat(el.getAttribute('data-parallax-self')), cur: 0, mode: 'y' });
+    });
+    var processLine = document.querySelector('.process__line i');
+    if (processLine) items.push({ el: processLine, sec: document.querySelector('.process'), cur: 0, mode: 'draw', a: 0.8, b: 0.6, useBottom: true });
+    var tline = document.querySelector('.timeline');
+    if (tline) items.push({ el: tline, sec: tline, cur: 0, mode: 'draw', a: 0.75, b: 0.55, useBottom: true });
+    if (!items.length) return;
+
+    var vh = window.innerHeight, geo = new Map(), raf = null;
+    function measure() {
+      vh = window.innerHeight;
+      geo.clear();
+      items.forEach(function (it) {
+        if (geo.has(it.sec)) return;
+        var r = it.sec.getBoundingClientRect();
+        geo.set(it.sec, { top: r.top + window.scrollY, h: r.height });
+      });
+    }
+    function target(it) {
+      var g = geo.get(it.sec), y = window.scrollY;
+      if (it.mode === 'draw') {
+        var start = g.top - vh * it.a, end = g.top + g.h - vh * it.b;
+        return Math.min(Math.max((y - start) / (end - start), 0), 1);
+      }
+      var first = it.sec.classList && it.sec.classList.contains('hero');
+      var s0 = first ? g.top : g.top - vh, s1 = g.top + g.h;
+      var p = Math.min(Math.max((y - s0) / (s1 - s0), 0), 1);
+      return p * it.k * vh;
+    }
+    function frame() {
+      var moving = false;
+      items.forEach(function (it) {
+        var t = target(it);
+        var d = t - it.cur;
+        if (Math.abs(d) > (it.mode === 'draw' ? 0.001 : 0.15)) { it.cur += d * 0.09; moving = true; } else it.cur = t;
+        if (it.mode === 'draw') it.el.style.setProperty('--draw', it.cur.toFixed(4));
+        else it.el.style.transform = 'translate3d(0,' + it.cur.toFixed(2) + 'px,0)';
+      });
+      raf = moving ? requestAnimationFrame(frame) : null;
+    }
+    function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+    measure();
+    items.forEach(function (it) { it.cur = target(it); });
+    frame();
+    window.addEventListener('scroll', kick, { passive: true });
+    var rt;
+    window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { measure(); kick(); }, 150); });
+    window.addEventListener('load', function () { measure(); kick(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { measure(); kick(); });
+    /* Layout below can shift when the desktop story pins; re-measure then. */
+    document.addEventListener('procesa:remeasure', function () { measure(); kick(); });
+  }
+
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var el = document.createElement('script');
+      el.src = src; el.async = false;
+      el.onload = resolve; el.onerror = reject;
+      document.head.appendChild(el);
+    });
+  }
+  function bootMotion() {
+    initDrift();
+    var wantsPin = window.matchMedia('(min-width: 981px) and (min-height: 640px)').matches;
+    if (prefersReducedMotion || !wantsPin) { initMotion(); return; }
+    loadScript('vendor/gsap.min.js')
+      .then(function () { return loadScript('vendor/ScrollTrigger.min.js'); })
+      .then(initMotion, initMotion);
+  }
+  var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 200); };
+  if (document.readyState === 'complete') idle(bootMotion, { timeout: 1500 });
+  else window.addEventListener('load', function () { idle(bootMotion, { timeout: 1500 }); });
 })();

@@ -15,32 +15,30 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Procesa — DI sprendimai gamybos įmonėms | ES parama iki 70 000 €</title>
-<meta name="description" content="Diegiame dirbtinio intelekto sprendimus gamybos įmonėms — užklausų apdorojimas, sąmatos, dokumentai. Padedame pasiruošti ES paramai iki 70 000 € nuo 2027 m.">
+<title>Procesaa — DI automatizavimas gamybos ir didmeninės prekybos įmonėms</title>
+<meta name="description" content="Automatizuojame rankinį darbą gamybos ir didmeninės prekybos įmonėse: užsakymai iš el. pašto, pasiūlymai, dokumentai, klientų klausimai. Diegimas per 2–4 savaites.">
 <meta name="color-scheme" content="light dark">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="lt_LT">
-<meta property="og:title" content="Procesa — DI sprendimai gamybos įmonėms">
-<meta property="og:description" content="Automatizuojame procesus, kurie kasdien valgo Jūsų komandos laiką. Padedame pasiruošti ES paramai iki 70 000 €.">
-<meta property="og:site_name" content="Procesa">
+<meta property="og:title" content="Procesaa — DI automatizavimas gamybos ir didmeninės prekybos įmonėms">
+<meta property="og:description" content="Automatizuojame rankinį darbą gamybos ir didmeninės prekybos įmonėse: užsakymai iš el. pašto, pasiūlymai, dokumentai, klientų klausimai. Diegimas per 2–4 savaites.">
+<meta property="og:site_name" content="Procesaa">
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
+<link rel="preload" href="fonts/archivo-lat.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="page-grid" aria-hidden="true"></div>
 
 <a class="skip-link" href="#main" data-i18n="a11y.skip">Praleisti į turinį</a>
 
 <header class="site-header" id="site-header">
   <div class="wrap header-inner">
-    <a href="#" class="wordmark" aria-label="Procesa — pradžia">PROCESA</a>
+    <a href="#" class="wordmark" aria-label="Procesaa — pradžia">PROCESAA</a>
 
     <nav class="main-nav" id="main-nav" aria-label="Pagrindinė navigacija">
       <ul>
@@ -69,7 +67,7 @@
     </button>
   </div>
 
-  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true" inert>
     <ul>
       <li><a href="#paslaugos" data-i18n="nav.paslaugos">Paslaugos</a></li>
       <li><a href="#skaiciuokle" data-i18n="nav.skaiciuokle">Skaičiuoklė</a></li>
@@ -84,130 +82,249 @@
 <main id="main">
 
   <!-- HERO -->
-  <section class="hero">
-    <div class="hero__grid" aria-hidden="true"></div>
+  <section class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__grid" data-parallax="0.12"></div>
+      <div class="draft draft--hole" data-parallax="-0.22">
+        <svg viewBox="0 0 260 260" fill="none">
+          <circle cx="130" cy="130" r="74" />
+          <circle cx="130" cy="130" r="46" class="draft__thin" />
+          <path d="M130 24V236M24 130H236" class="draft__center" />
+          <path d="M56 214H204M56 208V220M204 208V220" class="draft__thin" />
+          <text x="130" y="206" text-anchor="middle">Ø 148</text>
+        </svg>
+      </div>
+      <div class="draft draft--dim" data-parallax="0.32">
+        <svg viewBox="0 0 420 40" fill="none">
+          <path d="M2 20H418M2 8V32M418 8V32M2 20L14 15M2 20L14 25M418 20L406 15M418 20L406 25" />
+          <text x="210" y="13" text-anchor="middle">2–4 sav.</text>
+        </svg>
+      </div>
+      <div class="draft draft--mark" data-parallax="-0.4">
+        <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9" /><path d="M20 2V38M2 20H38" /></svg>
+      </div>
+      <div class="draft draft--mark draft--mark-2" data-parallax="0.5">
+        <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9" /><path d="M20 2V38M2 20H38" /></svg>
+      </div>
+    </div>
+
     <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow reveal" data-seq="1" data-i18n="hero.eyebrow">DI SPRENDIMAI GAMYBOS IR PREKYBOS ĮMONĖMS</p>
-        <h1 class="hero-title">
-          <span class="reveal" data-seq="2" data-i18n="hero.h1_1">Automatizuojame procesus,</span>
-          <span class="reveal" data-seq="3" data-i18n="hero.h1_2">kurie kasdien valgo Jūsų</span>
-          <span class="reveal" data-seq="4" data-i18n="hero.h1_3">komandos laiką</span>
-        </h1>
-        <p class="hero-lead reveal" data-seq="5" data-i18n="hero.lead">
-          Užklausų apdorojimas, pasiūlymų ruošimas, dokumentų paketai — diegiame dirbtinio intelekto
-          sprendimus, kurie atsiperka per kelis mėnesius. Ir padedame pasiruošti ES paramai iki 70 000 €.
-        </p>
-        <div class="hero-cta reveal" data-seq="6">
-          <a href="#kontaktai" class="btn btn--primary btn--lg" data-i18n="hero.cta1">Susitarti dėl pokalbio</a>
-          <a href="#parama" class="btn btn--ghost btn--lg"><span data-i18n="hero.cta2">Apie ES paramą</span> <span class="btn__arrow">→</span></a>
+      <p class="eyebrow load-in" style="--d:0" data-i18n="hero.eyebrow">DI SPRENDIMAI GAMYBOS IR DIDMENINĖS PREKYBOS ĮMONĖMS</p>
+      <h1 class="hero-title load-in" style="--d:1" data-i18n="hero.h1">Automatizuojame procesus, kurie kasdien valgo Jūsų komandos laiką</h1>
+      <p class="hero-lead load-in" style="--d:2" data-i18n="hero.lead">Užsakymus iš el. pašto, komercinius pasiūlymus, sąskaitas ir važtaraščius paruošia sistema, o Jūsų žmonės tik patikrina. Diegimas per 2–4 savaites.</p>
+
+      <figure class="demo load-in" style="--d:3" id="demo" data-parallax-self="-0.06">
+        <figcaption class="sr-only" data-i18n="demo.caption">Demonstracija: kliento el. laiškas automatiškai paverčiamas užsakymo eilutėmis su prekių kodais, kiekiais ir sutartinėmis kainomis.</figcaption>
+        <div class="demo__chrome" aria-hidden="true">
+          <div class="demo__bar">
+            <span class="demo__pulse"></span>
+            <span class="demo__title" data-i18n="demo.title">Užsakymų apdorojimas</span>
+            <span class="demo__tag" data-i18n="demo.tag">Demonstracija</span>
+          </div>
+
+          <div class="demo__mail">
+            <div class="demo__meta">
+              <span class="demo__avatar" id="demo-avatar">R</span>
+              <span class="demo__from"><b id="demo-from">Rasa</b><span id="demo-org">UAB „Švaros linija“</span></span>
+              <span class="demo__clock" id="demo-clock">08:47</span>
+            </div>
+            <p class="demo__body" id="demo-body"></p>
+          </div>
+
+          <ol class="demo__steps" id="demo-steps">
+            <li><span data-i18n="demo.s1">Perskaityta</span></li>
+            <li><span data-i18n="demo.s2">Atpažinta</span></li>
+            <li><span data-i18n="demo.s3">Sutikrinta su kainoraščiu</span></li>
+            <li><span data-i18n="demo.s4">Paruošta</span></li>
+          </ol>
+
+          <div class="demo__order">
+            <p class="demo__client" id="demo-client"><span data-i18n="demo.client">Klientas</span> <b id="demo-client-name">UAB „Švaros linija“</b> <span class="demo__pl" data-i18n="demo.pricelist">sutartinės kainos</span></p>
+            <div class="demo__table" role="presentation">
+              <div class="demo__row demo__row--head">
+                <span class="c-n">#</span>
+                <span class="c-item" data-i18n="demo.col.item">Prekė</span>
+                <span class="c-qty" data-i18n="demo.col.qty">Kiekis</span>
+                <span class="c-price" data-i18n="demo.col.price">Kaina</span>
+                <span class="c-sum" data-i18n="demo.col.sum">Suma</span>
+              </div>
+              <div class="demo__rows" id="demo-rows"></div>
+            </div>
+            <div class="demo__foot">
+              <span class="demo__review" data-i18n="demo.review">Juodraštis laukia patvirtinimo</span>
+              <span class="demo__total"><span data-i18n="demo.total">Iš viso be PVM</span> <b id="demo-total">0,00 €</b></span>
+            </div>
+            <span class="demo__stamp" id="demo-stamp" data-i18n="demo.stamp">Paruošta</span>
+          </div>
         </div>
+      </figure>
+
+      <div class="hero-cta load-in" style="--d:4">
+        <a href="tel:+37061676205" class="btn btn--primary btn--lg" data-i18n="hero.cta1">Susitarti dėl pokalbio</a>
+        <a href="#skaiciuokle" class="btn btn--ghost btn--lg" data-i18n="hero.cta2">Paskaičiuoti kainą</a>
       </div>
+      <p class="hero-phone load-in" style="--d:5"><span data-i18n="hero.phone">arba skambinkite</span> <a href="tel:+37061676205">+370 616 76 205</a></p>
+    </div>
 
-      <div class="hero-calc-wrap reveal-plate" data-seq="7">
-        <div class="calc-teaser">
-          <div class="calc-teaser__head">
-            <span class="calc-teaser__kicker" data-i18n="hero.calc.kicker">SKAIČIUOKLĖ</span>
-            <span class="calc-teaser__live" aria-hidden="true"><span class="status-dot"></span></span>
+    <div class="wrap">
+      <div class="quote-rail load-in" style="--d:6">
+        <p class="quote-rail__q" data-i18n="hero.calc.q">Kiek kainuotų vienas procesas?</p>
+        <div class="seg" id="teaser-seg" role="group" aria-label="Procesas">
+          <span class="seg__thumb" aria-hidden="true"></span>
+          <button type="button" class="seg__opt calc-teaser__opt" data-teaser-id="uzklausos" aria-pressed="true" data-i18n="hero.calc.s1">Užsakymai</button>
+          <button type="button" class="seg__opt calc-teaser__opt" data-teaser-id="pasiulymai" aria-pressed="false" data-i18n="hero.calc.s2">Pasiūlymai</button>
+          <button type="button" class="seg__opt calc-teaser__opt" data-teaser-id="dokumentai" aria-pressed="false" data-i18n="hero.calc.s3">Dokumentai</button>
+          <button type="button" class="seg__opt calc-teaser__opt" data-teaser-id="asistentas" aria-pressed="false" data-i18n="hero.calc.s4">Asistentas</button>
+        </div>
+        <p class="quote-rail__price" aria-live="polite"><span id="teaser-min">1 500</span>–<span id="teaser-max">2 500</span> €</p>
+        <a href="#skaiciuokle" class="quote-rail__link" data-i18n="hero.calc.cta">Tikslus paskaičiavimas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KAIP DABAR → KAIP SU MUMIS -->
+  <section class="story" id="kaip" aria-labelledby="story-title">
+    <div class="story__bg" aria-hidden="true">
+      <div class="draft draft--story-a" data-parallax="-0.35">
+        <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9" /><path d="M20 2V38M2 20H38" /></svg>
+      </div>
+      <div class="draft draft--story-b" data-parallax="0.25">
+        <svg viewBox="0 0 300 300" fill="none"><circle cx="150" cy="150" r="120" /><circle cx="150" cy="150" r="92" class="draft__thin" /><path d="M150 10V290M10 150H290" class="draft__center" /></svg>
+      </div>
+    </div>
+    <div class="story__pin">
+      <div class="wrap story__inner">
+        <div class="story__head">
+          <h2 id="story-title" data-i18n="story.title">Vienas užsakymas. Dvi versijos.</h2>
+          <p class="story__lead" data-i18n="story.lead">Tipinis užsakymas iš el. laiško: kiek laiko jis užima šiandien ir kiek su automatizacija. Skaičiai iliustraciniai, Jūsų įmonės skaičius paskaičiuojame per įvertinimą.</p>
+
+          <div class="story__clock" aria-hidden="true">
+            <span class="story__clock-label" data-i18n="story.clock">Vienam užsakymui</span>
+            <b class="story__clock-num" id="story-clock">00:00</b>
           </div>
-          <p class="calc-teaser__question" data-i18n="hero.calc.question">Kiek kainuotų automatizavimas jūsų įmonei?</p>
 
-          <div class="calc-teaser__options" role="group" aria-label="Pasirinkite procesą">
-            <button type="button" class="calc-teaser__opt" data-teaser-id="uzklausos" aria-pressed="true" data-i18n="calc.opt.uzklausos.title">Užklausų apdorojimas</button>
-            <button type="button" class="calc-teaser__opt" data-teaser-id="pasiulymai" aria-pressed="false" data-i18n="calc.opt.pasiulymai.title">Pasiūlymų ruošimas</button>
-            <button type="button" class="calc-teaser__opt" data-teaser-id="dokumentai" aria-pressed="false" data-i18n="calc.opt.dokumentai.title">Dokumentų generavimas</button>
-            <button type="button" class="calc-teaser__opt" data-teaser-id="asistentas" aria-pressed="false" data-i18n="calc.opt.asistentas.title">Klientų asistentas</button>
+          <div class="story__bars">
+            <div class="sbar sbar--manual">
+              <span class="sbar__label" data-i18n="story.bar1">Šiandien</span>
+              <span class="sbar__track"><i></i></span>
+              <span class="sbar__val">16 min</span>
+            </div>
+            <div class="sbar sbar--auto">
+              <span class="sbar__label" data-i18n="story.bar2">Su automatizacija</span>
+              <span class="sbar__track"><i></i></span>
+              <span class="sbar__val">2 min</span>
+            </div>
           </div>
 
-          <div class="calc-teaser__result">
-            <span class="calc-teaser__label" data-i18n="hero.calc.pricelabel">Orientacinė kaina</span>
-            <span class="calc-teaser__price"><span id="teaser-min">1 500</span>–<span id="teaser-max">2 500</span> €</span>
+          <p class="story__week">
+            <span data-i18n="story.week">Kai per savaitę ateina 30 tokių užsakymų:</span>
+            <span class="story__week-nums"><s data-i18n="story.week1">8 val.</s> <span class="story__arrow" aria-hidden="true"></span> <b data-i18n="story.week2">1 val.</b></span>
+          </p>
+        </div>
+
+        <div class="story__sheet">
+          <div class="ledger ledger--manual">
+            <p class="ledger__title" data-i18n="story.manual">Šiandien: rankomis</p>
+            <ol class="ledger__list">
+              <li class="ledger__row"><span class="ledger__n">1</span><span class="ledger__t" data-i18n="story.m1">Perskaityti laišką ir suprasti, ko nori klientas</span><span class="ledger__m">2 min</span></li>
+              <li class="ledger__row"><span class="ledger__n">2</span><span class="ledger__t" data-i18n="story.m2">Rasti prekes kataloge, sutikrinti kodus</span><span class="ledger__m">4 min</span></li>
+              <li class="ledger__row"><span class="ledger__n">3</span><span class="ledger__t"><span data-i18n="story.m3">Pasitikrinti kliento sutartines kainas</span> <em class="ledger__risk" data-i18n="story.risk">klaidos rizika</em></span><span class="ledger__m">3 min</span></li>
+              <li class="ledger__row"><span class="ledger__n">4</span><span class="ledger__t"><span data-i18n="story.m4">Suvesti eilutes į ERP ranka</span> <em class="ledger__risk" data-i18n="story.risk">klaidos rizika</em></span><span class="ledger__m">5 min</span></li>
+              <li class="ledger__row"><span class="ledger__n">5</span><span class="ledger__t" data-i18n="story.m5">Parengti ir išsiųsti patvirtinimą</span><span class="ledger__m">2 min</span></li>
+            </ol>
+            <p class="ledger__sum"><span data-i18n="story.sum">Iš viso</span> <b>16 min</b></p>
           </div>
 
-          <a href="#skaiciuokle" class="btn btn--ghost btn--block calc-teaser__cta">
-            <span data-i18n="hero.calc.cta">Tikslus paskaičiavimas</span> <span class="btn__arrow">→</span>
-          </a>
+          <div class="ledger ledger--auto">
+            <p class="ledger__title" data-i18n="story.auto">Su mumis: automatiškai</p>
+            <ol class="ledger__list">
+              <li class="ledger__row"><span class="ledger__n">1</span><span class="ledger__t" data-i18n="story.a1">Laiškas perskaitomas, prekės atpažįstamos</span><span class="ledger__m ledger__m--auto" data-i18n="story.autolabel">automatiškai</span></li>
+              <li class="ledger__row"><span class="ledger__n">2</span><span class="ledger__t" data-i18n="story.a2">Kodai ir sutartinės kainos sutikrinamos</span><span class="ledger__m ledger__m--auto" data-i18n="story.autolabel">automatiškai</span></li>
+              <li class="ledger__row"><span class="ledger__n">3</span><span class="ledger__t" data-i18n="story.a3">Užsakymo juodraštis atsiranda ERP</span><span class="ledger__m ledger__m--auto" data-i18n="story.autolabel">automatiškai</span></li>
+              <li class="ledger__row ledger__row--human"><span class="ledger__n">4</span><span class="ledger__t" data-i18n="story.a4">Vadybininkas peržiūri ir patvirtina</span><span class="ledger__m">2 min</span></li>
+            </ol>
+            <p class="ledger__sum"><span data-i18n="story.sum">Iš viso</span> <b>2 min</b></p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FACT STRIP -->
-  <section class="fact-strip reveal-on-scroll">
-    <div class="wrap fact-strip__inner">
-      <div class="fact">
-        <span class="fact__num"><span class="counter" data-to="2">2</span>–<span class="counter" data-to="4">4</span> <span data-i18n="facts.unit1">sav.</span></span>
-        <span class="fact__label" data-i18n="facts.label1">nuo pokalbio iki veikiančio sprendimo</span>
+  <!-- SPEC STRIP -->
+  <section class="spec-strip" aria-label="Pagrindiniai skaičiai">
+    <div class="wrap spec-strip__inner">
+      <div class="spec">
+        <span class="dim" aria-hidden="true"><i></i></span>
+        <span class="spec__num"><span class="counter" data-to="2">2</span>–<span class="counter" data-to="4">4</span> <span data-i18n="facts.unit1">sav.</span></span>
+        <span class="spec__label" data-i18n="facts.label1">nuo pokalbio iki veikiančio sprendimo</span>
       </div>
-      <div class="fact">
-        <span class="fact__num"><span class="counter" data-to="3">3</span>–<span class="counter" data-to="5">5</span> <span data-i18n="facts.unit2">mėn.</span></span>
-        <span class="fact__label" data-i18n="facts.label2">tipinis sprendimo atsipirkimas</span>
+      <div class="spec">
+        <span class="dim" aria-hidden="true"><i></i></span>
+        <span class="spec__num"><span class="counter" data-to="3">3</span>–<span class="counter" data-to="5">5</span> <span data-i18n="facts.unit2">mėn.</span></span>
+        <span class="spec__label" data-i18n="facts.label2">tipinis sprendimo atsipirkimas</span>
       </div>
-      <div class="fact">
-        <span class="fact__num fact__num--accent"><span data-i18n="facts.upto">iki</span> <span class="counter" data-to="70000" data-step="1000">70 000</span> €</span>
-        <span class="fact__label" data-i18n="facts.label3">ES parama gamybos MVĮ nuo 2027 m. sausio</span>
+      <div class="spec">
+        <span class="dim" aria-hidden="true"><i></i></span>
+        <span class="spec__num"><span data-i18n="facts.from">nuo</span> <span class="counter" data-to="1500" data-step="100">1 500</span> €</span>
+        <span class="spec__label" data-i18n="facts.label3">už vieno proceso automatizavimą</span>
       </div>
     </div>
   </section>
 
-  <!-- HONESTY / MANIFESTO -->
-  <section class="section honesty">
+  <!-- HONESTY -->
+  <section class="honesty">
     <div class="wrap">
       <div class="honesty__box reveal-on-scroll">
-        <span class="honesty__bar" aria-hidden="true"></span>
-        <div class="honesty__content">
-          <h2 data-i18n="honesty.title">Ar jums tikrai reikia DI?</h2>
-          <p data-i18n="honesty.body">Ne kiekvienam verslui automatizavimas apsimoka — ir mes tai pasakome atvirai. Jei gaunate mažiau nei 30–50 užklausų per mėnesį, o rutininiai darbai atima mažiau nei valandą per dieną — DI sprendimas jums greičiausiai bus brangi dekoracija, ir mes taip ir pasakysime per pirmą pokalbį. Bet jei jūsų žmonės kasdien perrašinėja duomenis iš laiškų, ruošia pasiūlymus ranka ar atsakinėja į tuos pačius klausimus — skaičiuokite toliau.</p>
-        </div>
+        <h2 data-i18n="honesty.title">Ar jums tikrai reikia DI?</h2>
+        <p data-i18n="honesty.body">Ne kiekvienam verslui automatizavimas apsimoka, ir mes tai pasakome atvirai. Jei gaunate mažiau nei 30–50 užklausų per mėnesį, o rutininiai darbai atima mažiau nei valandą per dieną, DI sprendimas Jums greičiausiai bus brangi dekoracija. Taip ir pasakysime per pirmą pokalbį. Bet jei Jūsų žmonės kasdien perrašinėja duomenis iš laiškų, ruošia pasiūlymus ranka ar atsakinėja į tuos pačius klausimus, skaičiuokite toliau.</p>
       </div>
     </div>
   </section>
 
   <!-- PASLAUGOS -->
   <section class="section" id="paslaugos">
+    <div class="sec-drafts" aria-hidden="true">
+      <div class="draft d-cut" style="top:14%;left:1.2%;width:46px" data-parallax="-0.28"><svg viewBox="0 0 60 300" fill="none"><path d="M30 20V280" class="draft__center"/><path d="M30 20H52M44 14L52 20L44 26M30 280H52M44 274L52 280L44 286"/><text x="12" y="25">A</text><text x="12" y="285">A</text></svg></div>
+      <div class="draft d-hole" style="top:4%;right:-80px;width:240px" data-parallax="0.22"><svg viewBox="0 0 260 260" fill="none"><circle cx="130" cy="130" r="74"/><circle cx="130" cy="130" r="46" class="draft__thin"/><path d="M130 24V236M24 130H236" class="draft__center"/><path d="M56 214H204M56 208V220M204 208V220" class="draft__thin"/><text x="130" y="206" text-anchor="middle">Ø 96</text></svg></div>
+      <div class="draft d-mark d-hide-m" style="bottom:10%;left:46%;width:24px" data-parallax="-0.4"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9"/><path d="M20 2V38M2 20H38"/></svg></div>
+    </div>
     <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(01) <span data-i18n="services.tag">PASLAUGOS</span></span>
-        <h2 data-i18n="services.title">Ką automatizuojame.</h2>
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="services.title">Ką automatizuojame</h2>
         <p class="section-lead" data-i18n="services.lead">Ne abstraktus „dirbtinis intelektas“, o konkretūs procesai, kuriuos Jūsų žmonės šiandien daro rankomis.</p>
-      </div>
+      </header>
 
-      <div class="service-grid">
-        <article class="service-card reveal-on-scroll">
-          <div class="service-card__tag">
-            <span class="service-card__code">P.01</span>
-            <span class="service-card__cat" data-i18n="services.s1.cat">PARDAVIMAI</span>
-          </div>
-          <h3 data-i18n="services.s1.title">Užklausų apdorojimas</h3>
-          <p data-i18n="services.s1.body">DI asistentas perskaito gaunamas užklausas — el. paštu ar iš svetainės, bet kokia kalba — atpažįsta pozicijas, kiekius ir specifikacijas, ir perduoda struktūruotus duomenis Jūsų komandai.</p>
-          <p class="service-card__metric"><span data-i18n="services.s1.metriclabel">Atsakymo laikas:</span> <span data-i18n="services.s1.metric">nuo dienų iki minučių</span></p>
+      <div class="services">
+        <article class="service reveal-on-scroll">
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="10" width="26" height="19" rx="2"/><path d="M5 12l13 9 13-9"/><path class="acc" d="M28 33h15M28 38h15M28 43h9"/></svg>
+          <h3 data-i18n="services.s1.title">Užsakymų priėmimas iš el. pašto</h3>
+          <p data-i18n="services.s1.body">Sistema perskaito gaunamus užsakymus bet kokia forma ir kalba, atpažįsta pozicijas ir kiekius, sutikrina su katalogu bei kliento sutartinėmis kainomis ir paruošia užsakymo juodraštį.</p>
+          <p class="service__metric" data-i18n="services.s1.metric">Atsakymas klientui: nuo valandų iki minučių</p>
         </article>
-
-        <article class="service-card reveal-on-scroll">
-          <div class="service-card__tag">
-            <span class="service-card__code">S.02</span>
-            <span class="service-card__cat" data-i18n="services.s2.cat">SĄMATOS</span>
-          </div>
-          <h3 data-i18n="services.s2.title">Pasiūlymų ir sąmatų ruošimas</h3>
-          <p data-i18n="services.s2.body">Individualūs užsakymai reikalauja individualių skaičiavimų. DI įrankis pagal užklausą parengia pasiūlymo juodraštį pagal Jūsų kainodarą — vadybininkas ar inžinierius tik peržiūri ir išsiunčia.</p>
+        <article class="service reveal-on-scroll">
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="5" width="30" height="38" rx="2"/><path d="M15 14h18M15 20h18M15 26h10"/><path class="acc" d="M27 34h6M30 31v6"/></svg>
+          <h3 data-i18n="services.s2.title">Komerciniai pasiūlymai ir sąmatos</h3>
+          <p data-i18n="services.s2.body">Pagal užklausą ir Jūsų kainodarą sistema parengia pasiūlymo juodraštį su skaičiavimais. Vadybininkas ar inžinierius tik peržiūri ir išsiunčia.</p>
         </article>
-
-        <article class="service-card reveal-on-scroll">
-          <div class="service-card__tag">
-            <span class="service-card__code">D.03</span>
-            <span class="service-card__cat" data-i18n="services.s3.cat">DOKUMENTAI</span>
-          </div>
-          <h3 data-i18n="services.s3.title">Dokumentų paketai užsakymams</h3>
-          <p data-i18n="services.s3.body">Sąskaitos, važtaraščiai, kokybės deklaracijos, eksporto dokumentai — generuojami automatiškai iš užsakymo duomenų, be perrašinėjimo ranka.</p>
+        <article class="service reveal-on-scroll">
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 9h20l6 6v26a2 2 0 0 1-2 2H13a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2z"/><path d="M33 9v6h6"/><path d="M8 14v28a3 3 0 0 0 3 3h22"/><path class="acc" d="M17 22h14M17 28h14M17 34h8"/></svg>
+          <h3 data-i18n="services.s3.title">Dokumentai užsakymams</h3>
+          <p data-i18n="services.s3.body">Sąskaitos, važtaraščiai, kokybės ir eksporto dokumentai generuojami automatiškai iš užsakymo duomenų, be perrašinėjimo ranka.</p>
         </article>
-
-        <article class="service-card reveal-on-scroll">
-          <div class="service-card__tag">
-            <span class="service-card__code">A.04</span>
-            <span class="service-card__cat" data-i18n="services.s4.cat">APTARNAVIMAS</span>
-          </div>
+        <article class="service reveal-on-scroll">
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 11h26a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H18l-7 6v-6H7a2 2 0 0 1-2-2V13a2 2 0 0 1 2-2z"/><path class="acc" d="M39 19h2a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-3v5l-6-5h-9"/></svg>
           <h3 data-i18n="services.s4.title">Klientų klausimai 24/7</h3>
-          <p data-i18n="services.s4.body">Pasikartojantys klausimai — likučiai, terminai, priežiūra, garantija — atsakomi automatiškai lietuvių ir anglų kalbomis. Sudėtingesni perduodami žmogui su visu kontekstu.</p>
+          <p data-i18n="services.s4.body">Likučiai, terminai, priežiūra, garantija: tipiniai klausimai atsakomi automatiškai lietuvių ir anglų kalbomis. Sudėtingesni perduodami žmogui su visu kontekstu.</p>
+        </article>
+        <article class="service reveal-on-scroll">
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M38 20a15 15 0 1 0 1 9"/><path d="M39 11v9h-9"/><path class="acc" d="M19 24h10M19 29h6"/></svg>
+          <h3 data-i18n="services.s5.title">Priminimai apie pakartotinius užsakymus</h3>
+          <p data-i18n="services.s5.body">Pagal pirkimų istoriją sistema mato, kada klientui laikas vėl užsakyti, ir paruošia priminimą su jo įprastomis prekėmis. Papildomi pardavimai be papildomų skambučių.</p>
+        </article>
+        <article class="service reveal-on-scroll">
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="24" r="14"/><path d="M20 15v9l6 4"/><path class="acc" d="M37 18h7M37 24h7M37 30h7"/></svg>
+          <h3 data-i18n="services.s6.title">Vėluojantys mokėjimai</h3>
+          <p data-i18n="services.s6.body">Mandagūs automatiniai priminimai klientams apie pradelstas sąskaitas ir savaitės suvestinė vadovui: kas, kiek ir kiek dienų vėluoja.</p>
         </article>
       </div>
     </div>
@@ -215,140 +332,184 @@
 
   <!-- SKAIČIUOKLĖ -->
   <section class="section section--muted" id="skaiciuokle">
+    <div class="sec-drafts" aria-hidden="true">
+      <div class="draft d-vdim d-hide-m" style="top:26%;right:1.4%;width:30px" data-parallax="0.3"><svg viewBox="0 0 40 420" fill="none"><path d="M20 2V418M8 2H32M8 418H32M20 2L15 14M20 2L25 14M20 418L15 406M20 418L25 406"/><text transform="translate(12 210) rotate(-90)" text-anchor="middle">1:10</text></svg></div>
+      <div class="draft d-angle" style="bottom:6%;left:-30px;width:150px" data-parallax="-0.25"><svg viewBox="0 0 160 160" fill="none"><path d="M20 140H150M20 140V10"/><path d="M62 140A42 42 0 0 0 20 98" class="draft__thin"/><text x="48" y="122">90°</text></svg></div>
+      <div class="draft d-mark" style="top:9%;right:9%;width:24px" data-parallax="0.45"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9"/><path d="M20 2V38M2 20H38"/></svg></div>
+    </div>
     <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(02) <span data-i18n="calc.tag">SKAIČIUOKLĖ</span></span>
-        <h2 data-i18n="calc.title">Kiek kainuotų jūsų sprendimas?</h2>
-        <p class="section-lead" data-i18n="calc.lead">Pasirinkite, kas aktualu — kaina ir terminas persiskaičiuoja gyvai. Tai orientacinis įvertinimas, tikslų gausite po nemokamo pokalbio.</p>
-      </div>
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="calc.title">Kiek kainuotų Jūsų sprendimas?</h2>
+        <p class="section-lead" data-i18n="calc.lead">Pasirinkite, kas aktualu: kaina ir terminas persiskaičiuoja iškart. Tai orientacinis įvertinimas, tikslią kainą pateikiame po nemokamo pokalbio.</p>
+      </header>
 
       <div class="calculator reveal-on-scroll">
         <div class="calculator__steps">
-          <div class="calc-step">
-            <h3 class="calc-step__title"><span class="calc-step__num">1</span> <span data-i18n="calc.step1.title">Ką norite automatizuoti?</span> <span class="calc-hint" data-i18n="calc.step1.hint">(galima kelis)</span></h3>
+          <fieldset class="calc-step">
+            <legend class="calc-step__title"><span class="calc-step__num">1</span> <span data-i18n="calc.step1.title">Ką norite automatizuoti?</span> <span class="calc-hint" data-i18n="calc.step1.hint">galima pasirinkti kelis</span></legend>
             <div class="calc-options" data-group="process">
-              <button type="button" class="calc-option" data-id="uzklausos" data-price-min="1500" data-price-max="2500" data-weeks-min="2" data-weeks-max="3" aria-pressed="false">
-                <span class="calc-option__title" data-i18n="calc.opt.uzklausos.title">Užklausų apdorojimas</span>
+              <button type="button" class="calc-option" data-id="uzklausos" data-price-min="1500" data-price-max="2500" aria-pressed="false">
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.opt.uzklausos.title">Užsakymų priėmimas iš el. pašto</span><span class="calc-option__note" data-i18n="calc.opt.uzklausos.note">el. paštas, svetainės formos</span></span>
                 <span class="calc-option__price">1 500–2 500 €</span>
               </button>
-              <button type="button" class="calc-option" data-id="pasiulymai" data-price-min="2000" data-price-max="3500" data-weeks-min="2" data-weeks-max="3" aria-pressed="false">
-                <span class="calc-option__title" data-i18n="calc.opt.pasiulymai.title">Pasiūlymų ir sąmatų ruošimas</span>
+              <button type="button" class="calc-option" data-id="pasiulymai" data-price-min="2000" data-price-max="3500" aria-pressed="false">
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.opt.pasiulymai.title">Pasiūlymai ir sąmatos</span><span class="calc-option__note" data-i18n="calc.opt.pasiulymai.note">kainodaros logika, skaičiavimai</span></span>
                 <span class="calc-option__price">2 000–3 500 €</span>
               </button>
-              <button type="button" class="calc-option" data-id="dokumentai" data-price-min="1500" data-price-max="2500" data-weeks-min="2" data-weeks-max="3" aria-pressed="false">
-                <span class="calc-option__title" data-i18n="calc.opt.dokumentai.title">Dokumentų generavimas</span>
+              <button type="button" class="calc-option" data-id="dokumentai" data-price-min="1500" data-price-max="2500" aria-pressed="false">
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.opt.dokumentai.title">Dokumentų generavimas</span><span class="calc-option__note" data-i18n="calc.opt.dokumentai.note">šablonai, duomenų perkėlimas</span></span>
                 <span class="calc-option__price">1 500–2 500 €</span>
               </button>
-              <button type="button" class="calc-option" data-id="asistentas" data-price-min="2500" data-price-max="4000" data-weeks-min="3" data-weeks-max="5" aria-pressed="false">
-                <span class="calc-option__title" data-i18n="calc.opt.asistentas.title">Klientų aptarnavimo asistentas 24/7</span>
+              <button type="button" class="calc-option" data-id="asistentas" data-price-min="2500" data-price-max="4000" aria-pressed="false">
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.opt.asistentas.title">Klientų asistentas 24/7</span><span class="calc-option__note" data-i18n="calc.opt.asistentas.note">atsakymai pagal Jūsų duomenis, LT/EN</span></span>
                 <span class="calc-option__price">2 500–4 000 €</span>
               </button>
+              <button type="button" class="calc-option" data-id="pakartotiniai" data-price-min="1500" data-price-max="2500" aria-pressed="false">
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.opt.pakartotiniai.title">Pakartotinių užsakymų priminimai</span><span class="calc-option__note" data-i18n="calc.opt.pakartotiniai.note">pagal pirkimų istoriją</span></span>
+                <span class="calc-option__price">1 500–2 500 €</span>
+              </button>
+              <button type="button" class="calc-option" data-id="mokejimai" data-price-min="1500" data-price-max="2500" aria-pressed="false">
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.opt.mokejimai.title">Vėluojančių mokėjimų priminimai</span><span class="calc-option__note" data-i18n="calc.opt.mokejimai.note">priminimai ir suvestinė vadovui</span></span>
+                <span class="calc-option__price">1 500–2 500 €</span>
+              </button>
             </div>
-          </div>
+          </fieldset>
 
-          <div class="calc-step">
-            <h3 class="calc-step__title"><span class="calc-step__num">2</span> <span data-i18n="calc.step2.title">Priedai</span></h3>
+          <fieldset class="calc-step">
+            <legend class="calc-step__title"><span class="calc-step__num">2</span> <span data-i18n="calc.step2.title">Priedai</span></legend>
             <div class="calc-options calc-options--addons" data-group="addons">
-              <button type="button" class="calc-option calc-option--addon" data-id="kalbos" data-price-min="300" data-price-max="500" aria-pressed="false">
-                <span class="calc-option__title" data-i18n="calc.addon.kalbos.title">Kelios kalbos</span>
+              <button type="button" class="calc-option calc-option--addon" data-id="kalbos" data-price-min="300" data-price-max="500" aria-pressed="false" disabled>
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.addon.kalbos.title">Kelios kalbos</span></span>
                 <span class="calc-option__price">+300–500 €</span>
               </button>
-              <button type="button" class="calc-option calc-option--addon" data-id="integracija" data-price-min="800" data-price-max="1500" data-weeks-min="2" data-weeks-max="3" aria-pressed="false">
-                <span class="calc-option__title" data-i18n="calc.addon.integracija.title">Integracija su ERP / esama sistema</span>
+              <button type="button" class="calc-option calc-option--addon" data-id="integracija" data-price-min="800" data-price-max="1500" aria-pressed="false" disabled>
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.addon.integracija.title">Integracija su ERP ar esama sistema</span></span>
                 <span class="calc-option__price">+800–1 500 €</span>
               </button>
-              <button type="button" class="calc-option calc-option--addon" data-id="mokymai" data-price-min="300" data-price-max="300" aria-pressed="false">
-                <span class="calc-option__title" data-i18n="calc.addon.mokymai.title">Komandos mokymai</span>
+              <button type="button" class="calc-option calc-option--addon" data-id="mokymai" data-price-min="300" data-price-max="300" aria-pressed="false" disabled>
+                <span class="calc-option__check" aria-hidden="true"></span>
+                <span class="calc-option__body"><span class="calc-option__title" data-i18n="calc.addon.mokymai.title">Komandos mokymai</span></span>
                 <span class="calc-option__price">+300 €</span>
               </button>
             </div>
-          </div>
+            <p class="calc-hint calc-hint--block" id="calc-addon-hint" data-i18n="calc.step2.hint">Priedai atsiranda pasirinkus bent vieną procesą.</p>
+          </fieldset>
 
-          <div class="calc-step">
-            <h3 class="calc-step__title"><span class="calc-step__num">3</span> <span data-i18n="calc.step3.title">Mėnesinė priežiūra</span></h3>
-            <div class="calc-slider">
-              <input type="range" id="calc-maintenance" min="200" max="400" step="50" value="300" aria-describedby="calc-maintenance-value">
-              <span class="calc-slider__value" id="calc-maintenance-value">300 €/mėn.</span>
+          <div class="calc-step calc-maint">
+            <p class="calc-step__title"><span class="calc-step__num">3</span> <span data-i18n="calc.step3.title">Mėnesinė priežiūra</span></p>
+            <div class="calc-maint__card">
+              <p class="calc-maint__price"><b>200–400 €</b> <span data-i18n="calc.step3.unit">per mėnesį</span></p>
+              <ul class="calc-maint__list">
+                <li data-i18n="calc.step3.i1">Sprendimo stebėjimas</li>
+                <li data-i18n="calc.step3.i2">Atnaujinimai ir patobulinimai pagal realų naudojimą</li>
+                <li data-i18n="calc.step3.i3">Mėnesio ataskaita, kiek valandų sutaupyta</li>
+              </ul>
+              <p class="calc-maint__note" data-i18n="calc.step3.note">Tiksli suma priklauso nuo procesų skaičiaus ir apimties. Ją užfiksuojame pasiūlyme.</p>
             </div>
-            <p class="calc-hint calc-hint--block" data-i18n="calc.step3.hint">Įeina: sprendimo stebėjimas, atnaujinimai ir mėnesio ataskaita, kiek valandų sutaupyta.</p>
           </div>
         </div>
 
-        <div class="calc-result">
-          <div class="calc-result__total">
-            <span class="calc-result__label" data-i18n="calc.result.total">Viso (vienkartinis diegimas)</span>
-            <span class="calc-result__value">
-              <span data-i18n="calc.result.from">nuo</span> <span id="calc-min" class="calc-result__num">0</span>
-              –
-              <span id="calc-max" class="calc-result__num">0</span> €
-            </span>
-          </div>
-          <div class="calc-result__meta">
-            <span><span data-i18n="calc.result.weeks">Terminas</span>: <span id="calc-weeks">—</span></span>
-            <span><span data-i18n="calc.result.maintenance">Mėnesinė priežiūra</span>: <span id="calc-maintenance-echo">300 €/mėn.</span></span>
-          </div>
+        <aside class="receipt" id="calc-receipt" aria-labelledby="receipt-title">
+          <div class="receipt__paper">
+            <p class="receipt__title" id="receipt-title" data-i18n="calc.result.title">Orientacinė sąmata</p>
+            <ul class="receipt__lines" id="calc-lines" aria-live="polite"></ul>
+            <p class="receipt__empty" id="calc-empty" data-i18n="calc.result.empty">Pasirinkite bent vieną procesą</p>
+            <p class="receipt__discount" id="calc-discount" hidden><span data-i18n="calc.result.discount">Kelių procesų nuolaida</span> <span>−10 %</span></p>
 
-          <div class="calc-parama">
-            <label class="calc-toggle">
-              <input type="checkbox" id="parama-toggle">
-              <span class="calc-toggle__box" aria-hidden="true"></span>
-              <span data-i18n="calc.parama.question">Ar jūsų įmonė gamybinė (EVRK C), veikia 2+ metus, o pajamos viršija 145 000 €?</span>
-            </label>
-            <div class="calc-parama__result" id="calc-parama-result" hidden>
-              <p id="calc-parama-eligible" data-i18n="calc.parama.eligible">Jūsų projektas gali atitikti ES paramą (kvietimas 02-132-K, 2027 m. sausis). Kompleksiniams projektams nuo ~21 000 € parama gali dengti dalį investicijos. Galutinis finansavimo intensyvumas bus paskelbtas 2026 m. rudenį — nemokamai patikriname jūsų atitikimą.</p>
-              <p id="calc-parama-smaller" data-i18n="calc.parama.smaller">Mažesni sprendimai diegiami be paramos — jie atsiperka patys per 3–5 mėn.</p>
+            <div class="receipt__total">
+              <span class="receipt__label" data-i18n="calc.result.total">Viso, vienkartinis diegimas</span>
+              <span class="receipt__value"><span class="odo" id="calc-min">0</span><span class="receipt__dash">–</span><span class="odo" id="calc-max">0</span><span class="receipt__eur">€</span></span>
             </div>
-          </div>
+            <dl class="receipt__meta">
+              <div><dt data-i18n="calc.result.weeks">Terminas</dt><dd id="calc-weeks">—</dd></div>
+              <div><dt data-i18n="calc.result.maintenance">Priežiūra</dt><dd id="calc-maintenance-echo">200–400 €/mėn.</dd></div>
+            </dl>
 
-          <a href="#kontaktai" id="calc-cta" class="btn btn--primary btn--lg btn--block">
-            <span data-i18n="calc.cta">Gauti tikslų pasiūlymą</span> <span class="btn__arrow">→</span>
-          </a>
-          <p class="calc-disclaimer" data-i18n="calc.disclaimer">Kainos orientacinės. Tiksli — po nemokamo pokalbio, atsakome per 24 val.</p>
-        </div>
+            <div class="calc-parama">
+              <label class="calc-toggle">
+                <input type="checkbox" id="parama-toggle">
+                <span class="calc-toggle__box" aria-hidden="true"></span>
+                <span data-i18n="calc.parama.question">Mūsų įmonė gamybinė (EVRK C), veikia 2+ metus, metinės pajamos nuo 145 000 €</span>
+              </label>
+              <div class="calc-parama__result" id="calc-parama-result" hidden>
+                <p id="calc-parama-eligible" data-i18n="calc.parama.eligible">Pagal ankstesnio kvietimo sąlygas toks projektas gali atitikti ES paramą: iki 50 % tinkamų išlaidų, iki 70 000 € projektui. Paraiškos priimamos 2027-01-29 – 2027-04-29. Galutinės ir regioninės sąlygos dar nepaskelbtos, atitikimą patikriname nemokamai.</p>
+                <p id="calc-parama-smaller" data-i18n="calc.parama.smaller">Pasirinktas sprendimas mažesnės apimties: tokie diegiami be paramos ir atsiperka patys. Paramai labiau tinka kompleksiniai projektai nuo ~15 000 €.</p>
+              </div>
+            </div>
+
+            <a href="#kontaktai" id="calc-cta" class="btn btn--primary btn--lg btn--block" aria-disabled="true" data-i18n="calc.cta">Gauti tikslų pasiūlymą</a>
+            <p class="calc-disclaimer" data-i18n="calc.disclaimer">Kainos orientacinės. Tikslią pateikiame po nemokamo pokalbio, atsakome per 24 val.</p>
+          </div>
+        </aside>
       </div>
+      <a href="#calc-receipt" class="calc-dock" id="calc-dock" aria-hidden="true" tabindex="-1">
+        <span class="calc-dock__label" data-i18n="calc.dock.label">Orientacinė kaina</span>
+        <b class="calc-dock__sum" id="calc-dock-sum">—</b>
+        <span class="calc-dock__go" data-i18n="calc.dock.go">Sąmata</span>
+      </a>
     </div>
   </section>
 
   <!-- ES PARAMA -->
-  <section class="section section--dark" id="parama">
+  <section class="section section--dark parama" id="parama">
+    <div class="parama__bg" aria-hidden="true">
+      <div class="draft draft--parama" data-parallax="-0.3">
+        <svg viewBox="0 0 260 260" fill="none"><circle cx="130" cy="130" r="100" /><circle cx="130" cy="130" r="64" class="draft__thin" /><path d="M130 10V250M10 130H250" class="draft__center" /></svg>
+      </div>
+    </div>
     <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(03) <span data-i18n="parama.tag">ES PARAMA</span></span>
-        <h2 data-i18n="parama.title">ES parama: valstybė dengia dalį diegimo</h2>
-        <p class="section-lead" data-i18n="parama.lead">2027 m. sausį atsidaro kvietimas „Dirbtinio intelekto sprendimų diegimas“ gamybos įmonėms. Mes sekame sąlygas, ruošiame paraiškas ir diegiame pačius sprendimus — visas procesas vienose rankose.</p>
+      <header class="section-head reveal-on-scroll">
+        <p class="parama__for" data-i18n="parama.for">Tik gamybos įmonėms</p>
+        <h2 data-i18n="parama.title">ES parama: iki pusės diegimo išlaidų</h2>
+        <p class="section-lead" data-i18n="parama.lead">Gamybos įmonėms planuojamas kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K. Įvertiname atitikimą, parengiame paraišką ir įdiegiame patį sprendimą. Svarbiausia vis tiek automatizavimas, kuris atsiperka pats, parama tik sumažina investiciją.</p>
+      </header>
+
+      <div class="parama-figs reveal-on-scroll">
+        <div class="pfig"><span class="pfig__num"><span data-i18n="facts.upto">iki</span> 70 000 €</span><span class="pfig__label" data-i18n="parama.fig1">vienam projektui</span></div>
+        <div class="pfig"><span class="pfig__num"><span data-i18n="facts.upto">iki</span> 50 %</span><span class="pfig__label" data-i18n="parama.fig2">tinkamų išlaidų</span></div>
+        <div class="pfig pfig--dates">
+          <span class="pfig__range" aria-hidden="true"><i></i></span>
+          <span class="pfig__num pfig__num--sm">2027-01-29 – 2027-04-29</span>
+          <span class="pfig__label" data-i18n="parama.fig3">paraiškų priėmimas</span>
+        </div>
       </div>
 
       <div class="parama-grid">
-        <div class="timeline">
-          <div class="timeline__item reveal-on-scroll">
-            <span class="timeline__date" data-i18n="parama.t1.date">DABAR — 2026 RUDUO</span>
-            <h3 data-i18n="parama.t1.title">Procesų įvertinimas ir pasiruošimas</h3>
-            <p data-i18n="parama.t1.body">Peržiūrime Jūsų procesus, įvertiname atitikimą kriterijams ir suplanuojame projektą. Mažesnius sprendimus, kurie atsiperka patys, galima diegti jau dabar.</p>
-          </div>
-          <div class="timeline__item reveal-on-scroll">
-            <span class="timeline__date" data-i18n="parama.t2.date">2026 RUDUO</span>
-            <h3 data-i18n="parama.t2.title">Skelbiamos galutinės sąlygos</h3>
-            <p data-i18n="parama.t2.body">Paskelbus kvietimo aprašą, patiksliname paraišką pagal galutinius kriterijus — kol kiti tik pradeda skaityti.</p>
-          </div>
-          <div class="timeline__item timeline__item--accent reveal-on-scroll">
-            <span class="timeline__date" data-i18n="parama.t3.date">2027-01-29</span>
+        <ol class="timeline">
+          <li class="timeline__item reveal-on-scroll">
+            <span class="timeline__date" data-i18n="parama.t1.date">Dabar</span>
+            <h3 data-i18n="parama.t1.title">Procesų įvertinimas ir projekto planas</h3>
+            <p data-i18n="parama.t1.body">Peržiūrime Jūsų procesus, įvertiname atitikimą žinomiems kriterijams ir suplanuojame projektą. Mažesnius sprendimus, kurie atsiperka patys, galima diegti jau dabar.</p>
+          </li>
+          <li class="timeline__item reveal-on-scroll">
+            <span class="timeline__date" data-i18n="parama.t2.date">Paskelbus kvietimo aprašą</span>
+            <h3 data-i18n="parama.t2.title">Paraiška pagal galutines sąlygas</h3>
+            <p data-i18n="parama.t2.body">Galutinės kvietimo sąlygos dar nepaskelbtos. Kai tik bus paskelbtos, patiksliname paraišką pagal jas.</p>
+          </li>
+          <li class="timeline__item timeline__item--accent reveal-on-scroll">
+            <span class="timeline__date">2027-01-29 – 2027-04-29</span>
             <h3 data-i18n="parama.t3.title">Paraiškų priėmimas</h3>
-            <p data-i18n="parama.t3.body">Jūsų dokumentai pateikiami pirmosiomis kvietimo dienomis. Atranka konkursinė — pasiruošimas iš anksto yra realus pranašumas.</p>
-          </div>
-        </div>
+            <p data-i18n="parama.t3.body">Atranka konkursinė, todėl pasiruošimas iš anksto yra realus pranašumas.</p>
+          </li>
+        </ol>
 
         <div class="criteria reveal-on-scroll">
-          <h3 class="criteria__title"><span data-i18n="parama.criteria.title">Pagrindiniai kriterijai gavėjams</span><sup>1</sup></h3>
+          <h3 class="criteria__title"><span data-i18n="parama.criteria.title">Kas gali gauti paramą</span><sup>1</sup></h3>
           <ul class="criteria__list">
-            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span><span data-i18n="parama.criteria.c1">Gamybos įmonė (apdirbamoji gamyba — EVRK C sekcija)</span></li>
-            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span><span data-i18n="parama.criteria.c2">Veikia ne trumpiau kaip 2 metus</span></li>
-            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span><span data-i18n="parama.criteria.c3">Metinės pajamos ne mažesnės kaip 145 000 €</span></li>
-            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span><span data-i18n="parama.criteria.c4">MVĮ statusas (iki 250 darbuotojų)</span></li>
-            <li class="reveal-on-scroll"><span class="criteria__check" aria-hidden="true">✓</span><span data-i18n="parama.criteria.c5">Be skolų VMI ir Sodrai</span></li>
+            <li><span class="criteria__check" aria-hidden="true"></span><span data-i18n="parama.criteria.c1">Gamybos MVĮ (apdirbamoji gamyba, EVRK C sekcija)</span></li>
+            <li><span class="criteria__check" aria-hidden="true"></span><span data-i18n="parama.criteria.c2">Veikia ne trumpiau kaip 2 metus</span></li>
+            <li><span class="criteria__check" aria-hidden="true"></span><span data-i18n="parama.criteria.c3">Metinės pajamos nuo 145 000 €</span></li>
+            <li class="criteria__open"><span class="criteria__check criteria__check--open" aria-hidden="true"></span><span data-i18n="parama.criteria.c4">Regioninės sąlygos bus patikslintos kvietimo apraše</span></li>
           </ul>
-          <p class="criteria__footnote">
-            <sup>1</sup> <span data-i18n="parama.criteria.footnote">Pagal ankstesnio analogiško kvietimo (Nr. 02-126-K) sąlygas. Galutiniai 2027 m. kvietimo kriterijai bus paskelbti 2026 m. rudenį. Nemokamai patikriname, ar Jūsų įmonė atitinka.</span>
-          </p>
+          <p class="criteria__footnote"><sup>1</sup> <span data-i18n="parama.criteria.footnote">Pagal ankstesnio kvietimo sąlygas. Galutinės 2027 m. kvietimo sąlygos dar nepaskelbtos. Nemokamai patikriname, ar Jūsų įmonė atitinka.</span></p>
         </div>
       </div>
     </div>
@@ -356,110 +517,120 @@
 
   <!-- KAINOS -->
   <section class="section" id="kainos">
+    <div class="sec-drafts" aria-hidden="true">
+      <div class="draft d-arc" style="top:6%;right:-20px;width:210px" data-parallax="-0.3"><svg viewBox="0 0 200 200" fill="none"><path d="M20 180A160 160 0 0 1 180 20"/><path d="M172 180H188M180 172V188" class="draft__thin"/><path d="M180 180L67 67" class="draft__thin"/><text x="104" y="112">R 160</text></svg></div>
+      <div class="draft d-hdim d-hide-m" style="bottom:8%;left:-60px;width:360px" data-parallax="0.25"><svg viewBox="0 0 420 40" fill="none"><path d="M2 20H418M2 8V32M418 8V32M2 20L14 15M2 20L14 25M418 20L406 15M418 20L406 25"/><text x="210" y="13" text-anchor="middle">±0,1</text></svg></div>
+      <div class="draft d-mark" style="top:20%;left:3%;width:22px" data-parallax="-0.45"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9"/><path d="M20 2V38M2 20H38"/></svg></div>
+    </div>
     <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(04) <span data-i18n="pricing.tag">KAINOS</span></span>
-        <h2 data-i18n="pricing.title">Aiškios kainos, be paslėptų mokesčių.</h2>
-      </div>
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="pricing.title">Aiškios kainos, be paslėptų mokesčių</h2>
+        <p class="section-lead" data-i18n="pricing.lead">Kaina fiksuojama prieš pradedant darbus. Prie kiekvieno sprendimo prisideda mėnesinė priežiūra.</p>
+      </header>
 
-      <div class="pricing-grid">
-        <article class="pricing-card reveal-on-scroll">
+      <div class="price-table reveal-on-scroll">
+        <article class="price-col">
           <h3 data-i18n="pricing.p1.name">Vienas procesas</h3>
-          <p class="pricing-card__price">nuo <span>1 500 €</span></p>
-          <ul class="pricing-card__list">
-            <li data-i18n="pricing.p1.f1">1 konkretus procesas</li>
-            <li data-i18n="pricing.p1.f2">Lietuvių k. optimizacija</li>
-            <li data-i18n="pricing.p1.f3">2–3 sav. diegimas</li>
-            <li data-i18n="pricing.p1.f4">Mokymai komandai</li>
+          <p class="price-col__price"><span data-i18n="facts.from">nuo</span> <b>1 500 €</b></p>
+          <ul class="price-col__list">
+            <li data-i18n="pricing.p1.f1">1 konkretus procesas, pvz., užsakymų priėmimas</li>
+            <li data-i18n="pricing.p1.f2">Pritaikyta lietuvių kalbai ir Jūsų terminams</li>
+            <li data-i18n="pricing.p1.f3">Diegimas per 2–3 savaites</li>
+            <li data-i18n="pricing.p1.f4">Komandos mokymai</li>
           </ul>
         </article>
-
-        <article class="pricing-card pricing-card--highlight reveal-on-scroll">
+        <article class="price-col price-col--main">
           <h3 data-i18n="pricing.p2.name">DI asistentas</h3>
-          <p class="pricing-card__price">nuo <span>2 500 €</span></p>
-          <ul class="pricing-card__list">
-            <li data-i18n="pricing.p2.f1">Apmokytas ant jūsų duomenų</li>
+          <p class="price-col__price"><span data-i18n="facts.from">nuo</span> <b>2 500 €</b></p>
+          <ul class="price-col__list">
+            <li data-i18n="pricing.p2.f1">Atsako pagal Jūsų duomenis ir dokumentus</li>
             <li data-i18n="pricing.p2.f2">Lietuvių ir anglų kalbomis</li>
-            <li data-i18n="pricing.p2.f3">Integracija į svetainę ar el. paštą</li>
-            <li data-i18n="pricing.p2.f4">3–5 sav. diegimas</li>
+            <li data-i18n="pricing.p2.f3">Svetainėje ar el. pašte</li>
+            <li data-i18n="pricing.p2.f4">Diegimas per 3–5 savaites</li>
           </ul>
         </article>
-
-        <article class="pricing-card reveal-on-scroll">
-          <span class="pricing-card__badge" data-i18n="pricing.badge">ES parama</span>
-          <h3 data-i18n="pricing.p3.name">Kompleksinė skaitmenizacija</h3>
-          <p class="pricing-card__price">nuo <span>15 000 €</span></p>
-          <ul class="pricing-card__list">
-            <li data-i18n="pricing.p3.f1">Keli procesai ir integracijos</li>
-            <li data-i18n="pricing.p3.f2">Tinka ES paramai — Jūsų dalis gali būti nuo ~50 %</li>
-            <li data-i18n="pricing.p3.f3">8–12 sav. diegimas</li>
+        <article class="price-col">
+          <h3 data-i18n="pricing.p3.name">Keli procesai su integracijomis</h3>
+          <p class="price-col__price"><span data-i18n="facts.from">nuo</span> <b>15 000 €</b></p>
+          <ul class="price-col__list">
+            <li data-i18n="pricing.p3.f1">Keli procesai, integracija su ERP</li>
+            <li data-i18n="pricing.p3.f2">Gamybos įmonėms gali būti taikoma ES parama</li>
+            <li data-i18n="pricing.p3.f3">Diegimas per 8–12 savaičių</li>
           </ul>
         </article>
       </div>
-      <p class="pricing-footnote" data-i18n="pricing.footnote">+ mėnesinė priežiūra 200–400 €/mėn. Jokių paslėptų mokesčių.</p>
+      <p class="pricing-footnote"><span data-i18n="pricing.footnote">Priežiūra</span> <b>200–400 €/<span data-i18n="pricing.month">mėn.</span></b></p>
     </div>
   </section>
 
   <!-- KAIP DIRBAME -->
   <section class="section section--muted" id="procesas">
+    <div class="sec-drafts" aria-hidden="true">
+      <div class="draft d-hole" style="bottom:-60px;right:6%;width:220px" data-parallax="-0.25"><svg viewBox="0 0 260 260" fill="none"><circle cx="130" cy="130" r="74"/><circle cx="130" cy="130" r="46" class="draft__thin"/><path d="M130 24V236M24 130H236" class="draft__center"/><path d="M56 214H204M56 208V220M204 208V220" class="draft__thin"/><text x="130" y="206" text-anchor="middle">Ø 64</text></svg></div>
+      <div class="draft d-cut d-hide-m" style="top:18%;right:1.2%;width:46px" data-parallax="0.3"><svg viewBox="0 0 60 300" fill="none"><path d="M30 20V280" class="draft__center"/><path d="M30 20H52M44 14L52 20L44 26M30 280H52M44 274L52 280L44 286"/><text x="12" y="25">A</text><text x="12" y="285">A</text></svg></div>
+    </div>
     <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(05) <span data-i18n="process.tag">PROCESAS</span></span>
-        <h2 data-i18n="process.title">Kaip dirbame.</h2>
-        <p class="section-lead" data-i18n="process.lead">Trys žingsniai nuo pirmo pokalbio iki veikiančio sprendimo. Pradžia Jums nekainuoja nieko.</p>
-      </div>
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="process.title">Kaip dirbame</h2>
+        <p class="section-lead" data-i18n="process.lead">Nuo pirmo pokalbio iki veikiančio sprendimo. Pirmi du žingsniai Jums nekainuoja nieko.</p>
+      </header>
 
       <ol class="process">
+        <li class="process__line" aria-hidden="true"><i></i></li>
         <li class="process__item reveal-on-scroll">
-          <span class="process__num">01</span>
+          <span class="process__num">1</span>
           <h3 data-i18n="process.p1.title">Pokalbis</h3>
-          <p data-i18n="process.p1.body">Atvažiuojame pas Jus arba susiskambiname. Išsiaiškiname, kaip šiandien vyksta procesai ir kur dingsta daugiausiai laiko.</p>
-          <span class="process__meta" data-i18n="process.p1.meta">30 min · nemokamai</span>
+          <p data-i18n="process.p1.body">Atvažiuojame pas Jus arba susiskambiname. Išsiaiškiname, kaip šiandien vyksta procesai ir kur dingsta daugiausia laiko.</p>
+          <span class="process__meta" data-i18n="process.p1.meta">30 min, nemokamai</span>
         </li>
         <li class="process__item reveal-on-scroll">
-          <span class="process__num">02</span>
+          <span class="process__num">2</span>
           <h3 data-i18n="process.p2.title">Įvertinimas su skaičiais</h3>
-          <p data-i18n="process.p2.body">Parengiame konkretų įvertinimą: kiek valandų ir eurų per mėnesį galima susigrąžinti, ką siūlome automatizuoti pirmiausia ir ar tinkate ES paramai.</p>
-          <span class="process__meta" data-i18n="process.p2.meta">3–5 d. · nemokamai</span>
+          <p data-i18n="process.p2.body">Konkrečiai: kiek valandų ir eurų per mėnesį galima susigrąžinti, ką automatizuoti pirmiausia ir ar tinkate ES paramai.</p>
+          <span class="process__meta" data-i18n="process.p2.meta">3–5 d., nemokamai</span>
         </li>
         <li class="process__item reveal-on-scroll">
-          <span class="process__num">03</span>
-          <h3 data-i18n="process.p3.title">Diegimas ir priežiūra</h3>
-          <p data-i18n="process.p3.body">Sprendimą diegiame neliečiant Jūsų esamų sistemų, apmokome komandą ir toliau prižiūrime. Galutinį žodį visada turi Jūsų žmogus.</p>
+          <span class="process__num">3</span>
+          <h3 data-i18n="process.p3.title">Diegimas</h3>
+          <p data-i18n="process.p3.body">Sprendimas jungiasi prie Jūsų esamų sistemų, nieko perrašinėti nereikia. Apmokome komandą. Galutinį žodį visada turi Jūsų žmogus.</p>
           <span class="process__meta" data-i18n="process.p3.meta">2–4 sav.</span>
+        </li>
+        <li class="process__item reveal-on-scroll">
+          <span class="process__num">4</span>
+          <h3 data-i18n="process.p4.title">Priežiūra</h3>
+          <p data-i18n="process.p4.body">Stebime, atnaujiname ir tobuliname pagal realų naudojimą. Kas mėnesį gaunate ataskaitą, kiek valandų sutaupyta.</p>
+          <span class="process__meta" data-i18n="process.p4.meta">200–400 €/mėn.</span>
         </li>
       </ol>
     </div>
   </section>
 
   <!-- KODĖL MES -->
-  <section class="section">
+  <section class="section section--why">
+    <div class="sec-drafts" aria-hidden="true">
+      <div class="draft d-angle d-angle--r" style="top:10%;right:2%;width:140px" data-parallax="0.3"><svg viewBox="0 0 160 160" fill="none"><path d="M20 140H150M20 140V10"/><path d="M62 140A42 42 0 0 0 20 98" class="draft__thin"/><text x="48" y="122">90°</text></svg></div>
+      <div class="draft d-hole d-hide-m" style="bottom:-90px;left:-70px;width:260px" data-parallax="-0.22"><svg viewBox="0 0 260 260" fill="none"><circle cx="130" cy="130" r="74"/><circle cx="130" cy="130" r="46" class="draft__thin"/><path d="M130 24V236M24 130H236" class="draft__center"/><path d="M56 214H204M56 208V220M204 208V220" class="draft__thin"/><text x="130" y="206" text-anchor="middle">Ø 120</text></svg></div>
+    </div>
     <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(06) <span data-i18n="why.tag">KODĖL MES</span></span>
-        <h2 data-i18n="why.title">Kodėl mes.</h2>
-      </div>
-
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="why.title">Kodėl mes</h2>
+      </header>
       <div class="why-grid">
-        <div class="why-card reveal-on-scroll">
-          <span class="why-card__ref">REF. 01</span>
-          <h3 data-i18n="why.c1.title">Gamyba — mūsų fokusas</h3>
-          <p data-i18n="why.c1.body">Dirbame ne „su visais“, o su gamybos ir didmenos įmonėmis: sąmatos, užsakymai, eksporto dokumentai — suprantame šiuos procesus iš vidaus.</p>
+        <div class="why reveal-on-scroll">
+          <h3 data-i18n="why.c1.title">Gamyba ir didmena — mūsų fokusas</h3>
+          <p data-i18n="why.c1.body">Dirbame ne „su visais“, o su gamybos ir didmeninės prekybos įmonėmis: užsakymai, sąmatos, eksporto dokumentai. Šiuos procesus suprantame iš vidaus.</p>
         </div>
-        <div class="why-card reveal-on-scroll">
-          <span class="why-card__ref">REF. 02</span>
-          <h3 data-i18n="why.c2.title">Parama ir diegimas vienose rankose</h3>
-          <p data-i18n="why.c2.body">Nesame nei „tik konsultantai“, nei „tik programuotojai“. Įvertiname, parengiame paraišką ir įdiegiame sprendimą — be tarpininkų grandinės.</p>
+        <div class="why reveal-on-scroll">
+          <h3 data-i18n="why.c2.title">Procesai ir technologijos vienose rankose</h3>
+          <p data-i18n="why.c2.body">Nesame nei „tik konsultantai“, nei „tik programuotojai“. Įvertiname, įdiegiame ir prižiūrime be tarpininkų grandinės.</p>
         </div>
-        <div class="why-card reveal-on-scroll">
-          <span class="why-card__ref">REF. 03</span>
-          <h3 data-i18n="why.c3.title">Fiksuotos kainos, aiškus atsipirkimas</h3>
-          <p data-i18n="why.c3.body">Prieš pradedant darbus žinote tikslią kainą ir numatomą sutaupymą. Sprendimai nuo 1 500 €. Prieš pradedant — aiški investicijos grąža skaičiais.</p>
+        <div class="why reveal-on-scroll">
+          <h3 data-i18n="why.c3.title">Fiksuota kaina, aiškus atsipirkimas</h3>
+          <p data-i18n="why.c3.body">Prieš pradedant darbus žinote tikslią kainą ir numatomą sutaupymą skaičiais. Sprendimai nuo 1 500 €.</p>
         </div>
-        <div class="why-card reveal-on-scroll">
-          <span class="why-card__ref">REF. 04</span>
-          <h3 data-i18n="why.c4.title">Dirbame lietuviškai, atvažiuojame patys</h3>
-          <p data-i18n="why.c4.body">Susitinkame Jūsų gamykloje — Jonavoje, Marijampolėje ar Varėnoje. Kalbame lietuvių, anglų ir rusų kalbomis.</p>
+        <div class="why reveal-on-scroll">
+          <h3 data-i18n="why.c4.title">Lietuviškai, atvažiuojame patys</h3>
+          <p data-i18n="why.c4.body">Susitinkame Jūsų įmonėje, Vilniuje ar regionuose. Kalbame lietuvių, anglų ir rusų kalbomis.</p>
         </div>
       </div>
     </div>
@@ -467,23 +638,25 @@
 
   <!-- KAS MES -->
   <section class="section section--muted" id="komanda">
+    <div class="sec-drafts" aria-hidden="true">
+      <div class="draft d-arc d-arc--flip" style="bottom:4%;left:-40px;width:200px" data-parallax="0.28"><svg viewBox="0 0 200 200" fill="none"><path d="M20 180A160 160 0 0 1 180 20"/><path d="M172 180H188M180 172V188" class="draft__thin"/><path d="M180 180L67 67" class="draft__thin"/><text x="104" y="112">R 160</text></svg></div>
+      <div class="draft d-mark" style="top:14%;right:5%;width:24px" data-parallax="-0.4"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9"/><path d="M20 2V38M2 20H38"/></svg></div>
+    </div>
     <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(07) <span data-i18n="team.tag">KAS MES</span></span>
-        <h2 data-i18n="team.title">Kas mes.</h2>
-        <p class="section-lead" data-i18n="team.intro">Esame dviejų žmonių komanda — procesai ir technologijos vienose rankose. Dirbame be tarpininkų: tie patys žmonės, kurie įvertina Jūsų procesus, paruošia paraišką ir įdiegia sprendimą.</p>
-      </div>
-
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="team.title">Kas mes</h2>
+        <p class="section-lead" data-i18n="team.intro">Dviejų žmonių komanda, ir tai sąmoningas pasirinkimas. Tie patys žmonės įvertina Jūsų procesus, įdiegia sprendimą ir atsako į skambutį po paleidimo.</p>
+      </header>
       <div class="team-grid">
         <div class="team-card reveal-on-scroll">
           <span class="team-card__mono" aria-hidden="true">P</span>
-          <h3 data-i18n="team.a.title">Procesai ir ES parama</h3>
-          <p data-i18n="team.a.body">Finansų ir verslo procesų specialistas. Analizuoja įmonių procesus, rengia paraiškas ES paramai, veda projektus nuo pirmo pokalbio iki rezultato. Kalba lietuvių, anglų ir rusų kalbomis.</p>
+          <h3 data-i18n="team.a.title">Procesai, pardavimai ir ES parama</h3>
+          <p data-i18n="team.a.body">Finansų ir verslo procesų specialistas. Analizuoja įmonių procesus, skaičiuoja atsipirkimą, rengia paraiškas ES paramai ir veda projektą nuo pirmo pokalbio iki rezultato.</p>
         </div>
         <div class="team-card reveal-on-scroll">
           <span class="team-card__mono" aria-hidden="true">T</span>
           <h3 data-i18n="team.b.title">Technologijos ir diegimas</h3>
-          <p data-i18n="team.b.body">DI sprendimų inžinierius. Kuria ir diegia automatizavimo sprendimus, integruoja juos į įmonės darbo eigą ir prižiūri po paleidimo.</p>
+          <p data-i18n="team.b.body">DI sprendimų inžinierius. Kuria automatizavimo sprendimus ir integracijas, diegia juos į įmonės darbo eigą ir prižiūri po paleidimo.</p>
         </div>
       </div>
     </div>
@@ -491,120 +664,100 @@
 
   <!-- DUK / FAQ -->
   <section class="section" id="duk">
-    <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <span class="section-tag">(08) <span data-i18n="faq.tag">D.U.K.</span></span>
-        <h2 data-i18n="faq.title">Dažniausiai užduodami klausimai.</h2>
-      </div>
-
+    <div class="sec-drafts" aria-hidden="true">
+      <div class="draft d-vdim d-hide-m" style="top:30%;left:1.6%;width:30px" data-parallax="-0.3"><svg viewBox="0 0 40 420" fill="none"><path d="M20 2V418M8 2H32M8 418H32M20 2L15 14M20 2L25 14M20 418L15 406M20 418L25 406"/><text transform="translate(12 210) rotate(-90)" text-anchor="middle">7 / 7</text></svg></div>
+      <div class="draft d-hole" style="top:44%;right:-90px;width:230px" data-parallax="0.25"><svg viewBox="0 0 260 260" fill="none"><circle cx="130" cy="130" r="74"/><circle cx="130" cy="130" r="46" class="draft__thin"/><path d="M130 24V236M24 130H236" class="draft__center"/><path d="M56 214H204M56 208V220M204 208V220" class="draft__thin"/><text x="130" y="206" text-anchor="middle">Ø 48</text></svg></div>
+    </div>
+    <div class="wrap faq-wrap">
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="faq.title">Dažniausi klausimai</h2>
+      </header>
       <div class="accordion">
-        <div class="accordion__item reveal-on-scroll">
-          <button type="button" class="accordion__trigger" aria-expanded="false">
-            <span data-i18n="faq.q1.q">Kiek kainuoja DI sprendimas?</span>
-            <span class="accordion__icon" aria-hidden="true"></span>
-          </button>
-          <div class="accordion__panel">
-            <p data-i18n="faq.q1.a">Vieno proceso automatizavimas — nuo 1 500 €. DI asistentas — nuo 2 500 €. Kompleksinė skaitmenizacija — nuo 15 000 €, jai gali būti taikoma ES parama. Prie projekto prisideda mėnesinė priežiūra 200–400 €. Tiksli kaina — po nemokamo pokalbio.</p>
-          </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="true" aria-controls="faq-1" id="faq-1-t"><span data-i18n="faq.q1.q">Kiek kainuoja DI sprendimas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-1-t"><div><p data-i18n="faq.q1.a">Vieno proceso automatizavimas nuo 1 500 €, DI asistentas nuo 2 500 €, keli procesai su integracijomis nuo 15 000 €. Prie to prisideda mėnesinė priežiūra 200–400 €. Tikslią kainą pateikiame po nemokamo pokalbio.</p></div></div>
         </div>
-        <div class="accordion__item reveal-on-scroll">
-          <button type="button" class="accordion__trigger" aria-expanded="false">
-            <span data-i18n="faq.q2.q">Ar DI supranta lietuviškai?</span>
-            <span class="accordion__icon" aria-hidden="true"></span>
-          </button>
-          <div class="accordion__panel">
-            <p data-i18n="faq.q2.a">Taip. Šiuolaikiniai modeliai puikiai supranta ir rašo lietuviškai. Visus sprendimus papildomai optimizuojame lietuvių kalbai ir jūsų srities terminologijai.</p>
-          </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-2" id="faq-2-t"><span data-i18n="faq.q2.q">Ar DI supranta lietuviškai?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-2-t"><div><p data-i18n="faq.q2.a">Taip. Šiuolaikiniai modeliai gerai supranta ir rašo lietuviškai. Kiekvieną sprendimą papildomai pritaikome Jūsų srities terminams ir prekių pavadinimams.</p></div></div>
         </div>
-        <div class="accordion__item reveal-on-scroll">
-          <button type="button" class="accordion__trigger" aria-expanded="false">
-            <span data-i18n="faq.q3.q">Kas yra ES parama ir ar mano įmonė tinka?</span>
-            <span class="accordion__icon" aria-hidden="true"></span>
-          </button>
-          <div class="accordion__panel">
-            <p data-i18n="faq.q3.a">2027 m. sausį planuojamas kvietimas „DI sprendimų diegimas“ (Nr. 02-132-K): iki 70 000 € gamybos MVĮ. Pagrindiniai kriterijai pagal ankstesnį kvietimą: gamybos veikla, 2+ metai, pajamos nuo 145 000 €. Nemokamai patikriname jūsų atitikimą — galutinės sąlygos bus paskelbtos rudenį.</p>
-          </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-3" id="faq-3-t"><span data-i18n="faq.q3.q">Ar mano įmonė gali gauti ES paramą?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-3-t"><div><p data-i18n="faq.q3.a">Parama skirta tik gamybos MVĮ (EVRK C), veikiančioms 2+ metus, su metinėmis pajamomis nuo 145 000 €. Kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K: paraiškos 2027-01-29 – 2027-04-29, iki 70 000 € projektui, iki 50 % tinkamų išlaidų. Galutinės ir regioninės sąlygos dar nepaskelbtos, atitikimą patikriname nemokamai.</p></div></div>
         </div>
-        <div class="accordion__item reveal-on-scroll">
-          <button type="button" class="accordion__trigger" aria-expanded="false">
-            <span data-i18n="faq.q4.q">Ar reikės keisti mūsų esamas sistemas?</span>
-            <span class="accordion__icon" aria-hidden="true"></span>
-          </button>
-          <div class="accordion__panel">
-            <p data-i18n="faq.q4.a">Ne. Sprendimai diegiami šalia esamų sistemų ir jungiasi prie jų — nieko perrašinėti nereikia.</p>
-          </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-4" id="faq-4-t"><span data-i18n="faq.q4.q">Ar reikės keisti mūsų esamas sistemas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-4-t"><div><p data-i18n="faq.q4.a">Ne. Sprendimai diegiami šalia esamų sistemų ir jungiasi prie jų, nieko perrašinėti nereikia.</p></div></div>
         </div>
-        <div class="accordion__item reveal-on-scroll">
-          <button type="button" class="accordion__trigger" aria-expanded="false">
-            <span data-i18n="faq.q5.q">Kiek trunka diegimas?</span>
-            <span class="accordion__icon" aria-hidden="true"></span>
-          </button>
-          <div class="accordion__panel">
-            <p data-i18n="faq.q5.a">Vienas procesas — 2–3 savaitės. Asistentas — 3–5 savaitės. Kompleksiniai projektai — 8–12 savaičių.</p>
-          </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-5" id="faq-5-t"><span data-i18n="faq.q5.q">Kiek trunka diegimas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-5" role="region" aria-labelledby="faq-5-t"><div><p data-i18n="faq.q5.a">Vienas procesas 2–3 savaites, asistentas 3–5 savaites, keli procesai su integracijomis 8–12 savaičių.</p></div></div>
         </div>
-        <div class="accordion__item reveal-on-scroll">
-          <button type="button" class="accordion__trigger" aria-expanded="false">
-            <span data-i18n="faq.q6.q">Ar DI pakeis mūsų darbuotojus?</span>
-            <span class="accordion__icon" aria-hidden="true"></span>
-          </button>
-          <div class="accordion__panel">
-            <p data-i18n="faq.q6.a">Ne — jis perima rutiną: duomenų suvedimą, juodraščius, tipinius atsakymus. Galutinį žodį visada turi jūsų žmogus. Darbuotojai gauna laiko darbams, kurie kuria vertę.</p>
-          </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-6" id="faq-6-t"><span data-i18n="faq.q6.q">Ar DI pakeis mūsų darbuotojus?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-6" role="region" aria-labelledby="faq-6-t"><div><p data-i18n="faq.q6.a">Ne. Jis perima rutiną: duomenų suvedimą, juodraščius, tipinius atsakymus. Galutinį žodį visada turi Jūsų žmogus, o darbuotojai gauna laiko darbams, kurie kuria vertę.</p></div></div>
         </div>
-        <div class="accordion__item reveal-on-scroll">
-          <button type="button" class="accordion__trigger" aria-expanded="false">
-            <span data-i18n="faq.q7.q">Kas prižiūri sprendimą po paleidimo?</span>
-            <span class="accordion__icon" aria-hidden="true"></span>
-          </button>
-          <div class="accordion__panel">
-            <p data-i18n="faq.q7.a">Mes. Mėnesinė priežiūra apima stebėjimą, atnaujinimus ir patobulinimus pagal realų naudojimą + mėnesio ataskaitą, kiek valandų sutaupyta.</p>
-          </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-7" id="faq-7-t"><span data-i18n="faq.q7.q">Kas prižiūri sprendimą po paleidimo?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-7" role="region" aria-labelledby="faq-7-t"><div><p data-i18n="faq.q7.a">Mes. Mėnesinė priežiūra apima stebėjimą, atnaujinimus ir patobulinimus pagal realų naudojimą, plius mėnesio ataskaitą, kiek valandų sutaupyta.</p></div></div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- KONTAKTAI -->
-  <section class="section section--cta" id="kontaktai">
-    <div class="wrap">
-      <div class="cta-box reveal-on-scroll">
-        <h2 data-i18n="contact.title">Pradėkime nuo pusvalandžio pokalbio</h2>
-        <p data-i18n="contact.body">Papasakosite, kaip vyksta Jūsų procesai — mes parodysime, ką galima automatizuoti ir kiek tai sutaupytų. Jokių įsipareigojimų. Jei matysime prasmę — iki sausio paruošime ir paraišką ES paramai.</p>
-
-        <div class="contact-grid">
-          <div class="contact-item">
-            <span class="contact-item__label" data-i18n="contact.phone_label">Telefonas</span>
-            <a href="tel:+37061676205" class="contact-item__value">+370 616 76 205</a>
-          </div>
-          <div class="contact-item">
-            <span class="contact-item__label" data-i18n="contact.email_label">El. paštas</span>
-            <a href="mailto:nikita@procesaa.lt" class="contact-item__value">nikita@procesaa.lt</a>
-          </div>
-          <div class="contact-item">
-            <span class="contact-item__label" data-i18n="contact.hours_label">Darbo laikas</span>
-            <span class="contact-item__value" data-i18n="contact.hours_value">I–V 8:00–18:00</span>
-          </div>
-          <div class="contact-item">
-            <span class="contact-item__label" data-i18n="contact.region_label">Regionas</span>
-            <span class="contact-item__value" data-i18n="contact.region_value">Visa Lietuva — atvažiuojame patys</span>
-          </div>
-        </div>
-
-        <a href="mailto:nikita@procesaa.lt" class="btn btn--primary btn--lg"><span data-i18n="hero.cta1">Susitarti dėl pokalbio</span></a>
+  <section class="section contact" id="kontaktai">
+    <div class="contact__bg" aria-hidden="true">
+      <div class="draft draft--contact" data-parallax="0.3">
+        <svg viewBox="0 0 420 40" fill="none"><path d="M2 20H418M2 8V32M418 8V32M2 20L14 15M2 20L14 25M418 20L406 15M418 20L406 25" /><text x="210" y="13" text-anchor="middle">30 min</text></svg>
       </div>
+    </div>
+    <div class="wrap contact__inner">
+      <div class="contact__copy reveal-on-scroll">
+        <h2 data-i18n="contact.title">Pradėkime nuo pusvalandžio pokalbio</h2>
+        <p data-i18n="contact.body">Papasakosite, kaip vyksta Jūsų procesai, o mes parodysime, ką galima automatizuoti ir kiek tai sutaupytų. Jokių įsipareigojimų.</p>
+        <a href="tel:+37061676205" class="btn btn--primary btn--lg contact__btn" data-i18n="hero.cta1">Susitarti dėl pokalbio</a>
+      </div>
+      <dl class="contact__card reveal-on-scroll">
+        <div class="contact__row contact__row--big">
+          <dt data-i18n="contact.phone_label">Telefonas</dt>
+          <dd><a href="tel:+37061676205">+370 616 76 205</a></dd>
+        </div>
+        <div class="contact__row contact__row--big">
+          <dt data-i18n="contact.email_label">El. paštas</dt>
+          <dd><a href="mailto:info@procesaa.lt">info@procesaa.lt</a></dd>
+        </div>
+        <div class="contact__row">
+          <dt data-i18n="contact.hours_label">Darbo laikas</dt>
+          <dd data-i18n="contact.hours_value">I–V 8:00–18:00</dd>
+        </div>
+        <div class="contact__row">
+          <dt data-i18n="contact.region_label">Regionas</dt>
+          <dd data-i18n="contact.region_value">Visa Lietuva, atvažiuojame patys</dd>
+        </div>
+      </dl>
     </div>
   </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>© 2026 Procesa · Vilnius · nikita@procesaa.lt · +370 616 76 205</p>
-    <p data-i18n="footer.tagline">DI sprendimai ir ES paramos konsultacijos</p>
+  <div class="wrap">
+    <div class="title-block">
+      <div class="tb-cell tb-cell--main">
+        <span class="wordmark wordmark--sm">PROCESAA</span>
+        <span class="tb-tag" data-i18n="footer.tagline">DI sprendimai gamybos ir didmeninės prekybos įmonėms</span>
+      </div>
+      <div class="tb-cell"><span class="tb-k" data-i18n="footer.contact">Kontaktai</span><span class="tb-v"><a href="tel:+37061676205">+370 616 76 205</a><br><a href="mailto:info@procesaa.lt">info@procesaa.lt</a></span></div>
+      <div class="tb-cell"><span class="tb-k" data-i18n="footer.sheet">Lapas</span><span class="tb-v">1 / 1</span></div>
+      <div class="tb-cell"><span class="tb-k" data-i18n="footer.scale">Mastelis</span><span class="tb-v">1:1</span></div>
+      <div class="tb-cell"><span class="tb-k" data-i18n="footer.place">Vieta, metai</span><span class="tb-v">Vilnius, 2026</span></div>
+    </div>
+    <p class="footer-meta">© 2026 Procesaa · <span data-i18n="footer.legal">UAB „Polana“ prekės ženklas</span> · <span class="nw"><span data-i18n="footer.code">Įmonės kodas</span> 303554869</span> · <span class="nw"><span data-i18n="footer.vat">PVM kodas</span> LT100009493815</span> · <span class="nw">M. Mironaitės g. 12-12,</span> <span class="nw">LT-04228 Vilnius</span></p>
   </div>
 </footer>
 
-<script src="script.js"></script>
+
+<script src="script.js" defer></script>
 </body>
 </html>
