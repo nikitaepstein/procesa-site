@@ -1796,35 +1796,12 @@ section[id] {
 }
 
 /* =========================================================
-   Why us / Team
+   Why us
    ========================================================= */
 .why-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 3.5rem; }
 .why { padding-top: 1.5rem; border-top: 1px solid var(--line-soft); }
 .why h3 { font-size: 1.25rem; font-stretch: 88%; font-weight: 600; margin-bottom: 0.55rem; }
 .why p { font-size: 0.98rem; color: var(--steel-600); max-width: 52ch; }
-
-.team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
-.team-card {
-  padding: 2rem;
-  border-radius: 14px;
-  background: var(--paper-000);
-  border: 1px solid var(--line-soft);
-}
-.team-card__mono {
-  display: grid;
-  place-items: center;
-  width: 52px; height: 52px;
-  border-radius: 50%;
-  border: 1.5px solid var(--steel-300);
-  font-stretch: 80%;
-  font-weight: 700;
-  font-size: 1.4rem;
-  color: var(--steel-600);
-  position: relative;
-}
-.team-card__mono::after { content: ""; position: absolute; right: 2px; bottom: 2px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent-500); box-shadow: 0 0 0 3px var(--paper-000); }
-.team-card h3 { font-size: 1.2rem; font-stretch: 88%; font-weight: 600; margin: 1.25rem 0 0.5rem; }
-.team-card p { font-size: 0.97rem; color: var(--steel-600); }
 
 /* =========================================================
    FAQ — two columns, smooth accordion
@@ -2044,7 +2021,7 @@ section[id] {
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
 .js .reveal-on-scroll.is-visible { opacity: 1; transform: none; }
-.services .service:nth-child(3n + 2), .why-grid .why:nth-child(2n), .team-grid .team-card:nth-child(2), .process__item:nth-child(3) { transition-delay: 0.08s; }
+.services .service:nth-child(3n + 2), .why-grid .why:nth-child(2n), .process__item:nth-child(3) { transition-delay: 0.08s; }
 .services .service:nth-child(3n + 3), .process__item:nth-child(4) { transition-delay: 0.16s; }
 .process__item:nth-child(5) { transition-delay: 0.24s; }
 .timeline__item:nth-child(2) { transition-delay: 0.1s; }
@@ -2099,8 +2076,7 @@ section[id] {
   .process__item h3 { margin-top: 0; }
   .process__line { display: block; left: 12px; right: auto; top: 12px; bottom: 2.5rem; width: 1px; height: auto; }
   .process__line i { transform-origin: top center; transform: scaleY(var(--draw, 1)); }
-  .why-grid, .team-grid { grid-template-columns: 1fr; gap: 1.75rem; }
-  .team-card { padding: 1.5rem; }
+  .why-grid { grid-template-columns: 1fr; gap: 1.75rem; }
   .parama-figs { grid-template-columns: 1fr; }
   .pfig, .pfig + .pfig { padding: 1.25rem 0; border-left: 0; }
   .pfig + .pfig { border-top: 1px solid var(--line-dark); }
