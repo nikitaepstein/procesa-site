@@ -14,7 +14,6 @@
       'nav.paslaugos': "Paslaugos",
       'nav.skaiciuokle': "Skaičiuoklė",
       'nav.parama': "ES parama",
-      'nav.kainos': "Kainos",
       'nav.kontaktai': "Kontaktai",
       'nav.cta': "Nemokamas įvertinimas",
       'hero.eyebrow': "DI SPRENDIMAI GAMYBOS IR DIDMENINĖS PREKYBOS ĮMONĖMS",
@@ -64,13 +63,13 @@
       'story.sum': "Iš viso",
       'story.a1': "Laiškas perskaitomas, prekės atpažįstamos",
       'story.a2': "Kodai ir sutartinės kainos sutikrinamos",
-      'story.a3': "Užsakymo juodraštis atsiranda ERP",
+      'story.a3': "Paruošiamas užsakymo juodraštis",
       'story.a4': "Vadybininkas peržiūri ir patvirtina",
       'story.autolabel': "automatiškai",
       'facts.unit1': "sav.",
       'facts.label1': "nuo pokalbio iki veikiančio sprendimo",
-      'facts.unit2': "mėn.",
-      'facts.label2': "tipinis sprendimo atsipirkimas",
+      'facts.unit2': "€",
+      'facts.label2': "pirmas pokalbis ir įvertinimas",
       'facts.upto': "iki",
       'facts.label3': "už vieno proceso automatizavimą",
       'honesty.title': "Ar jums tikrai reikia DI?",
@@ -103,7 +102,7 @@
       'calc.addon.integracija.title': "Integracija su ERP ar esama sistema",
       'calc.addon.mokymai.title': "Komandos mokymai",
       'calc.step3.title': "Mėnesinė priežiūra",
-      'calc.step3.unit': "per mėnesį",
+      'calc.step3.unit': "per mėnesį už procesą",
       'calc.step3.i1': "Sprendimo stebėjimas",
       'calc.step3.i2': "Atnaujinimai ir patobulinimai pagal realų naudojimą",
       'calc.step3.i3': "Mėnesio ataskaita, kiek valandų sutaupyta",
@@ -146,22 +145,6 @@
       'parama.criteria.c3': "Metinės pajamos nuo 145 000 €",
       'parama.criteria.c4': "Regioninės sąlygos bus patikslintos kvietimo apraše",
       'parama.criteria.footnote': "Pagal ankstesnio kvietimo sąlygas. Galutinės 2027 m. kvietimo sąlygos dar nepaskelbtos. Nemokamai patikriname, ar Jūsų įmonė atitinka.",
-      'pricing.title': "Aiškios kainos, be paslėptų mokesčių",
-      'pricing.p1.name': "Vienas procesas",
-      'pricing.p1.f1': "1 konkretus procesas, pvz., užsakymų priėmimas",
-      'pricing.p1.f2': "Pritaikyta lietuvių kalbai ir Jūsų terminams",
-      'pricing.p1.f3': "Diegimas per 2–3 savaites",
-      'pricing.p1.f4': "Komandos mokymai",
-      'pricing.p2.name': "DI asistentas",
-      'pricing.p2.f1': "Atsako pagal Jūsų duomenis ir dokumentus",
-      'pricing.p2.f2': "Lietuvių ir anglų kalbomis",
-      'pricing.p2.f3': "Svetainėje ar el. pašte",
-      'pricing.p2.f4': "Diegimas per 3–5 savaites",
-      'pricing.p3.name': "Keli procesai su integracijomis",
-      'pricing.p3.f1': "Keli procesai, integracija su ERP",
-      'pricing.p3.f2': "Gamybos įmonėms gali būti taikoma ES parama",
-      'pricing.p3.f3': "Diegimas per 8–12 savaičių",
-      'pricing.footnote': "Priežiūra",
       'process.title': "Kaip dirbame",
       'process.lead': "Nuo pirmo pokalbio iki veikiančio sprendimo. Pirmi du žingsniai Jums nekainuoja nieko.",
       'process.p1.title': "Pokalbis",
@@ -171,7 +154,7 @@
       'process.p2.body': "Konkrečiai: kiek valandų ir eurų per mėnesį galima susigrąžinti, ką automatizuoti pirmiausia ir ar tinkate ES paramai.",
       'process.p2.meta': "3–5 d., nemokamai",
       'process.p3.title': "Diegimas",
-      'process.p3.body': "Sprendimas jungiasi prie Jūsų esamų sistemų, nieko perrašinėti nereikia. Apmokome komandą. Galutinį žodį visada turi Jūsų žmogus.",
+      'process.p3.body': "Sprendimas dirba su duomenimis iš Jūsų esamų sistemų, nieko keisti nereikia. Galutinį žodį visada turi Jūsų žmogus.",
       'process.p3.meta': "2–4 sav.",
       'why.title': "Kodėl mes",
       'why.c1.title': "Gamyba ir didmena — mūsų fokusas",
@@ -184,15 +167,15 @@
       'why.c4.body': "Susitinkame Jūsų įmonėje, Vilniuje ar regionuose. Kalbame lietuvių, anglų ir rusų kalbomis.",
       'faq.title': "Dažniausi klausimai",
       'faq.q1.q': "Kiek kainuoja DI sprendimas?",
-      'faq.q1.a': "Vieno proceso automatizavimas nuo 1 500 €, DI asistentas nuo 2 500 €, keli procesai su integracijomis nuo 15 000 €. Prie to prisideda mėnesinė priežiūra 200–400 €. Tikslią kainą pateikiame po nemokamo pokalbio.",
+      'faq.q1.a': "Vieno proceso automatizavimas nuo 1 500 €. Prie to prisideda priežiūra – 125 € per mėnesį už procesą. Tikslią kainą pateikiame po nemokamo pokalbio.",
       'faq.q2.q': "Ar DI supranta lietuviškai?",
       'faq.q2.a': "Taip. Šiuolaikiniai modeliai gerai supranta ir rašo lietuviškai. Kiekvieną sprendimą papildomai pritaikome Jūsų srities terminams ir prekių pavadinimams.",
       'faq.q3.q': "Ar mano įmonė gali gauti ES paramą?",
       'faq.q3.a': "Parama skirta tik gamybos MVĮ (EVRK C), veikiančioms 2+ metus, su metinėmis pajamomis nuo 145 000 €. Kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K: paraiškos 2027-01-29 – 2027-04-29, iki 70 000 € projektui, iki 50 % tinkamų išlaidų. Galutinės ir regioninės sąlygos dar nepaskelbtos, atitikimą patikriname nemokamai.",
       'faq.q4.q': "Ar reikės keisti mūsų esamas sistemas?",
-      'faq.q4.a': "Ne. Sprendimai diegiami šalia esamų sistemų ir jungiasi prie jų, nieko perrašinėti nereikia.",
+      'faq.q4.a': "Ne. Dirbame su duomenimis iš Jūsų esamų sistemų, pavyzdžiui, reguliaria eksporto rinkmena. Nieko keisti ar perrašinėti nereikia.",
       'faq.q5.q': "Kiek trunka diegimas?",
-      'faq.q5.a': "Vienas procesas 2–3 savaites, asistentas 3–5 savaites, keli procesai su integracijomis 8–12 savaičių.",
+      'faq.q5.a': "Vienas procesas – 2–4 savaitės. Kelis procesus diegiame paeiliui, kad Jūsų žmonės spėtų priprasti.",
       'faq.q6.q': "Ar DI pakeis mūsų darbuotojus?",
       'faq.q6.a': "Ne. Jis perima rutiną: duomenų suvedimą, juodraščius, tipinius atsakymus. Galutinį žodį visada turi Jūsų žmogus, o darbuotojai gauna laiko darbams, kurie kuria vertę.",
       'faq.q7.q': "Kas prižiūri sprendimą po paleidimo?",
@@ -228,11 +211,9 @@
       'parama.fig1': "vienam projektui",
       'parama.fig2': "tinkamų išlaidų",
       'parama.fig3': "paraiškų priėmimas",
-      'pricing.lead': "Kaina fiksuojama prieš pradedant darbus. Prie kiekvieno sprendimo prisideda mėnesinė priežiūra.",
-      'pricing.month': "mėn.",
       'process.p4.title': "Priežiūra",
       'process.p4.body': "Stebime, atnaujiname ir tobuliname pagal realų naudojimą. Kas mėnesį gaunate ataskaitą, kiek valandų sutaupyta.",
-      'process.p4.meta': "200–400 €/mėn."
+      'process.p4.meta': "125 €/mėn. už procesą"
     },
     en: {
       'meta.title': "Procesaa — AI automation for manufacturers and wholesalers",
@@ -241,7 +222,6 @@
       'nav.paslaugos': "Services",
       'nav.skaiciuokle': "Calculator",
       'nav.parama': "EU grant",
-      'nav.kainos': "Pricing",
       'nav.kontaktai': "Contact",
       'nav.cta': "Free assessment",
       'hero.eyebrow': "AI SOLUTIONS FOR MANUFACTURERS AND WHOLESALERS",
@@ -291,13 +271,13 @@
       'story.sum': "Total",
       'story.a1': "Email read, items recognised",
       'story.a2': "Codes and contract prices matched",
-      'story.a3': "Order draft appears in the ERP",
+      'story.a3': "An order draft is prepared",
       'story.a4': "Manager reviews and approves",
       'story.autolabel': "automatic",
       'facts.unit1': "wks",
       'facts.label1': "from first call to a working solution",
-      'facts.unit2': "mo.",
-      'facts.label2': "typical payback period",
+      'facts.unit2': "€",
+      'facts.label2': "first call and assessment",
       'facts.upto': "up to",
       'facts.label3': "to automate a single process",
       'honesty.title': "Do you actually need AI?",
@@ -330,7 +310,7 @@
       'calc.addon.integracija.title': "Integration with ERP or existing system",
       'calc.addon.mokymai.title': "Team training",
       'calc.step3.title': "Monthly maintenance",
-      'calc.step3.unit': "per month",
+      'calc.step3.unit': "per month per process",
       'calc.step3.i1': "Monitoring of the solution",
       'calc.step3.i2': "Updates and improvements based on real use",
       'calc.step3.i3': "Monthly report on hours saved",
@@ -373,22 +353,6 @@
       'parama.criteria.c3': "Annual revenue from €145,000",
       'parama.criteria.c4': "Regional conditions will be specified in the call description",
       'parama.criteria.footnote': "Based on the previous call’s conditions. The final 2027 call conditions are not yet published. We check your eligibility for free.",
-      'pricing.title': "Clear prices, no hidden fees",
-      'pricing.p1.name': "A single process",
-      'pricing.p1.f1': "1 specific process, e.g. order intake",
-      'pricing.p1.f2': "Tuned for Lithuanian and your terminology",
-      'pricing.p1.f3': "Rollout in 2–3 weeks",
-      'pricing.p1.f4': "Team training",
-      'pricing.p2.name': "AI assistant",
-      'pricing.p2.f1': "Answers from your own data and documents",
-      'pricing.p2.f2': "Lithuanian and English",
-      'pricing.p2.f3': "On your website or by email",
-      'pricing.p2.f4': "Rollout in 3–5 weeks",
-      'pricing.p3.name': "Several processes with integrations",
-      'pricing.p3.f1': "Several processes, ERP integration",
-      'pricing.p3.f2': "Manufacturers may qualify for the EU grant",
-      'pricing.p3.f3': "Rollout in 8–12 weeks",
-      'pricing.footnote': "Maintenance",
       'process.title': "How we work",
       'process.lead': "From the first call to a working solution. The first two steps cost you nothing.",
       'process.p1.title': "Call",
@@ -398,7 +362,7 @@
       'process.p2.body': "In concrete terms: how many hours and euros a month you can recover, what to automate first, and whether you qualify for the EU grant.",
       'process.p2.meta': "3–5 days, free",
       'process.p3.title': "Rollout",
-      'process.p3.body': "The solution connects to your existing systems — nothing gets rebuilt. We train your team. Your people always have the final word.",
+      'process.p3.body': "The solution works with data from your existing systems — nothing needs to change. Your people always have the final word.",
       'process.p3.meta': "2–4 wks",
       'why.title': "Why us",
       'why.c1.title': "Manufacturing and wholesale are our focus",
@@ -411,15 +375,15 @@
       'why.c4.body': "We meet at your company, in Vilnius or in the regions. We speak Lithuanian, English and Russian.",
       'faq.title': "Frequently asked questions",
       'faq.q1.q': "How much does an AI solution cost?",
-      'faq.q1.a': "Automating a single process from €1,500, an AI assistant from €2,500, several processes with integrations from €15,000. Monthly maintenance of €200–400 comes on top. The exact price follows a free call.",
+      'faq.q1.a': "Automating a single process from €1,500. Maintenance comes on top: €125 per month per process. The exact price follows a free call.",
       'faq.q2.q': "Does the AI understand Lithuanian?",
       'faq.q2.a': "Yes. Modern models read and write Lithuanian well. We additionally tune every solution to your industry’s terms and product names.",
       'faq.q3.q': "Can my company get the EU grant?",
       'faq.q3.a': "The grant is for manufacturing SMEs (NACE C) only, trading 2+ years, with annual revenue from €145,000. Call “Dirbtinio intelekto sprendimų diegimas” No. 02-132-K: applications 29 Jan – 29 Apr 2027, up to €70,000 per project, up to 50% of eligible costs. Final and regional conditions are not yet published; we check eligibility for free.",
       'faq.q4.q': "Will we need to change our existing systems?",
-      'faq.q4.a': "No. Solutions are deployed alongside your existing systems and connect to them — nothing needs to be rebuilt.",
+      'faq.q4.a': "No. We work with data from your existing systems, for example a regular export file. Nothing needs to change or be rebuilt.",
       'faq.q5.q': "How long does deployment take?",
-      'faq.q5.a': "A single process 2–3 weeks, an assistant 3–5 weeks, several processes with integrations 8–12 weeks.",
+      'faq.q5.a': "A single process takes 2–4 weeks. Several processes are rolled out one after another, so your people have time to adjust.",
       'faq.q6.q': "Will AI replace our employees?",
       'faq.q6.a': "No. It takes over the routine: data entry, drafts, standard replies. Your people always have the final word, and get time back for work that creates value.",
       'faq.q7.q': "Who maintains the solution after launch?",
@@ -455,11 +419,9 @@
       'parama.fig1': "per project",
       'parama.fig2': "of eligible costs",
       'parama.fig3': "application window",
-      'pricing.lead': "The price is fixed before work starts. Every solution comes with monthly maintenance.",
-      'pricing.month': "mo",
       'process.p4.title': "Maintenance",
       'process.p4.body': "We monitor, update and improve it based on real use. Every month you get a report on hours saved.",
-      'process.p4.meta': "€200–400/mo"
+      'process.p4.meta': "€125/mo per process"
     }
   };
 
@@ -778,7 +740,7 @@
       var d = dict(), lines = [];
       lines.push(d['calc.mail.processes'] + ': ' + (sel.length ? sel.map(title).join(', ') : d['calc.mail.none']));
       lines.push(d['calc.mail.addons'] + ': ' + (addons.length ? addons.map(title).join(', ') : d['calc.mail.none']));
-      lines.push(d['calc.mail.maintenance'] + ': ' + maintenanceLabel());
+      lines.push(d['calc.mail.maintenance'] + ': ' + maintenanceLabel(sel.length));
       lines.push('');
       lines.push(d['calc.mail.price'] + ': ' + formatNumber(t.min) + '–' + formatNumber(t.max) + ' €');
       if (t.discounted) lines.push(d['calc.mail.discount']);
@@ -787,7 +749,11 @@
       return lines.join('\r\n');
     }
 
-    function maintenanceLabel() { return '200–400 €/' + (currentLang === 'en' ? 'mo' : 'mėn.'); }
+    function maintenanceLabel(n) {
+      var en = currentLang === 'en';
+      if (!n) return en ? 'from €125/mo' : 'nuo 125 €/mėn.';
+      return en ? '€' + formatNumber(n * 125) + '/mo' : formatNumber(n * 125) + ' €/mėn.';
+    }
 
     function recalc() {
       var sel = pressed(processButtons), addons = pressed(addonButtons);
@@ -801,7 +767,7 @@
       valueEl.setAttribute('aria-label', empty ? dict()['calc.result.empty'] : formatNumber(t.min) + '–' + formatNumber(t.max) + ' €');
       weeksEl.textContent = empty ? '—' : wk(t.weeksMin, t.weeksMax);
       discountEl.hidden = !t.discounted;
-      maintenanceEchoEl.textContent = maintenanceLabel();
+      maintenanceEchoEl.textContent = maintenanceLabel(sel.length);
 
       if (paramaToggle && paramaToggle.checked) {
         paramaResult.hidden = false;

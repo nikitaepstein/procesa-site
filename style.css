@@ -1742,27 +1742,6 @@ section[id] {
 .criteria__footnote { margin-top: 1rem; font-size: 0.8rem; line-height: 1.5; color: var(--on-surface-dark-subtle); }
 
 /* =========================================================
-   Pricing
-   ========================================================= */
-.price-table { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line-soft); }
-.price-col { position: relative; padding: 2rem 2rem 2rem 0; }
-.price-col + .price-col { padding-left: 2rem; border-left: 1px solid var(--line-soft); }
-.price-col--main::before { content: ""; position: absolute; left: 0; right: 0; top: -2px; height: 3px; background: var(--accent-500); }
-.price-col h3 { font-size: 1.2rem; font-stretch: 88%; font-weight: 600; }
-.price-col__price { margin: 0.8rem 0 1.25rem; font-size: 0.9rem; color: var(--steel-500); }
-.price-col__price b { font-family: var(--font-mono); font-size: clamp(1.8rem, 1.4rem + 1vw, 2.3rem); font-weight: 500; color: var(--ink-900); margin-left: 0.2rem; }
-.price-col__list li {
-  position: relative;
-  padding: 0.55rem 0 0.55rem 1.35rem;
-  border-bottom: 1px dashed var(--line-softer);
-  font-size: 0.95rem;
-  color: var(--steel-700);
-}
-.price-col__list li::before { content: ""; position: absolute; left: 0; top: 1.15em; width: 8px; height: 1.5px; background: var(--accent-500); }
-.pricing-footnote { margin-top: 1.75rem; font-size: 0.95rem; color: var(--steel-600); }
-.pricing-footnote b { font-family: var(--font-mono); font-weight: 500; color: var(--ink-900); margin-left: 0.3rem; }
-
-/* =========================================================
    Process — 4 steps on a drawn line
    ========================================================= */
 .process { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; }
@@ -2053,8 +2032,6 @@ section[id] {
   .service:not(:nth-child(3n + 1)) { padding-left: 0; border-left: 0; }
   .service:nth-child(2n) { padding-left: 1.75rem; border-left: 1px solid var(--line-soft); }
   .service { padding-right: 1.75rem; }
-  .price-table { grid-template-columns: 1fr; }
-  .price-col, .price-col + .price-col { padding: 1.75rem 0; border-left: 0; border-bottom: 1px solid var(--line-soft); }
   .process { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.75rem; }
   .process__line { display: none; }
   .parama-figs { grid-template-columns: 1fr 1fr; }

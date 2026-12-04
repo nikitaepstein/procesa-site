@@ -45,7 +45,6 @@
         <li><a href="#paslaugos" data-i18n="nav.paslaugos">Paslaugos</a></li>
         <li><a href="#skaiciuokle" data-i18n="nav.skaiciuokle">Skaičiuoklė</a></li>
         <li><a href="#parama" data-i18n="nav.parama">ES parama</a></li>
-        <li><a href="#kainos" data-i18n="nav.kainos">Kainos</a></li>
         <li><a href="#kontaktai" data-i18n="nav.kontaktai">Kontaktai</a></li>
       </ul>
     </nav>
@@ -72,7 +71,6 @@
       <li><a href="#paslaugos" data-i18n="nav.paslaugos">Paslaugos</a></li>
       <li><a href="#skaiciuokle" data-i18n="nav.skaiciuokle">Skaičiuoklė</a></li>
       <li><a href="#parama" data-i18n="nav.parama">ES parama</a></li>
-      <li><a href="#kainos" data-i18n="nav.kainos">Kainos</a></li>
       <li><a href="#kontaktai" data-i18n="nav.kontaktai">Kontaktai</a></li>
     </ul>
     <a href="#kontaktai" class="btn btn--primary btn--block" data-i18n="nav.cta">Nemokamas įvertinimas</a>
@@ -240,7 +238,7 @@
             <ol class="ledger__list">
               <li class="ledger__row"><span class="ledger__n">1</span><span class="ledger__t" data-i18n="story.a1">Laiškas perskaitomas, prekės atpažįstamos</span><span class="ledger__m ledger__m--auto" data-i18n="story.autolabel">automatiškai</span></li>
               <li class="ledger__row"><span class="ledger__n">2</span><span class="ledger__t" data-i18n="story.a2">Kodai ir sutartinės kainos sutikrinamos</span><span class="ledger__m ledger__m--auto" data-i18n="story.autolabel">automatiškai</span></li>
-              <li class="ledger__row"><span class="ledger__n">3</span><span class="ledger__t" data-i18n="story.a3">Užsakymo juodraštis atsiranda ERP</span><span class="ledger__m ledger__m--auto" data-i18n="story.autolabel">automatiškai</span></li>
+              <li class="ledger__row"><span class="ledger__n">3</span><span class="ledger__t" data-i18n="story.a3">Paruošiamas užsakymo juodraštis</span><span class="ledger__m ledger__m--auto" data-i18n="story.autolabel">automatiškai</span></li>
               <li class="ledger__row ledger__row--human"><span class="ledger__n">4</span><span class="ledger__t" data-i18n="story.a4">Vadybininkas peržiūri ir patvirtina</span><span class="ledger__m">2 min</span></li>
             </ol>
             <p class="ledger__sum"><span data-i18n="story.sum">Iš viso</span> <b>2 min</b></p>
@@ -260,8 +258,8 @@
       </div>
       <div class="spec">
         <span class="dim" aria-hidden="true"><i></i></span>
-        <span class="spec__num"><span class="counter" data-to="3">3</span>–<span class="counter" data-to="5">5</span> <span data-i18n="facts.unit2">mėn.</span></span>
-        <span class="spec__label" data-i18n="facts.label2">tipinis sprendimo atsipirkimas</span>
+        <span class="spec__num">0 <span data-i18n="facts.unit2">€</span></span>
+        <span class="spec__label" data-i18n="facts.label2">pirmas pokalbis ir įvertinimas</span>
       </div>
       <div class="spec">
         <span class="dim" aria-hidden="true"><i></i></span>
@@ -406,7 +404,7 @@
           <div class="calc-step calc-maint">
             <p class="calc-step__title"><span class="calc-step__num">3</span> <span data-i18n="calc.step3.title">Mėnesinė priežiūra</span></p>
             <div class="calc-maint__card">
-              <p class="calc-maint__price"><b>200–400 €</b> <span data-i18n="calc.step3.unit">per mėnesį</span></p>
+              <p class="calc-maint__price"><b>125 €</b> <span data-i18n="calc.step3.unit">per mėnesį už procesą</span></p>
               <ul class="calc-maint__list">
                 <li data-i18n="calc.step3.i1">Sprendimo stebėjimas</li>
                 <li data-i18n="calc.step3.i2">Atnaujinimai ir patobulinimai pagal realų naudojimą</li>
@@ -430,7 +428,7 @@
             </div>
             <dl class="receipt__meta">
               <div><dt data-i18n="calc.result.weeks">Terminas</dt><dd id="calc-weeks">—</dd></div>
-              <div><dt data-i18n="calc.result.maintenance">Priežiūra</dt><dd id="calc-maintenance-echo">200–400 €/mėn.</dd></div>
+              <div><dt data-i18n="calc.result.maintenance">Priežiūra</dt><dd id="calc-maintenance-echo">nuo 125 €/mėn.</dd></div>
             </dl>
 
             <div class="calc-parama">
@@ -515,54 +513,6 @@
     </div>
   </section>
 
-  <!-- KAINOS -->
-  <section class="section" id="kainos">
-    <div class="sec-drafts" aria-hidden="true">
-      <div class="draft d-arc" style="top:6%;right:-20px;width:210px" data-parallax="-0.3"><svg viewBox="0 0 200 200" fill="none"><path d="M20 180A160 160 0 0 1 180 20"/><path d="M172 180H188M180 172V188" class="draft__thin"/><path d="M180 180L67 67" class="draft__thin"/><text x="104" y="112">R 160</text></svg></div>
-      <div class="draft d-hdim d-hide-m" style="bottom:8%;left:-60px;width:360px" data-parallax="0.25"><svg viewBox="0 0 420 40" fill="none"><path d="M2 20H418M2 8V32M418 8V32M2 20L14 15M2 20L14 25M418 20L406 15M418 20L406 25"/><text x="210" y="13" text-anchor="middle">±0,1</text></svg></div>
-      <div class="draft d-mark" style="top:20%;left:3%;width:22px" data-parallax="-0.45"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="9"/><path d="M20 2V38M2 20H38"/></svg></div>
-    </div>
-    <div class="wrap">
-      <header class="section-head reveal-on-scroll">
-        <h2 data-i18n="pricing.title">Aiškios kainos, be paslėptų mokesčių</h2>
-        <p class="section-lead" data-i18n="pricing.lead">Kaina fiksuojama prieš pradedant darbus. Prie kiekvieno sprendimo prisideda mėnesinė priežiūra.</p>
-      </header>
-
-      <div class="price-table reveal-on-scroll">
-        <article class="price-col">
-          <h3 data-i18n="pricing.p1.name">Vienas procesas</h3>
-          <p class="price-col__price"><span data-i18n="facts.from">nuo</span> <b>1 500 €</b></p>
-          <ul class="price-col__list">
-            <li data-i18n="pricing.p1.f1">1 konkretus procesas, pvz., užsakymų priėmimas</li>
-            <li data-i18n="pricing.p1.f2">Pritaikyta lietuvių kalbai ir Jūsų terminams</li>
-            <li data-i18n="pricing.p1.f3">Diegimas per 2–3 savaites</li>
-            <li data-i18n="pricing.p1.f4">Komandos mokymai</li>
-          </ul>
-        </article>
-        <article class="price-col price-col--main">
-          <h3 data-i18n="pricing.p2.name">DI asistentas</h3>
-          <p class="price-col__price"><span data-i18n="facts.from">nuo</span> <b>2 500 €</b></p>
-          <ul class="price-col__list">
-            <li data-i18n="pricing.p2.f1">Atsako pagal Jūsų duomenis ir dokumentus</li>
-            <li data-i18n="pricing.p2.f2">Lietuvių ir anglų kalbomis</li>
-            <li data-i18n="pricing.p2.f3">Svetainėje ar el. pašte</li>
-            <li data-i18n="pricing.p2.f4">Diegimas per 3–5 savaites</li>
-          </ul>
-        </article>
-        <article class="price-col">
-          <h3 data-i18n="pricing.p3.name">Keli procesai su integracijomis</h3>
-          <p class="price-col__price"><span data-i18n="facts.from">nuo</span> <b>15 000 €</b></p>
-          <ul class="price-col__list">
-            <li data-i18n="pricing.p3.f1">Keli procesai, integracija su ERP</li>
-            <li data-i18n="pricing.p3.f2">Gamybos įmonėms gali būti taikoma ES parama</li>
-            <li data-i18n="pricing.p3.f3">Diegimas per 8–12 savaičių</li>
-          </ul>
-        </article>
-      </div>
-      <p class="pricing-footnote"><span data-i18n="pricing.footnote">Priežiūra</span> <b>200–400 €/<span data-i18n="pricing.month">mėn.</span></b></p>
-    </div>
-  </section>
-
   <!-- KAIP DIRBAME -->
   <section class="section section--muted" id="procesas">
     <div class="sec-drafts" aria-hidden="true">
@@ -592,14 +542,14 @@
         <li class="process__item reveal-on-scroll">
           <span class="process__num">3</span>
           <h3 data-i18n="process.p3.title">Diegimas</h3>
-          <p data-i18n="process.p3.body">Sprendimas jungiasi prie Jūsų esamų sistemų, nieko perrašinėti nereikia. Apmokome komandą. Galutinį žodį visada turi Jūsų žmogus.</p>
+          <p data-i18n="process.p3.body">Sprendimas dirba su duomenimis iš Jūsų esamų sistemų, nieko keisti nereikia. Galutinį žodį visada turi Jūsų žmogus.</p>
           <span class="process__meta" data-i18n="process.p3.meta">2–4 sav.</span>
         </li>
         <li class="process__item reveal-on-scroll">
           <span class="process__num">4</span>
           <h3 data-i18n="process.p4.title">Priežiūra</h3>
           <p data-i18n="process.p4.body">Stebime, atnaujiname ir tobuliname pagal realų naudojimą. Kas mėnesį gaunate ataskaitą, kiek valandų sutaupyta.</p>
-          <span class="process__meta" data-i18n="process.p4.meta">200–400 €/mėn.</span>
+          <span class="process__meta" data-i18n="process.p4.meta">125 €/mėn. už procesą</span>
         </li>
       </ol>
     </div>
@@ -649,7 +599,7 @@
       <div class="accordion">
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="true" aria-controls="faq-1" id="faq-1-t"><span data-i18n="faq.q1.q">Kiek kainuoja DI sprendimas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
-          <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-1-t"><div><p data-i18n="faq.q1.a">Vieno proceso automatizavimas nuo 1 500 €, DI asistentas nuo 2 500 €, keli procesai su integracijomis nuo 15 000 €. Prie to prisideda mėnesinė priežiūra 200–400 €. Tikslią kainą pateikiame po nemokamo pokalbio.</p></div></div>
+          <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-1-t"><div><p data-i18n="faq.q1.a">Vieno proceso automatizavimas nuo 1 500 €. Prie to prisideda priežiūra – 125 € per mėnesį už procesą. Tikslią kainą pateikiame po nemokamo pokalbio.</p></div></div>
         </div>
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-2" id="faq-2-t"><span data-i18n="faq.q2.q">Ar DI supranta lietuviškai?</span><span class="accordion__icon" aria-hidden="true"></span></button>
@@ -661,11 +611,11 @@
         </div>
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-4" id="faq-4-t"><span data-i18n="faq.q4.q">Ar reikės keisti mūsų esamas sistemas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
-          <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-4-t"><div><p data-i18n="faq.q4.a">Ne. Sprendimai diegiami šalia esamų sistemų ir jungiasi prie jų, nieko perrašinėti nereikia.</p></div></div>
+          <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-4-t"><div><p data-i18n="faq.q4.a">Ne. Dirbame su duomenimis iš Jūsų esamų sistemų, pavyzdžiui, reguliaria eksporto rinkmena. Nieko keisti ar perrašinėti nereikia.</p></div></div>
         </div>
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-5" id="faq-5-t"><span data-i18n="faq.q5.q">Kiek trunka diegimas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
-          <div class="accordion__panel" id="faq-5" role="region" aria-labelledby="faq-5-t"><div><p data-i18n="faq.q5.a">Vienas procesas 2–3 savaites, asistentas 3–5 savaites, keli procesai su integracijomis 8–12 savaičių.</p></div></div>
+          <div class="accordion__panel" id="faq-5" role="region" aria-labelledby="faq-5-t"><div><p data-i18n="faq.q5.a">Vienas procesas – 2–4 savaitės. Kelis procesus diegiame paeiliui, kad Jūsų žmonės spėtų priprasti.</p></div></div>
         </div>
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-6" id="faq-6-t"><span data-i18n="faq.q6.q">Ar DI pakeis mūsų darbuotojus?</span><span class="accordion__icon" aria-hidden="true"></span></button>
