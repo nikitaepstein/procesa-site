@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+(function () {
+  try {
+    var theme = localStorage.getItem('procesa-theme');
+    if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', theme);
+  } catch (e) {}
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy policy — Procesaa</title>
+<meta name="description" content="How Procesaa (UAB „Polana“) handles website visitor, contact and client project data.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="legal-body">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="wordmark" aria-label="Procesaa — home">PROCESAA</a>
+    <nav class="legal-nav" aria-label="Language and navigation">
+      <a href="privatumas.html" lang="lt" hreflang="lt">LT</a>
+      <a href="index.html">Back to home</a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal" id="main">
+  <div class="wrap legal__wrap">
+    <h1>Privacy policy</h1>
+    <p class="legal__meta">Updated 7 December 2026</p>
+
+    <p class="legal__lead">In short: the website uses no tracking cookies, and client project data is processed on servers in the EU under a data processing agreement and never used to train AI models. Details below.</p>
+
+    <h2>1. Who processes the data</h2>
+    <p>Procesaa is a trade name of UAB „Polana“. Company code 303554869, VAT code LT100009493815, address M. Mironaitės g. 12-12, LT-04228 Vilnius, Lithuania. For any data question, write to <a href="mailto:info@procesaa.lt">info@procesaa.lt</a>.</p>
+
+    <h2>2. Website visitors</h2>
+    <p>The website uses no analytics, advertising or other tracking cookies. Your browser stores only two choices — language and light or dark theme. They stay on your device and are never sent to us.</p>
+    <p>The website is hosted on GitHub Pages. Like any server, GitHub may briefly log visitor IP addresses for security. We do not receive or use this data.</p>
+
+    <h2>3. When you contact us</h2>
+    <p>If you write, call or book a call, we process your name, company, contact details and what you tell us, so that we can reply and prepare a proposal. The legal basis is our legitimate interest and steps taken before entering into a contract.</p>
+    <p>If no contract follows, we keep this data for no longer than 2 years after our last contact. Our email service is provided by Hostinger.</p>
+
+    <h2>4. Client project data</h2>
+    <p>When we deploy a solution we work with your company’s data — orders, invoices or customer contacts, for example. Here you are the data controller and we are the data processor. We sign a data processing agreement with every client.</p>
+    <ul>
+      <li>Data is processed on servers in the EU.</li>
+      <li>Data is used only for your solution. We never sell it, share it or use it to train AI models.</li>
+      <li>Where AI isn’t needed — calculating overdue invoices, for example — the data is not sent to AI services at all.</li>
+      <li>Where AI is needed — reading the content of emails, for example — we use only providers that process data in the EU and do not use it for model training.</li>
+      <li>Raw export files are deleted no later than 30 days after processing.</li>
+      <li>When our cooperation ends, we hand all data and settings back to you and delete them from our servers within 30 days.</li>
+    </ul>
+
+    <h2>5. Your rights</h2>
+    <p>You can ask to access, correct or delete your data, restrict its processing or object to it. We reply within 30 days — write to <a href="mailto:info@procesaa.lt">info@procesaa.lt</a>.</p>
+    <p>If you believe we handle data improperly, you can contact the State Data Protection Inspectorate of Lithuania (<a href="https://vdai.lrv.lt" rel="noopener">vdai.lrv.lt</a>).</p>
+
+    <h2>6. Changes</h2>
+    <p>If the way we process data changes, we will update this page and the date at the top. Clients are informed of material changes directly.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-meta">© 2026 Procesaa · a trade name of UAB „Polana“ · <span class="nw">Company code 303554869</span> · <span class="nw">VAT code LT100009493815</span> · <span class="nw">M. Mironaitės g. 12-12,</span> <span class="nw">LT-04228 Vilnius</span></p>
+  </div>
+</footer>
+
+</body>
+</html>

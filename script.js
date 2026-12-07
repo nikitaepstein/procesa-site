@@ -50,7 +50,7 @@
       'story.bar1': "Šiandien",
       'story.bar2': "Su automatizacija",
       'story.week': "Kai per savaitę ateina 30 tokių užsakymų:",
-      'story.week1': "8 val.",
+      'story.week1': "5 val.",
       'story.week2': "1 val.",
       'story.manual': "Šiandien: rankomis",
       'story.auto': "Su mumis: automatiškai",
@@ -130,7 +130,7 @@
       'calc.mail.parama': "Domina ES parama",
       'calc.mail.discount': "Taikyta kelių procesų nuolaida −10%",
       'parama.title': "ES parama: iki pusės diegimo išlaidų",
-      'parama.lead': "Gamybos įmonėms planuojamas kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K. Įvertiname atitikimą, parengiame paraišką ir įdiegiame patį sprendimą. Svarbiausia vis tiek automatizavimas, kuris atsiperka pats, parama tik sumažina investiciją.",
+      'parama.lead': "Gamybos įmonėms planuojamas kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K. Įvertiname atitikimą, parengiame paraišką ir įdiegiame patį sprendimą. Didmeninės prekybos ir kitoms įmonėms ši parama netaikoma – joms sprendimus diegiame be paramos, nedideliais etapais.",
       'parama.t1.date': "Dabar",
       'parama.t1.title': "Procesų įvertinimas ir projekto planas",
       'parama.t1.body': "Peržiūrime Jūsų procesus, įvertiname atitikimą žinomiems kriterijams ir suplanuojame projektą. Mažesnius sprendimus, kurie atsiperka patys, galima diegti jau dabar.",
@@ -154,15 +154,15 @@
       'process.p2.body': "Konkrečiai: kiek valandų ir eurų per mėnesį galima susigrąžinti, ką automatizuoti pirmiausia ir ar tinkate ES paramai.",
       'process.p2.meta': "3–5 d., nemokamai",
       'process.p3.title': "Diegimas",
-      'process.p3.body': "Sprendimas dirba su duomenimis iš Jūsų esamų sistemų, nieko keisti nereikia. Galutinį žodį visada turi Jūsų žmogus.",
+      'process.p3.body': "Sprendimas dirba su duomenimis iš Jūsų esamų sistemų – dažniausiai pakanka reguliaraus eksporto. Į pačias sistemas nesikišame. Galutinį žodį visada turi Jūsų žmogus.",
       'process.p3.meta': "2–4 sav.",
       'why.title': "Kodėl mes",
       'why.c1.title': "Gamyba ir didmena — mūsų fokusas",
       'why.c1.body': "Dirbame ne „su visais“, o su gamybos ir didmeninės prekybos įmonėmis: užsakymai, sąmatos, eksporto dokumentai. Šiuos procesus suprantame iš vidaus.",
-      'why.c2.title': "Procesai ir technologijos vienose rankose",
-      'why.c2.body': "Nesame nei „tik konsultantai“, nei „tik programuotojai“. Įvertiname, įdiegiame ir prižiūrime be tarpininkų grandinės.",
-      'why.c3.title': "Fiksuota kaina, aiškus atsipirkimas",
-      'why.c3.body': "Prieš pradedant darbus žinote tikslią kainą ir numatomą sutaupymą skaičiais. Sprendimai nuo 1 500 €.",
+      'why.c2.title': "Jūsų duomenys lieka ES",
+      'why.c2.body': "Duomenis tvarkome ES esančiuose serveriuose pagal duomenų tvarkymo sutartį ir nenaudojame jų DI modeliams mokyti. Įvertiname, įdiegiame ir prižiūrime patys, be tarpininkų.",
+      'why.c3.title': "Fiksuota kaina, be įsipareigojimų",
+      'why.c3.body': "Prieš pradedant darbus žinote tikslią kainą. Priežiūrą galite nutraukti bet kada, įspėję prieš mėnesį – duomenis ir nustatymus atiduodame Jums.",
       'why.c4.title': "Lietuviškai, atvažiuojame patys",
       'why.c4.body': "Susitinkame Jūsų įmonėje, Vilniuje ar regionuose. Kalbame lietuvių, anglų ir rusų kalbomis.",
       'faq.title': "Dažniausi klausimai",
@@ -173,13 +173,17 @@
       'faq.q3.q': "Ar mano įmonė gali gauti ES paramą?",
       'faq.q3.a': "Parama skirta tik gamybos MVĮ (EVRK C), veikiančioms 2+ metus, su metinėmis pajamomis nuo 145 000 €. Kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K: paraiškos 2027-01-29 – 2027-04-29, iki 70 000 € projektui, iki 50 % tinkamų išlaidų. Galutinės ir regioninės sąlygos dar nepaskelbtos, atitikimą patikriname nemokamai.",
       'faq.q4.q': "Ar reikės keisti mūsų esamas sistemas?",
-      'faq.q4.a': "Ne. Dirbame su duomenimis iš Jūsų esamų sistemų, pavyzdžiui, reguliaria eksporto rinkmena. Nieko keisti ar perrašinėti nereikia.",
+      'faq.q4.a': "Ne. Į Jūsų sistemas nesikišame: dažniausiai pakanka, kad vienas darbuotojas reguliariai padarytų eksportą, tai užtrunka kelias minutes. Jei norite, kad ir šis žingsnis vyktų automatiškai, galima integracija su ERP – ją aptariame atskirai.",
       'faq.q5.q': "Kiek trunka diegimas?",
       'faq.q5.a': "Vienas procesas – 2–4 savaitės. Kelis procesus diegiame paeiliui, kad Jūsų žmonės spėtų priprasti.",
       'faq.q6.q': "Ar DI pakeis mūsų darbuotojus?",
       'faq.q6.a': "Ne. Jis perima rutiną: duomenų suvedimą, juodraščius, tipinius atsakymus. Galutinį žodį visada turi Jūsų žmogus, o darbuotojai gauna laiko darbams, kurie kuria vertę.",
       'faq.q7.q': "Kas prižiūri sprendimą po paleidimo?",
       'faq.q7.a': "Mes. Mėnesinė priežiūra apima stebėjimą, atnaujinimus ir patobulinimus pagal realų naudojimą, plius mėnesio ataskaitą, kiek valandų sutaupyta.",
+      'faq.q8.q': "Kur saugomi mūsų duomenys?",
+      'faq.q8.a': "ES esančiuose serveriuose. Su klientu pasirašome duomenų tvarkymo sutartį, duomenis naudojame tik Jūsų sprendimui ir nenaudojame DI modeliams mokyti. Kur DI nereikia, pavyzdžiui, skaičiuojant skolas, duomenys jam išvis neperduodami. Plačiau – privatumo politikoje.",
+      'faq.q9.q': "Kas nutinka, jei nustojame mokėti už priežiūrą?",
+      'faq.q9.a': "Priežiūrą galite nutraukti bet kada, įspėję prieš mėnesį. Visus duomenis, šablonus ir nustatymus atiduodame Jums, o iš savo serverių viską ištriname per 30 dienų. Jei norite, sprendimą perkeliame į Jūsų infrastruktūrą – tai įkainojama atskirai.",
       'contact.title': "Pradėkime nuo pusvalandžio pokalbio",
       'contact.body': "Papasakosite, kaip vyksta Jūsų procesai, o mes parodysime, ką galima automatizuoti ir kiek tai sutaupytų. Jokių įsipareigojimų.",
       'contact.phone_label': "Telefonas",
@@ -189,8 +193,10 @@
       'contact.region_label': "Regionas",
       'contact.region_value': "Visa Lietuva, atvažiuojame patys",
       'footer.contact': "Kontaktai",
-      'footer.sheet': "Lapas",
-      'footer.scale': "Mastelis",
+      'footer.sheet': "Duomenys",
+      'footer.sheet_value': "Tvarkomi ES",
+      'footer.scale': "Dokumentai",
+      'footer.privacy': "Privatumo politika",
       'footer.place': "Vieta, metai",
       'footer.tagline': "DI sprendimai gamybos ir didmeninės prekybos įmonėms",
       'footer.legal': "UAB „Polana“ prekės ženklas",
@@ -258,7 +264,7 @@
       'story.bar1': "Today",
       'story.bar2': "Automated",
       'story.week': "At 30 such orders a week:",
-      'story.week1': "8 h",
+      'story.week1': "5 h",
       'story.week2': "1 h",
       'story.manual': "Today: by hand",
       'story.auto': "With us: automated",
@@ -338,7 +344,7 @@
       'calc.mail.parama': "Interested in the EU grant",
       'calc.mail.discount': "Multi-process discount applied (−10%)",
       'parama.title': "EU grant: up to half of the rollout cost",
-      'parama.lead': "A call for manufacturing companies is planned: “Dirbtinio intelekto sprendimų diegimas” (AI solution deployment), No. 02-132-K. We assess eligibility, prepare the application and deploy the solution itself. Automation that pays for itself still comes first — the grant only lowers the investment.",
+      'parama.lead': "A call for manufacturing companies is planned: “Dirbtinio intelekto sprendimų diegimas” (AI solution deployment), No. 02-132-K. We assess eligibility, prepare the application and deploy the solution itself. This grant does not apply to wholesalers and other non-manufacturers — for them we deploy without a grant, in small steps.",
       'parama.t1.date': "Now",
       'parama.t1.title': "Process assessment and project plan",
       'parama.t1.body': "We review your processes, check eligibility against the known criteria and plan the project. Smaller solutions that pay for themselves can be deployed right away.",
@@ -362,15 +368,15 @@
       'process.p2.body': "In concrete terms: how many hours and euros a month you can recover, what to automate first, and whether you qualify for the EU grant.",
       'process.p2.meta': "3–5 days, free",
       'process.p3.title': "Rollout",
-      'process.p3.body': "The solution works with data from your existing systems — nothing needs to change. Your people always have the final word.",
+      'process.p3.body': "The solution works with data from your existing systems — a regular export is usually enough. We don’t touch the systems themselves. Your people always have the final word.",
       'process.p3.meta': "2–4 wks",
       'why.title': "Why us",
       'why.c1.title': "Manufacturing and wholesale are our focus",
       'why.c1.body': "We don’t work with “everyone” — we work with manufacturing and wholesale companies: orders, estimates, export documents. We understand these processes from the inside.",
-      'why.c2.title': "Process and technology in one pair of hands",
-      'why.c2.body': "We’re neither “just consultants” nor “just developers”. We assess, deploy and maintain, with no chain of intermediaries.",
-      'why.c3.title': "Fixed price, clear payback",
-      'why.c3.body': "Before work starts you know the exact price and the expected savings in numbers. Solutions from €1,500.",
+      'why.c2.title': "Your data stays in the EU",
+      'why.c2.body': "We process data on servers in the EU under a data processing agreement and never use it to train AI models. We assess, deploy and maintain ourselves, with no intermediaries.",
+      'why.c3.title': "Fixed price, no lock-in",
+      'why.c3.body': "Before work starts you know the exact price. You can end maintenance at any time with a month’s notice — we hand your data and settings back to you.",
       'why.c4.title': "In Lithuanian, and we come to you",
       'why.c4.body': "We meet at your company, in Vilnius or in the regions. We speak Lithuanian, English and Russian.",
       'faq.title': "Frequently asked questions",
@@ -381,13 +387,17 @@
       'faq.q3.q': "Can my company get the EU grant?",
       'faq.q3.a': "The grant is for manufacturing SMEs (NACE C) only, trading 2+ years, with annual revenue from €145,000. Call “Dirbtinio intelekto sprendimų diegimas” No. 02-132-K: applications 29 Jan – 29 Apr 2027, up to €70,000 per project, up to 50% of eligible costs. Final and regional conditions are not yet published; we check eligibility for free.",
       'faq.q4.q': "Will we need to change our existing systems?",
-      'faq.q4.a': "No. We work with data from your existing systems, for example a regular export file. Nothing needs to change or be rebuilt.",
+      'faq.q4.a': "No. We don’t touch your systems: usually it is enough for one employee to make a regular export, which takes a few minutes. If you want that step automated too, an ERP integration is possible — we discuss it separately.",
       'faq.q5.q': "How long does deployment take?",
       'faq.q5.a': "A single process takes 2–4 weeks. Several processes are rolled out one after another, so your people have time to adjust.",
       'faq.q6.q': "Will AI replace our employees?",
       'faq.q6.a': "No. It takes over the routine: data entry, drafts, standard replies. Your people always have the final word, and get time back for work that creates value.",
       'faq.q7.q': "Who maintains the solution after launch?",
       'faq.q7.a': "We do. Monthly maintenance covers monitoring, updates and improvements based on real use, plus a monthly report on hours saved.",
+      'faq.q8.q': "Where is our data stored?",
+      'faq.q8.a': "On servers in the EU. We sign a data processing agreement with every client, use the data only for your solution and never to train AI models. Where AI isn’t needed — calculating overdue invoices, for example — the data is not sent to it at all. More in our privacy policy.",
+      'faq.q9.q': "What happens if we stop paying for maintenance?",
+      'faq.q9.a': "You can end maintenance at any time with a month’s notice. We hand all data, templates and settings back to you and delete everything from our servers within 30 days. If you prefer, we move the solution to your own infrastructure — priced separately.",
       'contact.title': "Let’s start with a 30-minute call",
       'contact.body': "Tell us how your processes run today and we’ll show you what can be automated and how much it would save. No commitment.",
       'contact.phone_label': "Phone",
@@ -397,8 +407,10 @@
       'contact.region_label': "Region",
       'contact.region_value': "All of Lithuania, we come to you",
       'footer.contact': "Contact",
-      'footer.sheet': "Sheet",
-      'footer.scale': "Scale",
+      'footer.sheet': "Data",
+      'footer.sheet_value': "Processed in the EU",
+      'footer.scale': "Documents",
+      'footer.privacy': "Privacy policy",
       'footer.place': "Place, year",
       'footer.tagline': "AI solutions for manufacturers and wholesalers",
       'footer.legal': "a trade name of UAB „Polana“",
@@ -436,12 +448,18 @@
     if (dict['meta.title']) document.title = dict['meta.title'];
     var metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc && dict['meta.description']) metaDesc.setAttribute('content', dict['meta.description']);
+    document.querySelectorAll('[data-href-en]').forEach(function (a) {
+      if (!a.hasAttribute('data-href-lt')) a.setAttribute('data-href-lt', a.getAttribute('href'));
+      a.setAttribute('href', lang === 'en' ? a.getAttribute('data-href-en') : a.getAttribute('data-href-lt'));
+    });
     document.documentElement.setAttribute('lang', lang);
     try { document.dispatchEvent(new CustomEvent('procesa:lang', { detail: lang })); } catch (e) {}
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
     });
   }
+
+  document.querySelectorAll('.draft text[data-l]').forEach(function (t) { t.textContent = t.getAttribute('data-l'); });
 
   var currentLang = document.documentElement.getAttribute('lang') || 'lt';
   applyTranslations(currentLang);
@@ -1161,7 +1179,7 @@
       var bars = story.querySelector('.story__bars');
       var week = story.querySelector('.story__week');
       var sums = story.querySelectorAll('.ledger__sum');
-      var steps = [2, 4, 3, 5, 2];
+      var steps = [2, 3, 2, 2, 1];
 
       function fmtClock(min) {
         var total = Math.round(min * 60);
@@ -1219,7 +1237,7 @@
           var at = i * 0.9;
           tl.to(row, { opacity: 1, y: 0, duration: 0.6 }, at)
             .to(t, { v: acc, duration: 0.9, ease: 'none', onUpdate: render }, at)
-            .to(fillManual, { '--f': acc / 16, duration: 0.9, ease: 'none' }, at);
+            .to(fillManual, { '--f': acc / 10, duration: 0.9, ease: 'none' }, at);
         });
         tl.to(sums[0], { opacity: 1, duration: 0.5 }, 4.6)
           .to({}, { duration: 0.8 })
@@ -1228,7 +1246,7 @@
           .to(ledgerAuto, { opacity: 1, y: 0, duration: 0.8 }, 7.4)
           .to(autoRows, { opacity: 1, y: 0, duration: 0.5, stagger: 0.18 }, 7.6)
           .to(t, { v: 2, duration: 1.2, ease: 'power1.inOut', onUpdate: render }, 7.6)
-          .fromTo(fillAuto, { '--f': 0 }, { '--f': 0.125, duration: 1.2 }, 7.6)
+          .fromTo(fillAuto, { '--f': 0 }, { '--f': 0.2, duration: 1.2 }, 7.6)
           .to(sums[1], { opacity: 1, duration: 0.5 }, 8.6)
           .to(week, { opacity: 1, y: 0, duration: 0.6 }, 9)
           .to({}, { duration: 1 });
