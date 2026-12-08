@@ -9,7 +9,7 @@
   var translations = {
     lt: {
       'meta.title': "Procesaa — DI automatizavimas gamybos ir didmeninės prekybos įmonėms",
-      'meta.description': "Automatizuojame rankinį darbą gamybos ir didmeninės prekybos įmonėse: užsakymai iš el. pašto, pasiūlymai, dokumentai, klientų klausimai. Diegimas per 2–4 savaites.",
+      'meta.description': "Parodome, kurie klientai nustojo pirkti ir kur nuteka marža, ir padedame susigrąžinti pinigus. Taip pat automatizuojame užsakymus iš el. pašto, pasiūlymus ir dokumentus.",
       'a11y.skip': "Praleisti į turinį",
       'nav.paslaugos': "Paslaugos",
       'nav.skaiciuokle': "Skaičiuoklė",
@@ -17,10 +17,10 @@
       'nav.kontaktai': "Kontaktai",
       'nav.cta': "Nemokamas įvertinimas",
       'hero.eyebrow': "DI SPRENDIMAI GAMYBOS IR DIDMENINĖS PREKYBOS ĮMONĖMS",
-      'hero.h1': "Automatizuojame procesus, kurie kasdien valgo Jūsų komandos laiką",
-      'hero.lead': "Užsakymus iš el. pašto, komercinius pasiūlymus, sąskaitas ir važtaraščius paruošia sistema, o Jūsų žmonės tik patikrina. Diegimas per 2–4 savaites.",
+      'hero.h1': "Parodome, kurie klientai nustojo pirkti – ir padedame juos susigrąžinti",
+      'hero.lead': "Sistema peržiūri Jūsų pardavimų istoriją ir parodo, kurie klientai nutolo, kas perka rečiau ir kur nuteka marža – su suma eurais. Kiekvienam klientui paruošia laišką. O rutiną – užsakymus iš el. pašto, pasiūlymus, dokumentus – perima automatiškai.",
       'hero.cta1': "Susitarti dėl pokalbio",
-      'hero.cta2': "Paskaičiuoti kainą",
+      'hero.cta2': "Išbandyti demonstraciją",
       'hero.phone': "arba skambinkite",
       'hero.calc.q': "Kiek kainuotų vienas procesas?",
       'hero.calc.s1': "Užsakymai",
@@ -44,6 +44,19 @@
       'demo.review': "Juodraštis laukia patvirtinimo",
       'demo.caption': "Demonstracija: kliento el. laiškas automatiškai paverčiamas užsakymo eilutėmis su prekių kodais, kiekiais ir sutartinėmis kainomis.",
       'hero.calc.cta': "Tikslus paskaičiavimas",
+      'pilot.title': "Bandomasis projektas – nemokamai",
+      'pilot.body': "Per 4 savaites įdiegiame vieną procesą su Jūsų duomenimis ir parodome rezultatą. Mainais prašome tik atsiliepimo ir leidimo paminėti rezultatą. Vienu metu dirbame su keliomis įmonėmis.",
+      'pilot.cta': "Aptarti bandomąjį projektą",
+      'hero.vid.try': "Išbandyti interaktyviai",
+      'hero.vid.cap': "Demonstracija su išgalvotais duomenimis: sistema randa nutolusius klientus, parodo, kiek jie pirkdavo, ir paruošia jiems laiškus.",
+      'facts.unit1b': "sav.",
+      'facts.label1b': "iki pirmo sąrašo: kas nustojo pirkti ir kiek tai kainuoja",
+      'facts.label2b': "bandomasis projektas: pirmas procesas nemokamai",
+      'services.m1.title': "Klientai, kurie nustojo pirkti",
+      'services.m1.body': "Sistema kas savaitę peržiūri pardavimų istoriją ir parodo, kurie klientai nustojo pirkti ar perka vis rečiau, ir kiek tai kainuoja per metus. Primena ir tiems, kurie pirko tik kartą. Kiekvienam paruošia asmeninį laišką su jo prekėmis – vadybininkui lieka paspausti „Siųsti“.",
+      'services.m1.metric': "Žiūrėti demonstraciją",
+      'services.m2.title': "Maržos nutekėjimas",
+      'services.m2.body': "Sistema sutikrina kiekvieną pardavimą su savikaina ir sutartimis: kur nuolaida per didelė, kur kaina nepakelta po tiekėjo pabrangimo, kur prekė parduodama beveik be uždarbio. Gaunate sąrašą su suma eurais.",
       'story.title': "Vienas užsakymas. Dvi versijos.",
       'story.lead': "Tipinis užsakymas iš el. laiško: kiek laiko jis užima šiandien ir kiek su automatizacija. Skaičiai iliustraciniai, Jūsų įmonės skaičius paskaičiuojame per įvertinimą.",
       'story.clock': "Vienam užsakymui",
@@ -74,8 +87,8 @@
       'facts.label3': "už vieno proceso automatizavimą",
       'honesty.title': "Ar jums tikrai reikia DI?",
       'honesty.body': "Ne kiekvienam verslui automatizavimas apsimoka, ir mes tai pasakome atvirai. Jei gaunate mažiau nei 30–50 užklausų per mėnesį, o rutininiai darbai atima mažiau nei valandą per dieną, DI sprendimas Jums greičiausiai bus brangi dekoracija. Taip ir pasakysime per pirmą pokalbį. Bet jei Jūsų žmonės kasdien perrašinėja duomenis iš laiškų, ruošia pasiūlymus ranka ar atsakinėja į tuos pačius klausimus, skaičiuokite toliau.",
-      'services.title': "Ką automatizuojame",
-      'services.lead': "Ne abstraktus „dirbtinis intelektas“, o konkretūs procesai, kuriuos Jūsų žmonės šiandien daro rankomis.",
+      'services.title': "Ką darome",
+      'services.lead': "Pirmiausia – pinigai, kuriuos jau prarandate. Paskui – rankinis darbas, kuris kasdien valgo laiką.",
       'services.s1.title': "Užsakymų priėmimas iš el. pašto",
       'services.s1.body': "Sistema perskaito gaunamus užsakymus bet kokia forma ir kalba, atpažįsta pozicijas ir kiekius, sutikrina su katalogu bei kliento sutartinėmis kainomis ir paruošia užsakymo juodraštį.",
       'services.s1.metric': "Atsakymas klientui: nuo valandų iki minučių",
@@ -167,7 +180,7 @@
       'why.c4.body': "Susitinkame Jūsų įmonėje, Vilniuje ar regionuose. Kalbame lietuvių, anglų ir rusų kalbomis.",
       'faq.title': "Dažniausi klausimai",
       'faq.q1.q': "Kiek kainuoja DI sprendimas?",
-      'faq.q1.a': "Vieno proceso automatizavimas nuo 1 500 €. Prie to prisideda priežiūra – 125 € per mėnesį už procesą. Tikslią kainą pateikiame po nemokamo pokalbio.",
+      'faq.q1.a': "Vieno proceso automatizavimas nuo 1 500 €. Prie to prisideda priežiūra – 125 € per mėnesį už procesą. Tikslią kainą pateikiame po nemokamo pokalbio. Bandomajam projektui pirmą procesą įdiegiame nemokamai.",
       'faq.q2.q': "Ar DI supranta lietuviškai?",
       'faq.q2.a': "Taip. Šiuolaikiniai modeliai gerai supranta ir rašo lietuviškai. Kiekvieną sprendimą papildomai pritaikome Jūsų srities terminams ir prekių pavadinimams.",
       'faq.q3.q': "Ar mano įmonė gali gauti ES paramą?",
@@ -223,7 +236,7 @@
     },
     en: {
       'meta.title': "Procesaa — AI automation for manufacturers and wholesalers",
-      'meta.description': "We automate the manual work in manufacturing and wholesale companies: orders from email, quotes, documents, customer questions. Up and running in 2–4 weeks.",
+      'meta.description': "We show which clients stopped buying and where margin leaks, and help you win the money back. We also automate orders from email, quotes and documents.",
       'a11y.skip': "Skip to content",
       'nav.paslaugos': "Services",
       'nav.skaiciuokle': "Calculator",
@@ -231,10 +244,10 @@
       'nav.kontaktai': "Contact",
       'nav.cta': "Free assessment",
       'hero.eyebrow': "AI SOLUTIONS FOR MANUFACTURERS AND WHOLESALERS",
-      'hero.h1': "We automate the processes that eat your team’s time every day",
-      'hero.lead': "Orders from email, quotes, invoices and delivery notes are prepared by the system — your people only check them. Up and running in 2–4 weeks.",
+      'hero.h1': "We show which clients stopped buying – and help you win them back",
+      'hero.lead': "The system goes through your sales history and shows which clients drifted away, who is buying less and where margin leaks – with the amount in euros. It drafts an email for every one of them. And the routine – orders from email, quotes, documents – it takes over automatically.",
       'hero.cta1': "Book a call",
-      'hero.cta2': "Estimate the cost",
+      'hero.cta2': "Try the demo",
       'hero.phone': "or call",
       'hero.calc.q': "What would one process cost?",
       'hero.calc.s1': "Orders",
@@ -258,6 +271,19 @@
       'demo.review': "Draft awaiting approval",
       'demo.caption': "Demo: a customer email is automatically turned into order lines with item codes, quantities and contract prices.",
       'hero.calc.cta': "Get a precise estimate",
+      'pilot.title': "Pilot project – free",
+      'pilot.body': "In 4 weeks we set up one process on your data and show you the result. In return we only ask for feedback and permission to mention the result. We work with a few companies at a time.",
+      'pilot.cta': "Discuss a pilot",
+      'hero.vid.try': "Try it yourself",
+      'hero.vid.cap': "Demo with made-up data: the system finds clients who drifted away, shows how much they used to buy and drafts an email to each of them.",
+      'facts.unit1b': "week",
+      'facts.label1b': "to your first list: who stopped buying and what it costs",
+      'facts.label2b': "pilot: your first process is free",
+      'services.m1.title': "Clients who stopped buying",
+      'services.m1.body': "Every week the system goes through your sales history and shows which clients stopped buying or are buying less – and what it costs you per year. It follows up one-time buyers too. Each client gets a personal email with their usual items; your sales rep just hits Send.",
+      'services.m1.metric': "See the demo",
+      'services.m2.title': "Margin leaks",
+      'services.m2.body': "The system checks every sale against cost and contract terms: where a discount is too deep, where prices didn’t move after a supplier increase, where an item sells at almost no margin. You get a list with the amount in euros.",
       'story.title': "One order. Two ways.",
       'story.lead': "A typical order arriving by email: how long it takes today and how long once it is automated. The figures are illustrative — we work out your company’s numbers during the assessment.",
       'story.clock': "Per order",
@@ -288,8 +314,8 @@
       'facts.label3': "to automate a single process",
       'honesty.title': "Do you actually need AI?",
       'honesty.body': "Automation doesn’t pay off for every business, and we say so plainly. If you get fewer than 30–50 inquiries a month and routine work takes less than an hour a day, an AI solution will most likely be an expensive decoration — and that is exactly what we’ll tell you on the first call. But if your people retype data from emails every day, prepare quotes by hand or answer the same questions over and over, keep reading.",
-      'services.title': "What we automate",
-      'services.lead': "Not abstract \"AI\" — concrete processes your people are doing by hand today.",
+      'services.title': "What we do",
+      'services.lead': "First, the money you are already losing. Then, the manual work that eats your team’s day.",
       'services.s1.title': "Order intake from email",
       'services.s1.body': "The system reads incoming orders in any format and language, recognises the items and quantities, checks them against your catalogue and the customer’s contract prices, and prepares an order draft.",
       'services.s1.metric': "Reply to the customer: from hours to minutes",
@@ -381,7 +407,7 @@
       'why.c4.body': "We meet at your company, in Vilnius or in the regions. We speak Lithuanian, English and Russian.",
       'faq.title': "Frequently asked questions",
       'faq.q1.q': "How much does an AI solution cost?",
-      'faq.q1.a': "Automating a single process from €1,500. Maintenance comes on top: €125 per month per process. The exact price follows a free call.",
+      'faq.q1.a': "Automating a single process from €1,500. Maintenance comes on top: €125 per month per process. The exact price follows a free call. For a pilot project, we set up your first process free of charge.",
       'faq.q2.q': "Does the AI understand Lithuanian?",
       'faq.q2.a': "Yes. Modern models read and write Lithuanian well. We additionally tune every solution to your industry’s terms and product names.",
       'faq.q3.q': "Can my company get the EU grant?",
@@ -474,6 +500,22 @@
       if (window.__procesaRecalcCalculator) window.__procesaRecalcCalculator();
     });
   });
+
+  /* Hero demo video: LT/EN source follows the page language */
+  var heroVideo = document.getElementById('hero-video');
+  if (heroVideo) (function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { heroVideo.removeAttribute('autoplay'); heroVideo.setAttribute('controls', ''); }
+    function setVideo(lang) {
+      var l = lang === 'en' ? 'en' : 'lt', src = 'media/demo-' + l + '.mp4';
+      if (heroVideo.getAttribute('src') === src) return;
+      heroVideo.setAttribute('poster', 'media/demo-' + l + '.jpg');
+      heroVideo.setAttribute('src', src);
+      if (!reduce) { try { var pr = heroVideo.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {} }
+    }
+    setVideo(currentLang);
+    document.addEventListener('procesa:lang', function (e) { setVideo(e.detail); });
+  })();
 
   /* =========================================================
      Theme toggle
