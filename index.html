@@ -31,7 +31,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
 <link rel="preload" href="fonts/archivo-lat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div class="page-grid" aria-hidden="true"></div>
@@ -61,7 +61,7 @@
         <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀</span>
         <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
       </button>
-      <a href="#kontaktai" class="btn btn--primary btn--nav" data-i18n="nav.cta">Nemokamas įvertinimas</a>
+      <a href="#kontaktai" class="btn btn--primary btn--nav" data-i18n="nav.cta">Susitarti dėl pokalbio</a>
     </div>
 
     <button class="burger" id="burger" aria-controls="mobile-nav" aria-expanded="false" aria-label="Atidaryti meniu">
@@ -77,7 +77,7 @@
       <li><a href="#parama" data-i18n="nav.parama">ES parama</a></li>
       <li><a href="#kontaktai" data-i18n="nav.kontaktai">Kontaktai</a></li>
     </ul>
-    <a href="#kontaktai" class="btn btn--primary btn--block" data-i18n="nav.cta">Nemokamas įvertinimas</a>
+    <a href="#kontaktai" class="btn btn--primary btn--block" data-i18n="nav.cta">Susitarti dėl pokalbio</a>
   </div>
 </header>
 
@@ -125,9 +125,10 @@
         <p class="start__title" data-i18n="start.title">Kaip pradedame</p>
         <ol class="start__list">
           <li><b data-i18n="start.s1.t">Pokalbis, 30 min</b><span data-i18n="start.s1.b">Išsiaiškiname, kaip parduodate ir kur matote problemas.</span></li>
-          <li><b data-i18n="start.s2.t">Pardavimų eksportas</b><span data-i18n="start.s2.b">Vienas darbuotojas iškelia duomenis iš Jūsų sistemos – tai užtrunka kelias minutes.</span></li>
-          <li><b data-i18n="start.s3.t">Rezultatas per savaitę</b><span data-i18n="start.s3.b">Sąrašas: kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja eurais.</span></li>
+          <li><b data-i18n="start.s2.t">Pardavimų eksportas</b><span data-i18n="start.s2.b">Vienas darbuotojas iškelia duomenis iš Finvalda, Rivilė, Directo ar kitos sistemos – tai užtrunka kelias minutes.</span></li>
+          <li><b data-i18n="start.s3.t">Analizė per savaitę</b><span data-i18n="start.s3.b">Sąrašas: kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja eurais.</span></li>
         </ol>
+        <p class="start__guar"><b data-i18n="start.g.t">Analizė – 490 €</b><span data-i18n="start.g.b">Jei nerasime bent 5 000 € per metus prarandamų pinigų, nemokate nieko. Pradėjus diegimą, suma įskaitoma į kainą.</span></p>
       </aside>
     </div>
 
@@ -216,9 +217,37 @@
           <p data-i18n="services.s3.body">Sąskaitos, važtaraščiai, kokybės ir eksporto dokumentai generuojami automatiškai iš užsakymo duomenų, be perrašinėjimo ranka.</p>
         </article>
       </div>
+      <p class="svc-systems"><span data-i18n="services.sys">Tinka duomenys iš</span> <b>Finvalda</b> <b>Rivilė</b> <b>Directo</b> <b>Business Central</b> <b>B1.lt</b> <b>Excel</b></p>
     </div>
   </section>
 
+
+  <!-- NUOSTOLIAI -->
+  <section class="section section--muted loss" id="nuostoliai">
+    <div class="wrap">
+      <header class="section-head reveal-on-scroll">
+        <h2 data-i18n="loss.title">Kiek kainuoja nutolę klientai?</h2>
+        <p class="section-lead" data-i18n="loss.lead">Įveskite savo skaičius. Tai apytikslis skaičiavimas, tikrą sumą parodome iš Jūsų duomenų.</p>
+      </header>
+      <div class="loss__grid reveal-on-scroll">
+        <div class="loss__inputs">
+          <label class="loss__field"><span class="loss__label"><span data-i18n="loss.f1">Aktyvūs klientai</span><output id="loss-o1">200</output></span>
+            <input type="range" id="loss-i1" min="20" max="2000" step="10" value="200"></label>
+          <label class="loss__field"><span class="loss__label"><span data-i18n="loss.f2">Vidutiniai kliento pirkimai per metus</span><output id="loss-o2">4 000 €</output></span>
+            <input type="range" id="loss-i2" min="500" max="50000" step="500" value="4000"></label>
+          <label class="loss__field"><span class="loss__label"><span data-i18n="loss.f3">Kiek klientų per metus nustoja pirkti</span><output id="loss-o3">10 %</output></span>
+            <input type="range" id="loss-i3" min="2" max="30" step="1" value="10"></label>
+        </div>
+        <div class="loss__result" aria-live="polite">
+          <div class="loss__row"><span class="loss__k" data-i18n="loss.r1">Klientų per metus nutolsta</span><b class="loss__v" id="loss-n">20</b></div>
+          <div class="loss__row loss__row--hot"><span class="loss__k" data-i18n="loss.r2">Jie pirkdavo už</span><b class="loss__v" id="loss-eur">80 000 €</b></div>
+          <div class="loss__row"><span class="loss__k" data-i18n="loss.r3">Susigrąžinus kas penktą – papildomai per metus</span><b class="loss__v" id="loss-back">16 000 €</b></div>
+          <a href="#kontaktai" class="btn btn--primary" data-i18n="loss.cta">Patikrinti su mano duomenimis</a>
+          <p class="loss__note" data-i18n="loss.note">Prielaida: pavyksta susigrąžinti kas penktą nutolusį klientą. Skaičiavimas iliustracinis, maržos nutekėjimas čia neįskaičiuotas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- HONESTY -->
   <section class="honesty">
@@ -367,7 +396,7 @@
     <div class="wrap">
       <header class="section-head reveal-on-scroll">
         <h2 data-i18n="process.title">Kaip dirbame</h2>
-        <p class="section-lead" data-i18n="process.lead">Nuo pirmo pokalbio iki veikiančio sprendimo. Pirmi du žingsniai Jums nekainuoja nieko.</p>
+        <p class="section-lead" data-i18n="process.lead">Nuo pirmo pokalbio iki veikiančio sprendimo. Pokalbis nemokamas, o už analizę mokate tik tada, kai ji randa pinigų.</p>
       </header>
 
       <ol class="process">
@@ -376,24 +405,28 @@
           <span class="process__num">1</span>
           <h3 data-i18n="process.p1.title">Pokalbis</h3>
           <p data-i18n="process.p1.body">Atvažiuojame arba susiskambiname. Išsiaiškiname, kaip parduodate, kokius duomenis turite ir kur dingsta daugiausia laiko.</p>
+          <p class="process__get"><b data-i18n="process.get">Gaunate:</b> <span data-i18n="process.p1.get">aiškus atsakymas, ar Jums tai apsimoka</span></p>
           <span class="process__meta" data-i18n="process.p1.meta">30 min, nemokamai</span>
         </li>
         <li class="process__item reveal-on-scroll">
           <span class="process__num">2</span>
-          <h3 data-i18n="process.p2.title">Įvertinimas su Jūsų duomenimis</h3>
-          <p data-i18n="process.p2.body">Iš pardavimų eksporto parodome, kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja – eurais. Pasakome, ką verta automatizuoti pirmiausia ir ar tinkate ES paramai.</p>
-          <span class="process__meta" data-i18n="process.p2.meta">~1 sav., nemokamai</span>
+          <h3 data-i18n="process.p2.title">Analizė su Jūsų duomenimis</h3>
+          <p data-i18n="process.p2.body">Iš pardavimų eksporto parodome, kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja – eurais. Jei nerasime bent 5 000 € per metus, analizė nemokama, o pradėjus diegimą 490 € įskaitome į kainą.</p>
+          <p class="process__get"><b data-i18n="process.get">Gaunate:</b> <span data-i18n="process.p2.get">ataskaita su suma eurais ir planas, nuo ko pradėti</span></p>
+          <span class="process__meta" data-i18n="process.p2.meta">~1 sav., 490 €</span>
         </li>
         <li class="process__item reveal-on-scroll">
           <span class="process__num">3</span>
           <h3 data-i18n="process.p3.title">Diegimas</h3>
           <p data-i18n="process.p3.body">Sprendimas dirba su duomenimis iš Jūsų esamų sistemų – dažniausiai pakanka reguliaraus eksporto. Į pačias sistemas nesikišame. Galutinį žodį visada turi Jūsų žmogus.</p>
+          <p class="process__get"><b data-i18n="process.get">Gaunate:</b> <span data-i18n="process.p3.get">veikiantis sprendimas ir apmokyti žmonės</span></p>
           <span class="process__meta" data-i18n="process.p3.meta">2–4 sav.</span>
         </li>
         <li class="process__item reveal-on-scroll">
           <span class="process__num">4</span>
           <h3 data-i18n="process.p4.title">Priežiūra</h3>
           <p data-i18n="process.p4.body">Stebime, atnaujiname ir tobuliname pagal realų naudojimą. Kas mėnesį – ataskaita: kiek klientų sugrįžo, kiek pinigų atgauta ir kiek laiko sutaupyta.</p>
+          <p class="process__get"><b data-i18n="process.get">Gaunate:</b> <span data-i18n="process.p4.get">mėnesio ataskaita su rezultatais eurais</span></p>
           <span class="process__meta" data-i18n="process.p4.meta">125 €/mėn. už procesą</span>
         </li>
       </ol>
@@ -501,7 +534,7 @@
       <div class="accordion">
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="true" aria-controls="faq-1" id="faq-1-t"><span data-i18n="faq.q1.q">Kiek kainuoja DI sprendimas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
-          <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-1-t"><div><p data-i18n="faq.q1.a">Vieno proceso automatizavimas nuo 1 500 €. Prie to prisideda priežiūra – 125 € per mėnesį už procesą. Tikslią kainą pateikiame po nemokamo pokalbio.</p></div></div>
+          <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-1-t"><div><p data-i18n="faq.q1.a">Pirmas žingsnis – analizė su Jūsų duomenimis už 490 €. Jei nerasime bent 5 000 € per metus prarandamų pinigų, ji nemokama, o pradėjus diegimą suma įskaitoma į kainą. Vieno proceso diegimas – nuo 1 500 €, priežiūra – 125 € per mėnesį už procesą.</p></div></div>
         </div>
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-10" id="faq-10-t"><span data-i18n="faq.q10.q">Iš kur sistema žino, kurie klientai nutolo?</span><span class="accordion__icon" aria-hidden="true"></span></button>
@@ -517,7 +550,7 @@
         </div>
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-4" id="faq-4-t"><span data-i18n="faq.q4.q">Ar reikės keisti mūsų esamas sistemas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
-          <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-4-t"><div><p data-i18n="faq.q4.a">Ne. Į Jūsų sistemas nesikišame: dažniausiai pakanka, kad vienas darbuotojas reguliariai padarytų eksportą, tai užtrunka kelias minutes. Jei norite, kad ir šis žingsnis vyktų automatiškai, galima integracija su ERP – ją aptariame atskirai.</p></div></div>
+          <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-4-t"><div><p data-i18n="faq.q4.a">Ne. Į Jūsų sistemas nesikišame: dažniausiai pakanka, kad vienas darbuotojas reguliariai padarytų eksportą, tai užtrunka kelias minutes. Tinka eksportas iš Finvalda, Rivilė, Directo, Business Central, B1.lt ar tiesiog Excel. Jei norite, kad ir šis žingsnis vyktų automatiškai, galima integracija su ERP – ją aptariame atskirai.</p></div></div>
         </div>
         <div class="accordion__item">
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-5" id="faq-5-t"><span data-i18n="faq.q5.q">Kiek trunka diegimas?</span><span class="accordion__icon" aria-hidden="true"></span></button>
@@ -539,6 +572,10 @@
           <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-9" id="faq-9-t"><span data-i18n="faq.q9.q">Kas nutinka, jei nustojame mokėti už priežiūrą?</span><span class="accordion__icon" aria-hidden="true"></span></button>
           <div class="accordion__panel" id="faq-9" role="region" aria-labelledby="faq-9-t"><div><p data-i18n="faq.q9.a">Priežiūrą galite nutraukti bet kada, įspėję prieš mėnesį. Visus duomenis, šablonus ir nustatymus atiduodame Jums, o iš savo serverių viską ištriname per 30 dienų. Jei norite, sprendimą perkeliame į Jūsų infrastruktūrą – tai įkainojama atskirai.</p></div></div>
         </div>
+        <div class="accordion__item">
+          <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-11" id="faq-11-t"><span data-i18n="faq.q11.q">Ar sprendimai atitinka BDAR ir ES dirbtinio intelekto aktą?</span><span class="accordion__icon" aria-hidden="true"></span></button>
+          <div class="accordion__panel" id="faq-11" role="region" aria-labelledby="faq-11-t"><div><p data-i18n="faq.q11.a">Taip. Duomenis tvarkome ES serveriuose pagal duomenų tvarkymo sutartį. Pagal ES DI aktą mūsų sprendimai nėra didelės rizikos sistemos: jie analizuoja pardavimų duomenis ir ruošia juodraščius, o galutinį sprendimą visada priima Jūsų žmogus.</p></div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -553,7 +590,7 @@
     <div class="wrap contact__inner">
       <div class="contact__copy reveal-on-scroll">
         <h2 data-i18n="contact.title">Pradėkime nuo pusvalandžio pokalbio</h2>
-        <p data-i18n="contact.body">Papasakosite, kaip parduodate ir kaip vyksta Jūsų procesai, o mes parodysime, kur įmonė praranda pinigus ir laiką ir ką su tuo daryti. Jokių įsipareigojimų.</p>
+        <p data-i18n="contact.body">Papasakosite, kaip parduodate ir kaip vyksta Jūsų procesai, o mes parodysime, kur įmonė praranda pinigus ir laiką ir ką su tuo daryti. Jokių įsipareigojimų, atsakome per vieną darbo dieną.</p>
         <a href="tel:+37061676205" class="btn btn--primary btn--lg contact__btn" data-i18n="hero.cta1">Susitarti dėl pokalbio</a>
       </div>
       <dl class="contact__card reveal-on-scroll">
@@ -595,6 +632,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=3" defer></script>
+<script src="script.js?v=4" defer></script>
 </body>
 </html>

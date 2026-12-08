@@ -15,7 +15,7 @@
       'nav.skaiciuokle': "Skaičiuoklė",
       'nav.parama': "ES parama",
       'nav.kontaktai': "Kontaktai",
-      'nav.cta': "Nemokamas įvertinimas",
+      'nav.cta': "Susitarti dėl pokalbio",
       'hero.eyebrow': "DI SPRENDIMAI GAMYBOS IR DIDMENINĖS PREKYBOS ĮMONĖMS",
       'hero.h1': "Parodome, kurie klientai nustojo pirkti – ir padedame juos susigrąžinti",
       'hero.lead': "Sistema peržiūri Jūsų pardavimų istoriją ir parodo, kurie klientai nutolo, kas perka rečiau ir kur nuteka marža – su suma eurais. Kiekvienam klientui paruošia laišką. O rutiną – užsakymus iš el. pašto, pasiūlymus, dokumentus – perima automatiškai.",
@@ -39,12 +39,32 @@
       'demo.review': "Juodraštis laukia patvirtinimo",
       'demo.caption': "Demonstracija: kliento el. laiškas automatiškai paverčiamas užsakymo eilutėmis su prekių kodais, kiekiais ir sutartinėmis kainomis.",
       'nav.demo': "Demonstracija",
+      'start.g.t': "Analizė – 490 €",
+      'start.g.b': "Jei nerasime bent 5 000 € per metus prarandamų pinigų, nemokate nieko. Pradėjus diegimą, suma įskaitoma į kainą.",
+      'services.sys': "Tinka duomenys iš",
+      'loss.title': "Kiek kainuoja nutolę klientai?",
+      'loss.lead': "Įveskite savo skaičius. Tai apytikslis skaičiavimas, tikrą sumą parodome iš Jūsų duomenų.",
+      'loss.f1': "Aktyvūs klientai",
+      'loss.f2': "Vidutiniai kliento pirkimai per metus",
+      'loss.f3': "Kiek klientų per metus nustoja pirkti",
+      'loss.r1': "Klientų per metus nutolsta",
+      'loss.r2': "Jie pirkdavo už",
+      'loss.r3': "Susigrąžinus kas penktą – papildomai per metus",
+      'loss.cta': "Patikrinti su mano duomenimis",
+      'loss.note': "Prielaida: pavyksta susigrąžinti kas penktą nutolusį klientą. Skaičiavimas iliustracinis, maržos nutekėjimas čia neįskaičiuotas.",
+      'process.get': "Gaunate:",
+      'process.p1.get': "aiškus atsakymas, ar Jums tai apsimoka",
+      'process.p2.get': "ataskaita su suma eurais ir planas, nuo ko pradėti",
+      'process.p3.get': "veikiantis sprendimas ir apmokyti žmonės",
+      'process.p4.get': "mėnesio ataskaita su rezultatais eurais",
+      'faq.q11.q': "Ar sprendimai atitinka BDAR ir ES dirbtinio intelekto aktą?",
+      'faq.q11.a': "Taip. Duomenis tvarkome ES serveriuose pagal duomenų tvarkymo sutartį. Pagal ES DI aktą mūsų sprendimai nėra didelės rizikos sistemos: jie analizuoja pardavimų duomenis ir ruošia juodraščius, o galutinį sprendimą visada priima Jūsų žmogus.",
       'start.title': "Kaip pradedame",
       'start.s1.t': "Pokalbis, 30 min",
       'start.s1.b': "Išsiaiškiname, kaip parduodate ir kur matote problemas.",
       'start.s2.t': "Pardavimų eksportas",
-      'start.s2.b': "Vienas darbuotojas iškelia duomenis iš Jūsų sistemos – tai užtrunka kelias minutes.",
-      'start.s3.t': "Rezultatas per savaitę",
+      'start.s2.b': "Vienas darbuotojas iškelia duomenis iš Finvalda, Rivilė, Directo ar kitos sistemos – tai užtrunka kelias minutes.",
+      'start.s3.t': "Analizė per savaitę",
       'start.s3.b': "Sąrašas: kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja eurais.",
       'facts.label1c': "iki pirmų rezultatų su Jūsų duomenimis",
       'services.g1': "Pinigai, kuriuos prarandate",
@@ -163,13 +183,13 @@
       'parama.criteria.c4': "Regioninės sąlygos bus patikslintos kvietimo apraše",
       'parama.criteria.footnote': "Pagal ankstesnio kvietimo sąlygas. Galutinės 2027 m. kvietimo sąlygos dar nepaskelbtos. Nemokamai patikriname, ar Jūsų įmonė atitinka.",
       'process.title': "Kaip dirbame",
-      'process.lead': "Nuo pirmo pokalbio iki veikiančio sprendimo. Pirmi du žingsniai Jums nekainuoja nieko.",
+      'process.lead': "Nuo pirmo pokalbio iki veikiančio sprendimo. Pokalbis nemokamas, o už analizę mokate tik tada, kai ji randa pinigų.",
       'process.p1.title': "Pokalbis",
       'process.p1.body': "Atvažiuojame arba susiskambiname. Išsiaiškiname, kaip parduodate, kokius duomenis turite ir kur dingsta daugiausia laiko.",
       'process.p1.meta': "30 min, nemokamai",
-      'process.p2.title': "Įvertinimas su Jūsų duomenimis",
-      'process.p2.body': "Iš pardavimų eksporto parodome, kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja – eurais. Pasakome, ką verta automatizuoti pirmiausia ir ar tinkate ES paramai.",
-      'process.p2.meta': "~1 sav., nemokamai",
+      'process.p2.title': "Analizė su Jūsų duomenimis",
+      'process.p2.body': "Iš pardavimų eksporto parodome, kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja – eurais. Jei nerasime bent 5 000 € per metus, analizė nemokama, o pradėjus diegimą 490 € įskaitome į kainą.",
+      'process.p2.meta': "~1 sav., 490 €",
       'process.p3.title': "Diegimas",
       'process.p3.body': "Sprendimas dirba su duomenimis iš Jūsų esamų sistemų – dažniausiai pakanka reguliaraus eksporto. Į pačias sistemas nesikišame. Galutinį žodį visada turi Jūsų žmogus.",
       'process.p3.meta': "2–4 sav.",
@@ -184,13 +204,13 @@
       'why.c4.body': "Susitinkame Jūsų įmonėje, Vilniuje ar regionuose. Kalbame lietuvių, anglų ir rusų kalbomis.",
       'faq.title': "Dažniausi klausimai",
       'faq.q1.q': "Kiek kainuoja DI sprendimas?",
-      'faq.q1.a': "Vieno proceso automatizavimas nuo 1 500 €. Prie to prisideda priežiūra – 125 € per mėnesį už procesą. Tikslią kainą pateikiame po nemokamo pokalbio.",
+      'faq.q1.a': "Pirmas žingsnis – analizė su Jūsų duomenimis už 490 €. Jei nerasime bent 5 000 € per metus prarandamų pinigų, ji nemokama, o pradėjus diegimą suma įskaitoma į kainą. Vieno proceso diegimas – nuo 1 500 €, priežiūra – 125 € per mėnesį už procesą.",
       'faq.q2.q': "Ar DI supranta lietuviškai?",
       'faq.q2.a': "Taip. Šiuolaikiniai modeliai gerai supranta ir rašo lietuviškai. Kiekvieną sprendimą papildomai pritaikome Jūsų srities terminams ir prekių pavadinimams.",
       'faq.q3.q': "Ar mano įmonė gali gauti ES paramą?",
       'faq.q3.a': "Parama skirta tik gamybos MVĮ (EVRK C), veikiančioms 2+ metus, su metinėmis pajamomis nuo 145 000 €. Kvietimas „Dirbtinio intelekto sprendimų diegimas“ Nr. 02-132-K: paraiškos 2027-01-29 – 2027-04-29, iki 70 000 € projektui, iki 50 % tinkamų išlaidų. Galutinės ir regioninės sąlygos dar nepaskelbtos, atitikimą patikriname nemokamai.",
       'faq.q4.q': "Ar reikės keisti mūsų esamas sistemas?",
-      'faq.q4.a': "Ne. Į Jūsų sistemas nesikišame: dažniausiai pakanka, kad vienas darbuotojas reguliariai padarytų eksportą, tai užtrunka kelias minutes. Jei norite, kad ir šis žingsnis vyktų automatiškai, galima integracija su ERP – ją aptariame atskirai.",
+      'faq.q4.a': "Ne. Į Jūsų sistemas nesikišame: dažniausiai pakanka, kad vienas darbuotojas reguliariai padarytų eksportą, tai užtrunka kelias minutes. Tinka eksportas iš Finvalda, Rivilė, Directo, Business Central, B1.lt ar tiesiog Excel. Jei norite, kad ir šis žingsnis vyktų automatiškai, galima integracija su ERP – ją aptariame atskirai.",
       'faq.q5.q': "Kiek trunka diegimas?",
       'faq.q5.a': "Vienas procesas – 2–4 savaitės. Kelis procesus diegiame paeiliui, kad Jūsų žmonės spėtų priprasti.",
       'faq.q6.q': "Ar DI pakeis mūsų darbuotojus?",
@@ -202,7 +222,7 @@
       'faq.q9.q': "Kas nutinka, jei nustojame mokėti už priežiūrą?",
       'faq.q9.a': "Priežiūrą galite nutraukti bet kada, įspėję prieš mėnesį. Visus duomenis, šablonus ir nustatymus atiduodame Jums, o iš savo serverių viską ištriname per 30 dienų. Jei norite, sprendimą perkeliame į Jūsų infrastruktūrą – tai įkainojama atskirai.",
       'contact.title': "Pradėkime nuo pusvalandžio pokalbio",
-      'contact.body': "Papasakosite, kaip parduodate ir kaip vyksta Jūsų procesai, o mes parodysime, kur įmonė praranda pinigus ir laiką ir ką su tuo daryti. Jokių įsipareigojimų.",
+      'contact.body': "Papasakosite, kaip parduodate ir kaip vyksta Jūsų procesai, o mes parodysime, kur įmonė praranda pinigus ir laiką ir ką su tuo daryti. Jokių įsipareigojimų, atsakome per vieną darbo dieną.",
       'contact.phone_label': "Telefonas",
       'contact.email_label': "El. paštas",
       'contact.hours_label': "Darbo laikas",
@@ -242,7 +262,7 @@
       'nav.skaiciuokle': "Calculator",
       'nav.parama': "EU grant",
       'nav.kontaktai': "Contact",
-      'nav.cta': "Free assessment",
+      'nav.cta': "Book a call",
       'hero.eyebrow': "AI SOLUTIONS FOR MANUFACTURERS AND WHOLESALERS",
       'hero.h1': "We show which clients stopped buying – and help you win them back",
       'hero.lead': "The system goes through your sales history and shows which clients drifted away, who is buying less and where margin leaks – with the amount in euros. It drafts an email for every one of them. And the routine – orders from email, quotes, documents – it takes over automatically.",
@@ -266,12 +286,32 @@
       'demo.review': "Draft awaiting approval",
       'demo.caption': "Demo: a customer email is automatically turned into order lines with item codes, quantities and contract prices.",
       'nav.demo': "Demo",
+      'start.g.t': "Analysis – €490",
+      'start.g.b': "If we don’t find at least €5,000 a year in lost money, you pay nothing. If you go ahead, it is deducted from the price.",
+      'services.sys': "Works with data from",
+      'loss.title': "What do lost clients cost you?",
+      'loss.lead': "Enter your numbers. This is a rough estimate; we show the real amount from your data.",
+      'loss.f1': "Active clients",
+      'loss.f2': "Average purchases per client per year",
+      'loss.f3': "Share of clients who stop buying each year",
+      'loss.r1': "Clients lost per year",
+      'loss.r2': "They used to buy",
+      'loss.r3': "Winning back one in five adds per year",
+      'loss.cta': "Check it with my data",
+      'loss.note': "Assumption: one in five lost clients is won back. The estimate is illustrative and does not include margin leaks.",
+      'process.get': "You get:",
+      'process.p1.get': "a clear answer on whether it pays off for you",
+      'process.p2.get': "a report with the amount in euros and a plan for where to start",
+      'process.p3.get': "a working solution and a trained team",
+      'process.p4.get': "a monthly report with results in euros",
+      'faq.q11.q': "Do your solutions comply with GDPR and the EU AI Act?",
+      'faq.q11.a': "Yes. We process data on servers in the EU under a data processing agreement. Under the EU AI Act our solutions are not high-risk systems: they analyse sales data and prepare drafts, and a person on your side always makes the final decision.",
       'start.title': "How we start",
       'start.s1.t': "A 30-minute call",
       'start.s1.b': "We learn how you sell and where you see problems.",
       'start.s2.t': "A sales export",
-      'start.s2.b': "One employee exports the data from your system – it takes a few minutes.",
-      'start.s3.t': "Results within a week",
+      'start.s2.b': "One employee exports the data from Finvalda, Rivilė, Directo or another system – it takes a few minutes.",
+      'start.s3.t': "Analysis within a week",
       'start.s3.b': "A list: which clients drifted away, where margin leaks and what it costs in euros.",
       'facts.label1c': "to first results on your data",
       'services.g1': "Money you are losing",
@@ -390,13 +430,13 @@
       'parama.criteria.c4': "Regional conditions will be specified in the call description",
       'parama.criteria.footnote': "Based on the previous call’s conditions. The final 2027 call conditions are not yet published. We check your eligibility for free.",
       'process.title': "How we work",
-      'process.lead': "From the first call to a working solution. The first two steps cost you nothing.",
+      'process.lead': "From the first call to a working solution. The call is free, and you pay for the analysis only if it finds money.",
       'process.p1.title': "Call",
       'process.p1.body': "We come to you or call. We learn how you sell, what data you have and where most of the time goes.",
       'process.p1.meta': "30 min, free",
-      'process.p2.title': "Assessment on your data",
-      'process.p2.body': "From a sales export we show which clients drifted away, where margin leaks and what it costs – in euros. We tell you what to automate first and whether you qualify for the EU grant.",
-      'process.p2.meta': "~1 week, free",
+      'process.p2.title': "Analysis of your data",
+      'process.p2.body': "From a sales export we show which clients drifted away, where margin leaks and what it costs – in euros. If we don’t find at least €5,000 a year, the analysis is free; if you go ahead, the €490 is deducted from the price.",
+      'process.p2.meta': "~1 week, €490",
       'process.p3.title': "Rollout",
       'process.p3.body': "The solution works with data from your existing systems — a regular export is usually enough. We don’t touch the systems themselves. Your people always have the final word.",
       'process.p3.meta': "2–4 wks",
@@ -411,13 +451,13 @@
       'why.c4.body': "We meet at your company, in Vilnius or in the regions. We speak Lithuanian, English and Russian.",
       'faq.title': "Frequently asked questions",
       'faq.q1.q': "How much does an AI solution cost?",
-      'faq.q1.a': "Automating a single process from €1,500. Maintenance comes on top: €125 per month per process. The exact price follows a free call.",
+      'faq.q1.a': "The first step is an analysis of your data for €490. If we don’t find at least €5,000 a year in lost money, it is free, and if you go ahead, it is deducted from the price. Setting up one process starts from €1,500; maintenance is €125 per month per process.",
       'faq.q2.q': "Does the AI understand Lithuanian?",
       'faq.q2.a': "Yes. Modern models read and write Lithuanian well. We additionally tune every solution to your industry’s terms and product names.",
       'faq.q3.q': "Can my company get the EU grant?",
       'faq.q3.a': "The grant is for manufacturing SMEs (NACE C) only, trading 2+ years, with annual revenue from €145,000. Call “Dirbtinio intelekto sprendimų diegimas” No. 02-132-K: applications 29 Jan – 29 Apr 2027, up to €70,000 per project, up to 50% of eligible costs. Final and regional conditions are not yet published; we check eligibility for free.",
       'faq.q4.q': "Will we need to change our existing systems?",
-      'faq.q4.a': "No. We don’t touch your systems: usually it is enough for one employee to make a regular export, which takes a few minutes. If you want that step automated too, an ERP integration is possible — we discuss it separately.",
+      'faq.q4.a': "No. We don’t touch your systems: usually it is enough for one employee to make a regular export, which takes a few minutes. Exports from Finvalda, Rivilė, Directo, Business Central, B1.lt or plain Excel all work. If you want that step automated too, an ERP integration is possible — we discuss it separately.",
       'faq.q5.q': "How long does deployment take?",
       'faq.q5.a': "A single process takes 2–4 weeks. Several processes are rolled out one after another, so your people have time to adjust.",
       'faq.q6.q': "Will AI replace our employees?",
@@ -429,7 +469,7 @@
       'faq.q9.q': "What happens if we stop paying for maintenance?",
       'faq.q9.a': "You can end maintenance at any time with a month’s notice. We hand all data, templates and settings back to you and delete everything from our servers within 30 days. If you prefer, we move the solution to your own infrastructure — priced separately.",
       'contact.title': "Let’s start with a 30-minute call",
-      'contact.body': "Tell us how you sell and how your processes run, and we’ll show you where your company loses money and time – and what to do about it. No commitment.",
+      'contact.body': "Tell us how you sell and how your processes run, and we’ll show you where your company loses money and time – and what to do about it. No commitment; we reply within one business day.",
       'contact.phone_label': "Phone",
       'contact.email_label': "Email",
       'contact.hours_label': "Hours",
@@ -500,6 +540,29 @@
       if (window.__procesaRecalcCalculator) window.__procesaRecalcCalculator();
     });
   });
+
+  /* Loss calculator: lost clients x average purchases */
+  var lossI1 = document.getElementById('loss-i1');
+  if (lossI1) (function () {
+    var i2 = document.getElementById('loss-i2'), i3 = document.getElementById('loss-i3');
+    function eurFmt(v) { return currentLang === 'en' ? '€' + Math.round(v).toLocaleString('en-GB') : formatNumber(v) + ' €'; }
+    function pctFmt(v) { return currentLang === 'en' ? v + '%' : v + ' %'; }
+    function fill(r) { r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'); }
+    function calc() {
+      var n = +lossI1.value, avg = +i2.value, pct = +i3.value;
+      var lost = Math.round(n * pct / 100), eur = lost * avg, back = eur * 0.2;
+      document.getElementById('loss-o1').textContent = formatNumber(n);
+      document.getElementById('loss-o2').textContent = eurFmt(avg);
+      document.getElementById('loss-o3').textContent = pctFmt(pct);
+      document.getElementById('loss-n').textContent = formatNumber(lost);
+      document.getElementById('loss-eur').textContent = eurFmt(eur);
+      document.getElementById('loss-back').textContent = eurFmt(back);
+      [lossI1, i2, i3].forEach(fill);
+    }
+    [lossI1, i2, i3].forEach(function (r) { r.addEventListener('input', calc); });
+    document.addEventListener('procesa:lang', calc);
+    calc();
+  })();
 
   /* Hero demo video: LT/EN source follows the page language */
   var heroVideo = document.getElementById('hero-video');
