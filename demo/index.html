@@ -106,7 +106,23 @@ svg.strip{display:block;overflow:visible}
 .mail .mh b{color:var(--ink);font-weight:600}
 .mail pre{font-family:var(--font);white-space:pre-wrap;font-size:15px;line-height:1.5;padding:12px 16px;height:242px;overflow:hidden;color:var(--ink)}
 .caret{display:inline-block;width:2px;height:1.1em;background:var(--accent);vertical-align:-3px;margin-left:1px}
-.acts{display:flex;gap:10px;padding:0 14px 12px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;padding:0 14px 12px}
+.btn.ghost{border-color:transparent;color:var(--steel)}.btn.ghost:hover{color:var(--ink);background:var(--paper)}
+#mailtext.editable{outline:none;cursor:text;border-radius:6px;transition:box-shadow .2s}
+#mailtext.editable:hover{box-shadow:inset 0 0 0 1px var(--line)}
+#mailtext.editable:focus{box-shadow:inset 0 0 0 2px #E8863A}
+.edit-hint{padding:0 14px 8px;font-size:12.5px;color:var(--steel);opacity:0;transition:opacity .4s}
+.edit-hint.on{opacity:1}
+.how{margin:14px 0 0;border-top:1px solid var(--line);padding:12px 4px 0}
+.how summary{cursor:pointer;font-size:14.5px;font-weight:600;color:var(--ink);list-style:none;display:flex;align-items:center;gap:8px}
+.how summary::-webkit-details-marker{display:none}
+.how summary::before{content:"+";display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1.5px solid #E8863A;color:#A8571C;font-size:14px;line-height:1}
+.how[open] summary::before{content:"–"}
+.how-body{padding:10px 0 4px 28px;font-size:14px;line-height:1.6;color:#3A4A5C;max-width:760px}
+.how-body p{margin:0 0 8px}.how-body b{color:var(--ink)}
+.dfoot{margin:22px 0 28px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--steel);line-height:1.5}
+.dfoot b{color:var(--ink);font-weight:600}.dfoot a{color:var(--ink)}
+html.video .how,html.video .dfoot,html.video #hide,html.video .edit-hint{display:none}
 .btn{height:42px;padding:0 16px;border-radius:10px;font-size:14.5px;font-weight:600;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line)}
 .btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn.pri:hover,.btn.pri.hover{background:var(--ink-2)}
@@ -149,9 +165,11 @@ html.video .row:hover{background:var(--card)}
     <div class="list">
       <div class="lhead"><div data-t="col_client">Klientas</div><div class="axis" id="axis"></div><div class="num" data-t="col_year">Pirko per metus</div><div></div></div>
       <div class="rows" id="rows"></div>
+      <details class="how" id="how"><summary id="how-sum"></summary><div class="how-body" id="how-body"></div></details>
     </div>
     <div class="panel" id="panel"><div class="empty" id="empty" data-t="empty">Pasirinkite klientą iš sąrašo</div><div class="pin" id="pin" style="display:none"></div></div>
   </div>
+  <footer class="dfoot" id="dfoot"></footer>
 </div>
 <svg id="cursor" viewBox="0 0 28 28"><path d="M5 3 L5 22 L10 17.5 L13.5 25 L17 23.5 L13.6 16.2 L20 16 Z" fill="#1B2634" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
 <div id="ripple"></div>
@@ -183,6 +201,13 @@ const T = {
     ann_cost: r => `Tiekėjas +${r} %`, ann_disc: (d, p) => `Nuolaida ${d} % (politika – iki ${p} %)`, ann_low: y => `Kaina nesikeitė nuo ${y} m.`,
     a_cost_up: 'Kainoraščio pakeitimas', a_discount: 'Pastaba vadybininkui', a_low: 'Laiško juodraštis',
     copy_m: 'Kopijuoti', fixed: '✓ Sutvarkyta', mark_fixed: 'Pažymėti: sutvarkyta',
+    hide_c: 'Nerodyti šio kliento', hide_m: 'Nerodyti – sąmoninga', edit_hint: 'Tekstą galite taisyti prieš kopijuodami.',
+    how_sum: { lost: 'Kodėl šie klientai? Kaip skaičiuojama', slowing: 'Kodėl šie klientai? Kaip skaičiuojama', all: 'Kaip skaičiuojama', margin: 'Kaip skaičiuojamas maržos nutekėjimas' },
+    how_lost: '<p><b>Nustojo pirkti</b> – nuo paskutinio užsakymo praėjo daugiau nei 3 kliento įprasti tarpai tarp užsakymų ir ne mažiau kaip 60 dienų. Pirkdavo kas 20 d. – pažymime po 60 d., pirkdavo kas 30 d. – po 90 d. Suma – kliento pirkimai per 12 mėnesių iki paskutinio užsakymo.</p>',
+    how_slow: '<p><b>Perka rečiau</b> – per paskutinius 4 mėnesius užsakė mažiau nei 60 % to, ką užsakydavo per ankstesnius 4 mėnesius.</p>',
+    how_margin: '<p><b>Tiekėjas pabrango:</b> turėtų būti = buvusi kaina + savikainos padidėjimas.<br><b>Per didelė nuolaida:</b> turėtų būti = kainoraščio kaina su didžiausia leistina nuolaida.<br><b>Sena kaina:</b> turėtų būti = savikaina ÷ (1 − tikslinė marža).<br><b>Nuteka per metus</b> = (turėtų būti − dabartinė kaina) × kiekis per metus.</p><p>Sąmoningas nuolaidas ar kainas pažymite „Nerodyti – sąmoninga“, ir sistema jų daugiau nerodo.</p>',
+    how_common: '<p><b>Duomenys</b> – reguliarus pardavimų eksportas iš Jūsų apskaitos sistemos (Finvalda, Rivilė, Directo ir kt.). Tikroje sistemoje slenksčius pritaikome Jūsų verslui, o sezoninius klientus lyginame su tuo pačiu laikotarpiu pernai.</p><p><b>Laiškai</b> – tik juodraščiai. Vadybininkas juos taiso ir siunčia pats arba tiesiog paskambina. Klientus, kurių nereikia rodyti, galima paslėpti.</p>',
+    foot: ['<b>Procesaa</b> · UAB „Polana“, įm. k. 303554869', 'Analizė su Jūsų duomenimis – <b>490 €</b>: jei nerasime bent 5 000 € per metus, nemokate', 'Diegimas nuo <b>1 500 €</b>, priežiūra 125 €/mėn.', '<a href="tel:+37061676205">+370 616 76 205</a> · <a href="mailto:info@procesaa.lt">info@procesaa.lt</a>', 'Demonstracija su išgalvotais duomenimis'],
     months: ['Sau', 'Vas', 'Kov', 'Bal', 'Geg', 'Bir', 'Lie', 'Rgp', 'Rgs', 'Spa', 'Lap', 'Gru'] },
   en: { prod: 'Client pulse', meta: 'Data 2026-12-08 · demo with made-up data', back: 'procesaa.lt',
     tab_lost: 'Stopped buying', tab_slow: 'Buying less', tab_all: 'All clients', col_client: 'Client', col_year: 'Bought per year',
@@ -201,6 +226,13 @@ const T = {
     ann_cost: r => `Supplier +${r}%`, ann_disc: (d, p) => `Discount ${d}% (policy: max ${p}%)`, ann_low: y => `Price unchanged since ${y}`,
     a_cost_up: 'Price list change', a_discount: 'Note to account manager', a_low: 'Draft email',
     copy_m: 'Copy', fixed: '✓ Fixed', mark_fixed: 'Mark as fixed',
+    hide_c: 'Don’t show this client', hide_m: 'Hide – intentional', edit_hint: 'You can edit the text before copying.',
+    how_sum: { lost: 'Why these clients? How it is calculated', slowing: 'Why these clients? How it is calculated', all: 'How it is calculated', margin: 'How margin leaks are calculated' },
+    how_lost: '<p><b>Stopped buying</b> – more than 3 of the client’s usual gaps between orders have passed since the last order, and at least 60 days. Ordered every 20 days – flagged after 60; every 30 days – after 90. The amount is the client’s purchases in the 12 months before the last order.</p>',
+    how_slow: '<p><b>Buying less</b> – in the last 4 months the client ordered less than 60% of what they ordered in the previous 4 months.</p>',
+    how_margin: '<p><b>Supplier price up:</b> should be = previous price + the cost increase.<br><b>Discount too deep:</b> should be = list price with the maximum allowed discount.<br><b>Outdated price:</b> should be = cost ÷ (1 − target margin).<br><b>Leaks per year</b> = (should be − current price) × yearly quantity.</p><p>Intentional discounts or prices are marked “Hide – intentional” and the system stops showing them.</p>',
+    how_common: '<p><b>Data</b> – a regular sales export from your accounting system (Finvalda, Rivilė, Directo and others). In the real system we tune the thresholds to your business and compare seasonal clients with the same period last year.</p><p><b>Emails</b> are drafts only. Your sales rep edits and sends them, or simply calls. Clients you don’t want to see can be hidden.</p>',
+    foot: ['<b>Procesaa</b> · UAB “Polana”, company code 303554869', 'Analysis of your data – <b>€490</b>: if we don’t find at least €5,000 a year, you pay nothing', 'Setup from <b>€1,500</b>, maintenance €125/month', '<a href="tel:+37061676205">+370 616 76 205</a> · <a href="mailto:info@procesaa.lt">info@procesaa.lt</a>', 'Demo with made-up data'],
     months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] },
 }[LANG];
 const KIND_EN = { 'viešbutis': 'hotel', 'kavinė': 'café', 'restoranas': 'restaurant', 'klinika': 'clinic', 'valymo įmonė': 'cleaning company',
@@ -267,8 +299,9 @@ const S = DATA.summary;
 const contacted = new Set();
 let tab = 'lost', selected = null;
 
-const listFor = t => t === 'margin' ? M : (t === 'all' ? [...C].sort((a, b) => order(a) - order(b) || b.yearly - a.yearly)
-  : C.filter(c => c.status === t).sort((a, b) => b.yearly - a.yearly));
+const hiddenIds = new Set();
+const listFor = t => (t === 'margin' ? M : (t === 'all' ? [...C].sort((a, b) => order(a) - order(b) || b.yearly - a.yearly)
+  : C.filter(c => c.status === t).sort((a, b) => b.yearly - a.yearly))).filter(c => !hiddenIds.has(c.id));
 const order = c => ({ lost: 0, slowing: 1, active: 2 }[c.status]);
 
 /* ---------- head ---------- */
@@ -286,6 +319,26 @@ const HEAD = EN ? {
 };
 $('#n-margin').textContent = S.margin; $('#n-lost').textContent = S.lost; $('#n-slow').textContent = S.slowing; $('#n-all').textContent = S.total;
 
+function recalcS() {
+  const L = C.filter(c => c.status === 'lost' && !hiddenIds.has(c.id)), SL = C.filter(c => c.status === 'slowing' && !hiddenIds.has(c.id)), MM = M.filter(m => !hiddenIds.has(m.id));
+  S.lost = L.length; S.lost_yearly = L.reduce((a, c) => a + c.yearly, 0);
+  S.slowing = SL.length; S.slowing_yearly = SL.reduce((a, c) => a + c.yearly, 0);
+  S.margin = MM.length; S.margin_yearly = MM.reduce((a, m) => a + m.leak, 0);
+  S.total = C.filter(c => !hiddenIds.has(c.id)).length;
+  HEAD.lost.total = S.lost_yearly; HEAD.slowing.total = S.slowing_yearly; HEAD.all.total = S.lost_yearly + S.slowing_yearly; HEAD.margin.total = S.margin_yearly;
+  $('#n-margin').textContent = S.margin; $('#n-lost').textContent = S.lost; $('#n-slow').textContent = S.slowing; $('#n-all').textContent = S.total;
+}
+function renderHow(t) {
+  const body = t === 'margin' ? T.how_margin : t === 'lost' ? T.how_lost : t === 'slowing' ? T.how_slow : T.how_lost + T.how_slow;
+  $('#how-sum').textContent = T.how_sum[t]; $('#how-body').innerHTML = body + T.how_common;
+}
+function hideItem(id) {
+  hiddenIds.add(id);
+  const pin = $('#pin'), empty = $('#empty');
+  if (typingTween) { tweens.delete(typingTween); typingTween = null; }
+  selected = null; pin.style.display = 'none'; empty.style.display = 'flex'; empty.style.opacity = 1;
+  recalcS(); renderHead(tab, false); renderRows(tab, false);
+}
 function renderHead(t, animate) {
   const cfg = HEAD[t], list = listFor(t), n = t === 'all' ? S.total : list.length;
   const h1 = $('#h1'), sub = $('#sub'), total = $('#total'), bar = $('#bar');
@@ -457,7 +510,9 @@ function panelHTML(c) {
       <div class="acts">
         <button class="btn pri" id="copy">${T.copy}</button>
         <button class="btn sec" id="mark">${contacted.has(c.id) ? T.contacted : T.mark}</button>
+        <button class="btn ghost" id="hide">${T.hide_c}</button>
       </div>
+      <div class="edit-hint" id="edit-hint">${T.edit_hint}</div>
     </div>`;
 }
 function marginChartSVG(m) {
@@ -508,7 +563,9 @@ function marginPanelHTML(m) {
       <div class="acts">
         <button class="btn pri" id="copy">${T.copy_m}</button>
         <button class="btn sec" id="mark">${contacted.has(m.id) ? T.fixed : T.mark_fixed}</button>
+        <button class="btn ghost" id="hide">${T.hide_m}</button>
       </div>
+      <div class="edit-hint" id="edit-hint">${T.edit_hint}</div>
     </div>`;
 }
 let typingTween = null;
@@ -525,7 +582,8 @@ function select(id, opts = {}) {
   pin.querySelectorAll('.ma').forEach(a => tween({ dur: D(500), delay: D(1000), apply: p => { a.style.opacity = p; } }));
   pin.querySelectorAll('.mt').forEach(t => tween({ dur: D(400), delay: D(1100), apply: p => { t.style.opacity = p; } }));
   if (contacted.has(c.id)) $('#mark').classList.add('done');
-  $('#copy').addEventListener('click', () => { try { navigator.clipboard.writeText(mailText).catch(() => {}); } catch (e) {} $('#copy').textContent = T.copied; });
+  $('#copy').addEventListener('click', () => { const tx = $('#mailtext').innerText || mailText; try { navigator.clipboard.writeText(tx).catch(() => {}); } catch (e) {} $('#copy').textContent = T.copied; });
+  $('#hide').addEventListener('click', () => hideItem(c.id));
   $('#mark').addEventListener('click', () => markContacted(c.id));
   // entrance
   tween({ dur: D(fresh ? 700 : 450), ease: E.expo, apply: p => { pin.style.opacity = p; pin.style.transform = `translateX(${lerp(fresh ? 40 : 16, 0, p)}px)`; } });
@@ -546,7 +604,8 @@ function select(id, opts = {}) {
   if (typingTween) tweens.delete(typingTween);
   const cps = opts.cps || 110;
   typingTween = tween({ dur: D(text.length / cps * 1000), delay: D(opts.typeDelay ?? 1500), ease: E.lin,
-    apply: p => { const n = Math.round(text.length * p); pre.innerHTML = escapeHTML(text.slice(0, n)) + (p < 1 ? '<span class="caret"></span>' : ''); } });
+    apply: p => { const n = Math.round(text.length * p); pre.innerHTML = escapeHTML(text.slice(0, n)) + (p < 1 ? '<span class="caret"></span>' : ''); },
+    done: () => { if (!VIDEO_MODE()) { pre.contentEditable = 'true'; pre.spellcheck = false; pre.classList.add('editable'); const h = $('#edit-hint'); if (h) h.classList.add('on'); } } });
 }
 function escapeHTML(s) { return s.replace(/[&<>]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[ch])); }
 function markContacted(id) {
@@ -564,7 +623,7 @@ function setTab(t, animate = true) {
   tab = t;
   document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
   const rows = $('#rows');
-  drawAxis(t);
+  drawAxis(t); renderHow(t);
   if (!animate) { renderHead(t, false); renderRows(t, false); return; }
   tween({ dur: D(220), apply: p => { rows.style.opacity = 1 - p; }, done: () => { rows.style.opacity = 1; renderRows(t, true); } });
   renderHead(t, true);
@@ -583,7 +642,8 @@ document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () =>
 function liveLoop() { tick(); requestAnimationFrame(liveLoop); }
 if (!VIDEO) {
   const t0 = ['lost', 'slowing', 'all', 'margin'].includes(PARAMS.get('tab')) ? PARAMS.get('tab') : 'lost';
-  tab = t0; document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.tab === t0)); drawAxis(t0);
+  tab = t0; document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.tab === t0)); drawAxis(t0); renderHow(t0);
+  $('#dfoot').innerHTML = T.foot.map(x => `<span>${x}</span>`).join('');
   renderHead(t0, true); renderRows(t0, true);
   requestAnimationFrame(liveLoop);
 }
