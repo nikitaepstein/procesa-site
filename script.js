@@ -8,7 +8,7 @@
      ========================================================= */
   var translations = {
     lt: {
-      'meta.title': "Procesaa — DI automatizavimas gamybos ir didmeninės prekybos įmonėms",
+      'meta.title': "Procesaa — pardavimų analizė didmeninės prekybos ir gamybos įmonėms",
       'meta.description': "Parodome, kurie klientai nustojo pirkti ir kur nuteka marža, ir padedame susigrąžinti pinigus. Taip pat automatizuojame užsakymus iš el. pašto, pasiūlymus ir dokumentus.",
       'a11y.skip': "Praleisti į turinį",
       'nav.paslaugos': "Paslaugos",
@@ -16,7 +16,7 @@
       'nav.parama': "ES parama",
       'nav.kontaktai': "Kontaktai",
       'nav.cta': "Susitarti dėl pokalbio",
-      'hero.eyebrow': "DI SPRENDIMAI GAMYBOS IR DIDMENINĖS PREKYBOS ĮMONĖMS",
+      'hero.eyebrow': "PARDAVIMŲ ANALIZĖ DIDMENINĖS PREKYBOS IR GAMYBOS ĮMONĖMS",
       'hero.h1': "Parodome, kurie klientai nustojo pirkti – ir padedame juos susigrąžinti",
       'hero.lead': "Sistema peržiūri Jūsų pardavimų istoriją ir parodo, kurie klientai nutolo, kas perka rečiau ir kur nuteka marža – su suma eurais. Kiekvienam klientui paruošia laišką ar kitą konkretų veiksmą.",
       'hero.cta1': "Susitarti dėl pokalbio",
@@ -40,10 +40,10 @@
       'demo.caption': "Demonstracija: kliento el. laiškas automatiškai paverčiamas užsakymo eilutėmis su prekių kodais, kiekiais ir sutartinėmis kainomis.",
       'nav.demo': "Demonstracija",
       'hero.guar.t': "Analizė su Jūsų duomenimis – 490 €.",
-      'hero.guar.b': "Nerasime bent 5 000 € per metus – nemokate.",
+      'hero.guar.b': "Mokate tik patikrinę rezultatą savo sistemoje, o jei nerasime bent 5 000 € per metus – nemokate nieko.",
       'facts.label2c': "analizė: nerasime 5 000 € per metus – nemokate",
       'faq.q12.q': "Kaip skaičiuojate 5 000 € garantiją?",
-      'faq.q12.a': "Sudedame tai, ką randame Jūsų duomenyse: nutolusių ir retėjančių klientų pirkimų sumažėjimą per metus, palyginti su ankstesniais 12 mėnesių, ir maržos nutekėjimą. Kiekviena suma susieta su konkrečiu klientu ar preke ir sąskaitomis, todėl ją galite patikrinti patys. Jei iš viso nesusidaro 5 000 € per metus, už analizę nemokate. Kiek pinigų susigrąžinsite, negarantuojame: tai priklauso nuo to, ką su sąrašu padarys Jūsų komanda.",
+      'faq.q12.a': "Sudedame tai, ką randame Jūsų duomenyse: nutolusių ir retėjančių klientų pirkimų sumažėjimą per metus, palyginti su ankstesniais 12 mėnesių, ir maržos nutekėjimą. Kiekviena suma susieta su konkrečiu klientu ar preke ir sąskaitomis, todėl ją patikrinate savo sistemoje. Sąskaitą už analizę išrašome tik po to, kai sutinkate, kad rezultatas teisingas; jei bendra suma mažesnė nei 5 000 € per metus – nemokate. Kiek pinigų susigrąžinsite, negarantuojame: tai priklauso nuo to, ką su sąrašu padarys Jūsų komanda.",
       'start.g.t': "Analizė – 490 €",
       'start.g.b': "Jei nerasime bent 5 000 € per metus prarandamų pinigų, nemokate nieko. Pradėjus diegimą, suma įskaitoma į kainą.",
       'services.sys': "Tinka duomenys iš",
@@ -60,7 +60,7 @@
       'process.get': "Gaunate:",
       'process.p1.get': "aiškus atsakymas, ar Jums tai apsimoka",
       'process.p2.get': "ataskaita su suma eurais ir planas, nuo ko pradėti",
-      'process.p3.get': "veikiantis sprendimas ir apmokyti žmonės",
+      'process.p3.get': "kas pirmadienį kiekvienas vadybininkas gauna 5–7 klientus ir laiškų juodraščius",
       'process.p4.get': "mėnesio ataskaita su rezultatais eurais",
       'faq.q11.q': "Ar sprendimai atitinka BDAR ir ES dirbtinio intelekto aktą?",
       'faq.q11.a': "Taip. Duomenis tvarkome ES serveriuose pagal duomenų tvarkymo sutartį. Pagal ES DI aktą mūsų sprendimai nėra didelės rizikos sistemos: jie analizuoja pardavimų duomenis ir ruošia juodraščius, o galutinį sprendimą visada priima Jūsų žmogus.",
@@ -71,7 +71,7 @@
       'start.s2.b': "Vienas darbuotojas iškelia duomenis iš Finvalda, Rivilė, Directo ar kitos sistemos – tai užtrunka kelias minutes.",
       'start.s3.t': "Analizė per savaitę",
       'start.s3.b': "Sąrašas: kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja eurais.",
-      'facts.label1c': "iki pirmo sąrašo su Jūsų duomenimis",
+      'facts.label1c': "iki pirmo sąrašo, kurį patikrinsite patys",
       'services.g1': "Pinigai, kuriuos prarandate",
       'services.g2': "Rankinis darbas, kuris valgo laiką",
       'honesty.title2': "Kam tai netinka",
@@ -86,7 +86,7 @@
       'hero.vid.cap': "Sistema randa klientus, kurie nustojo pirkti ar perka rečiau, ir vietas, kur nuteka marža. Parodo, kiek tai kainuoja, ir paruošia laiškus bei sprendimus.",
       'facts.unit1b': "sav.",
       'services.m1.title': "Klientai, kurie nustojo pirkti",
-      'services.m1.body': "Sistema kas savaitę peržiūri pardavimų istoriją ir parodo, kurie klientai nustojo pirkti ar perka vis rečiau, ir kiek tai kainuoja per metus. Primena ir tiems, kurie pirko tik kartą. Kiekvienam paruošia asmeninį laišką su jo prekėmis – vadybininkui lieka paspausti „Siųsti“.",
+      'services.m1.body': "Sistema kas savaitę peržiūri pardavimų istoriją ir parodo, kurie klientai nustojo pirkti ar perka vis rečiau, ir kiek tai kainuoja per metus. Primena ir tiems, kurie pirko tik kartą. Kas pirmadienį kiekvienas vadybininkas el. paštu gauna 5–7 klientus, kuriems verta paskambinti, su laiškų juodraščiais.",
       'services.m1.metric': "Žiūrėti demonstraciją",
       'services.m2.title': "Maržos nutekėjimas",
       'services.m2.body': "Sistema sutikrina kiekvieną pardavimą su savikaina ir sutartimis: kur nuolaida per didelė, kur kaina nepakelta po tiekėjo pabrangimo, kur prekė parduodama beveik be uždarbio. Gaunate sąrašą su suma eurais.",
@@ -117,7 +117,7 @@
       'facts.unit2': "€",
       'facts.label2': "pirmas pokalbis ir įvertinimas",
       'facts.upto': "iki",
-      'facts.label3': "diegimas, priežiūra – 125 €/mėn.",
+      'facts.label3': "diegimas; pirmas mėnuo nemokamai, toliau 125 €/mėn.",
       'honesty.title': "Ar jums tikrai reikia DI?",
       'honesty.body': "Ne kiekvienam verslui automatizavimas apsimoka, ir mes tai pasakome atvirai. Jei gaunate mažiau nei 30–50 užklausų per mėnesį, o rutininiai darbai atima mažiau nei valandą per dieną, DI sprendimas Jums greičiausiai bus brangi dekoracija. Taip ir pasakysime per pirmą pokalbį. Bet jei Jūsų žmonės kasdien perrašinėja duomenis iš laiškų, ruošia pasiūlymus ranka ar atsakinėja į tuos pačius klausimus, skaičiuokite toliau.",
       'services.title': "Ką darome",
@@ -193,7 +193,7 @@
       'process.p1.body': "Atvažiuojame arba susiskambiname. Išsiaiškiname, kaip parduodate, kokius duomenis turite ir kur dingsta daugiausia laiko.",
       'process.p1.meta': "30 min, nemokamai",
       'process.p2.title': "Analizė su Jūsų duomenimis",
-      'process.p2.body': "Iš pardavimų eksporto parodome, kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja – eurais. Jei nerasime bent 5 000 € per metus, analizė nemokama, o pradėjus diegimą 490 € įskaitome į kainą.",
+      'process.p2.body': "Iš pardavimų eksporto parodome, kurie klientai nutolo, kur nuteka marža ir kiek tai kainuoja – eurais. Sąskaitą išrašome tik tada, kai rezultatą patikrinate savo sistemoje; jei nerasime bent 5 000 € per metus – nemokate. Pradėjus diegimą 490 € įskaitome į kainą.",
       'process.p2.meta': "~1 sav., 490 €",
       'process.p3.title': "Diegimas",
       'process.p3.body': "Sprendimas dirba su duomenimis iš Jūsų esamų sistemų – dažniausiai pakanka reguliaraus eksporto. Į pačias sistemas nesikišame. Galutinį žodį visada turi Jūsų žmogus.",
@@ -209,7 +209,7 @@
       'why.c4.body': "Susitinkame Jūsų įmonėje, Vilniuje ar regionuose. Kalbame lietuvių, anglų ir rusų kalbomis.",
       'faq.title': "Dažniausi klausimai",
       'faq.q1.q': "Kiek kainuoja DI sprendimas?",
-      'faq.q1.a': "Pirmas žingsnis – analizė su Jūsų duomenimis už 490 €. Jei nerasime bent 5 000 € per metus prarandamų pinigų, ji nemokama, o pradėjus diegimą suma įskaitoma į kainą. Vieno proceso diegimas – nuo 1 500 €, priežiūra – 125 € per mėnesį už procesą.",
+      'faq.q1.a': "Pirmas žingsnis – analizė su Jūsų duomenimis už 490 €. Sąskaitą išrašome tik tada, kai rezultatą patikrinate savo sistemoje, o jei nerasime bent 5 000 € per metus prarandamų pinigų – nemokate. Pradėjus diegimą suma įskaitoma į kainą. Vieno proceso diegimas – nuo 1 500 €, pirmas priežiūros mėnuo nemokamas, toliau 125 € per mėnesį už procesą.",
       'faq.q2.q': "Ar DI supranta lietuviškai?",
       'faq.q2.a': "Taip. Šiuolaikiniai modeliai gerai supranta ir rašo lietuviškai. Kiekvieną sprendimą papildomai pritaikome Jūsų srities terminams ir prekių pavadinimams.",
       'faq.q3.q': "Ar mano įmonė gali gauti ES paramą?",
@@ -256,11 +256,11 @@
       'parama.fig2': "tinkamų išlaidų",
       'parama.fig3': "paraiškų priėmimas",
       'process.p4.title': "Priežiūra",
-      'process.p4.body': "Stebime, atnaujiname ir tobuliname pagal realų naudojimą. Kas mėnesį – ataskaita: kiek klientų sugrįžo, kiek pinigų atgauta ir kiek laiko sutaupyta.",
-      'process.p4.meta': "125 €/mėn. už procesą"
+      'process.p4.body': "Stebime, atnaujiname ir tobuliname pagal realų naudojimą. Pirmas mėnuo nemokamas. Kas mėnesį – ataskaita: kiek klientų sugrįžo, kiek pinigų atgauta ir kiek laiko sutaupyta.",
+      'process.p4.meta': "pirmas mėn. nemokamai, toliau 125 €/mėn."
     },
     en: {
-      'meta.title': "Procesaa — AI automation for manufacturers and wholesalers",
+      'meta.title': "Procesaa — sales analysis for wholesalers and manufacturers",
       'meta.description': "We show which clients stopped buying and where margin leaks, and help you win the money back. We also automate orders from email, quotes and documents.",
       'a11y.skip': "Skip to content",
       'nav.paslaugos': "Services",
@@ -268,7 +268,7 @@
       'nav.parama': "EU grant",
       'nav.kontaktai': "Contact",
       'nav.cta': "Book a call",
-      'hero.eyebrow': "AI SOLUTIONS FOR MANUFACTURERS AND WHOLESALERS",
+      'hero.eyebrow': "SALES ANALYSIS FOR WHOLESALERS AND MANUFACTURERS",
       'hero.h1': "We show which clients stopped buying – and help you win them back",
       'hero.lead': "The system goes through your sales history and shows which clients drifted away, who is buying less and where margin leaks – with the amount in euros. It prepares an email or another concrete next step for each of them.",
       'hero.cta1': "Book a call",
@@ -292,10 +292,10 @@
       'demo.caption': "Demo: a customer email is automatically turned into order lines with item codes, quantities and contract prices.",
       'nav.demo': "Demo",
       'hero.guar.t': "Analysis of your data – €490.",
-      'hero.guar.b': "If we don’t find at least €5,000 a year, you pay nothing.",
+      'hero.guar.b': "You pay only after checking the result in your own system – and if we don’t find at least €5,000 a year, you pay nothing.",
       'facts.label2c': "analysis: no €5,000 a year found – you pay nothing",
       'faq.q12.q': "How do you calculate the €5,000 guarantee?",
-      'faq.q12.a': "We add up what we find in your data: the yearly drop in purchases from lost and slowing clients compared with the previous 12 months, plus margin leaks. Every amount is tied to a specific client or item and to invoices, so you can check it yourself. If the total is under €5,000 a year, you don’t pay for the analysis. We don’t guarantee how much you will win back: that depends on what your team does with the list.",
+      'faq.q12.a': "We add up what we find in your data: the yearly drop in purchases from lost and slowing clients compared with the previous 12 months, plus margin leaks. Every amount is tied to a specific client or item and to invoices, so you check it in your own system. We invoice for the analysis only after you agree the result is correct; if the total is under €5,000 a year, you don’t pay. We don’t guarantee how much you will win back: that depends on what your team does with the list.",
       'start.g.t': "Analysis – €490",
       'start.g.b': "If we don’t find at least €5,000 a year in lost money, you pay nothing. If you go ahead, it is deducted from the price.",
       'services.sys': "Works with data from",
@@ -312,7 +312,7 @@
       'process.get': "You get:",
       'process.p1.get': "a clear answer on whether it pays off for you",
       'process.p2.get': "a report with the amount in euros and a plan for where to start",
-      'process.p3.get': "a working solution and a trained team",
+      'process.p3.get': "every Monday each sales rep gets 5–7 clients and draft messages",
       'process.p4.get': "a monthly report with results in euros",
       'faq.q11.q': "Do your solutions comply with GDPR and the EU AI Act?",
       'faq.q11.a': "Yes. We process data on servers in the EU under a data processing agreement. Under the EU AI Act our solutions are not high-risk systems: they analyse sales data and prepare drafts, and a person on your side always makes the final decision.",
@@ -323,7 +323,7 @@
       'start.s2.b': "One employee exports the data from Finvalda, Rivilė, Directo or another system – it takes a few minutes.",
       'start.s3.t': "Analysis within a week",
       'start.s3.b': "A list: which clients drifted away, where margin leaks and what it costs in euros.",
-      'facts.label1c': "to your first list, built on your data",
+      'facts.label1c': "to your first list, which you check yourself",
       'services.g1': "Money you are losing",
       'services.g2': "Manual work that eats your time",
       'honesty.title2': "Who this is not for",
@@ -338,7 +338,7 @@
       'hero.vid.cap': "The system finds clients who stopped buying or are buying less, and the places where margin leaks. It shows what that costs and drafts the emails and fixes.",
       'facts.unit1b': "week",
       'services.m1.title': "Clients who stopped buying",
-      'services.m1.body': "Every week the system goes through your sales history and shows which clients stopped buying or are buying less – and what it costs you per year. It follows up one-time buyers too. Each client gets a personal email with their usual items; your sales rep just hits Send.",
+      'services.m1.body': "Every week the system goes through your sales history and shows which clients stopped buying or are buying less – and what it costs you per year. It follows up one-time buyers too. Every Monday each sales rep gets 5–7 clients worth calling by email, with draft messages ready.",
       'services.m1.metric': "See the demo",
       'services.m2.title': "Margin leaks",
       'services.m2.body': "The system checks every sale against cost and contract terms: where a discount is too deep, where prices didn’t move after a supplier increase, where an item sells at almost no margin. You get a list with the amount in euros.",
@@ -369,7 +369,7 @@
       'facts.unit2': "€",
       'facts.label2': "first call and assessment",
       'facts.upto': "up to",
-      'facts.label3': "setup; maintenance €125/month",
+      'facts.label3': "setup; first month free, then €125/month",
       'honesty.title': "Do you actually need AI?",
       'honesty.body': "Automation doesn’t pay off for every business, and we say so plainly. If you get fewer than 30–50 inquiries a month and routine work takes less than an hour a day, an AI solution will most likely be an expensive decoration — and that is exactly what we’ll tell you on the first call. But if your people retype data from emails every day, prepare quotes by hand or answer the same questions over and over, keep reading.",
       'services.title': "What we do",
@@ -445,7 +445,7 @@
       'process.p1.body': "We come to you or call. We learn how you sell, what data you have and where most of the time goes.",
       'process.p1.meta': "30 min, free",
       'process.p2.title': "Analysis of your data",
-      'process.p2.body': "From a sales export we show which clients drifted away, where margin leaks and what it costs – in euros. If we don’t find at least €5,000 a year, the analysis is free; if you go ahead, the €490 is deducted from the price.",
+      'process.p2.body': "From a sales export we show which clients drifted away, where margin leaks and what it costs – in euros. We invoice only after you have checked the result in your own system; if we don’t find at least €5,000 a year, you pay nothing. If you go ahead, the €490 is deducted from the setup price.",
       'process.p2.meta': "~1 week, €490",
       'process.p3.title': "Rollout",
       'process.p3.body': "The solution works with data from your existing systems — a regular export is usually enough. We don’t touch the systems themselves. Your people always have the final word.",
@@ -461,7 +461,7 @@
       'why.c4.body': "We meet at your company, in Vilnius or in the regions. We speak Lithuanian, English and Russian.",
       'faq.title': "Frequently asked questions",
       'faq.q1.q': "How much does an AI solution cost?",
-      'faq.q1.a': "The first step is an analysis of your data for €490. If we don’t find at least €5,000 a year in lost money, it is free, and if you go ahead, it is deducted from the price. Setting up one process starts from €1,500; maintenance is €125 per month per process.",
+      'faq.q1.a': "The first step is an analysis of your data for €490. We invoice only after you have checked the result in your own system, and if we don’t find at least €5,000 a year in lost money, you pay nothing. If you go ahead, it is deducted from the price. Setting up one process starts from €1,500; the first month of maintenance is free, then €125 per month per process.",
       'faq.q2.q': "Does the AI understand Lithuanian?",
       'faq.q2.a': "Yes. Modern models read and write Lithuanian well. We additionally tune every solution to your industry’s terms and product names.",
       'faq.q3.q': "Can my company get the EU grant?",
@@ -508,8 +508,8 @@
       'parama.fig2': "of eligible costs",
       'parama.fig3': "application window",
       'process.p4.title': "Maintenance",
-      'process.p4.body': "We monitor, update and improve it based on real use. Every month you get a report: how many clients came back, how much money was recovered and how much time was saved.",
-      'process.p4.meta': "€125/mo per process"
+      'process.p4.body': "We monitor, update and improve it based on real use. The first month is free. Every month you get a report: how many clients came back, how much money was recovered and how much time was saved.",
+      'process.p4.meta': "first month free, then €125/mo"
     }
   };
 
@@ -887,7 +887,7 @@
 
     function maintenanceLabel(n) {
       var en = currentLang === 'en';
-      if (!n) return en ? 'from €125/mo' : 'nuo 125 €/mėn.';
+      if (!n) return en ? 'from €125/mo' : 'nuo 125 €/mėn.';
       return en ? '€' + formatNumber(n * 125) + '/mo' : formatNumber(n * 125) + ' €/mėn.';
     }
 
