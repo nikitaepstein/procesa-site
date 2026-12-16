@@ -2254,3 +2254,18 @@ section[id] {
 }
 .hero-guar b { color: var(--ink-900); font-weight: 650; }
 .loss__formula { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.5; color: var(--steel-600); word-break: break-word; }
+
+/* Illustrative example (replaces loss calculator) */
+.ex__list { display: grid; align-content: start; gap: 1rem; }
+.ex__list-title { font-size: 0.97rem; font-weight: 600; color: var(--ink-900); }
+.ex__rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-softer); }
+.ex__row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.95rem 0; border-bottom: 1px solid var(--line-softer); }
+.ex__who { display: grid; gap: 0.2rem; }
+.ex__who b { font-weight: 600; color: var(--ink-900); font-size: 0.98rem; }
+.ex__who > span { font-size: 0.9rem; color: var(--steel-700); }
+.ex__amt { font-family: var(--font-mono); font-size: 1.05rem; color: var(--ink-900); white-space: nowrap; }
+.ex__amt small { font-size: 0.78rem; color: var(--steel-500); margin-left: 0.15rem; }
+.ex__tag { font-style: normal; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; color: var(--accent-700); border: 1px solid currentColor; border-radius: 3px; padding: 0 0.3rem; margin-left: 0.4rem; vertical-align: 0.1em; }
+:root[data-theme="dark"] .ex__tag { color: var(--accent-500); }
+.ex__card-tag { font-family: var(--font-mono); font-size: 0.78rem; color: var(--steel-500); margin-bottom: 0.9rem; }
+.ex__sum { color: var(--steel-700); font-size: 0.9rem; margin: 1.1rem 0 0; }

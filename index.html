@@ -31,7 +31,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
 <link rel="preload" href="fonts/archivo-lat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Procesaa", "url": "https://procesaa.lt/", "legalName": "UAB „Polana“", "taxID": "303554869", "vatID": "LT100009493815", "email": "info@procesaa.lt", "telephone": "+37061676205", "address": {"@type": "PostalAddress", "streetAddress": "M. Mironaitės g. 12-12", "postalCode": "LT-04228", "addressLocality": "Vilnius", "addressCountry": "LT"}, "description": "Procesaa yra UAB „Polana“ prekės ženklas. Analizuojame didmeninės prekybos ir gamybos įmonių pardavimų duomenis: nutolę klientai, maržos nutekėjimas. Diegimas – 599 €: mokate tik patikrinę pirmą sąrašą. Toliau – 99 €/mėn.", "areaServed": "LT"}</script>
 </head>
 <body>
@@ -227,25 +227,27 @@
   <section class="section section--muted loss" id="nuostoliai">
     <div class="wrap">
       <header class="section-head reveal-on-scroll">
-        <h2 data-i18n="loss.title">Kiek kainuoja nutolę klientai?</h2>
-        <p class="section-lead" data-i18n="loss.lead">Įveskite savo skaičius. Tai apytikslis skaičiavimas, tikrą sumą parodome iš Jūsų duomenų.</p>
+        <h2 data-i18n="ex.title">Ką randame tipiniame didmenininke</h2>
+        <p class="section-lead" data-i18n="ex.lead">Pavyzdys: didmenininkas Vilniuje, apie 400 aktyvių klientų. Skaičiai pavyzdiniai – tikrus parodome iš Jūsų duomenų per savaitę.</p>
       </header>
       <div class="loss__grid reveal-on-scroll">
-        <div class="loss__inputs">
-          <label class="loss__field"><span class="loss__label"><span data-i18n="loss.f1">Aktyvūs klientai</span><output id="loss-o1">200</output></span>
-            <input type="range" id="loss-i1" min="20" max="2000" step="10" value="200"></label>
-          <label class="loss__field"><span class="loss__label"><span data-i18n="loss.f2">Vidutiniai kliento pirkimai per metus</span><output id="loss-o2">4 000 €</output></span>
-            <input type="range" id="loss-i2" min="500" max="50000" step="500" value="4000"></label>
-          <label class="loss__field"><span class="loss__label"><span data-i18n="loss.f3">Kiek klientų per metus nustoja pirkti</span><output id="loss-o3">10 %</output></span>
-            <input type="range" id="loss-i3" min="2" max="30" step="1" value="10"></label>
+        <div class="ex__list">
+          <p class="ex__list-title" data-i18n="ex.list.title">Toks sąrašas ateina vadybininkui</p>
+          <ul class="ex__rows">
+          <li class="ex__row"><span class="ex__who"><b data-i18n="ex.r1.n">Kavinė, Vilnius</b><span data-i18n="ex.r1.d">Pirko kas savaitę, 6 savaites – nieko</span></span><span class="ex__amt">≈ 7 800 €<small data-i18n="ex.peryear">/m.</small></span></li>
+          <li class="ex__row"><span class="ex__who"><b data-i18n="ex.r2.n">Viešbutis, Trakai</b><span data-i18n="ex.r2.d">Užsakymai sumažėjo nuo 4 iki 1 per mėnesį</span></span><span class="ex__amt">≈ 5 200 €<small data-i18n="ex.peryear">/m.</small></span></li>
+          <li class="ex__row"><span class="ex__who"><b data-i18n="ex.r3.n">Gamybos įmonė, Vilniaus r.</b><span data-i18n="ex.r3.d">Nebeperka pirštinių, kitas prekes perka</span></span><span class="ex__amt">≈ 2 900 €<small data-i18n="ex.peryear">/m.</small></span></li>
+          <li class="ex__row ex__row--margin"><span class="ex__who"><b><span data-i18n="ex.r4.n">Nitrilinės pirštinės M</span> <em class="ex__tag" data-i18n="ex.r4.tag">marža</em></b><span data-i18n="ex.r4.d">Tiekėjo kaina +12 %, 9 klientams kaina sena</span></span><span class="ex__amt">≈ 1 100 €<small data-i18n="ex.peryear">/m.</small></span></li>
+          </ul>
         </div>
-        <div class="loss__result" aria-live="polite">
-          <div class="loss__row"><span class="loss__k" data-i18n="loss.r1">Klientų per metus nutolsta</span><b class="loss__v" id="loss-n">20</b></div>
-          <div class="loss__row loss__row--hot"><span class="loss__k" data-i18n="loss.r2">Jie pirkdavo už</span><b class="loss__v" id="loss-eur">80 000 €</b></div>
-          <div class="loss__row"><span class="loss__k" data-i18n="loss.r3">Susigrąžinus kas penktą – papildomai per metus</span><b class="loss__v" id="loss-back">16 000 €</b></div>
-          <a href="#kontaktai" class="btn btn--primary" data-i18n="loss.cta">Patikrinti su mano duomenimis</a>
-          <p class="loss__formula" id="loss-formula"></p>
-          <p class="loss__note" data-i18n="loss.note">Prielaida: pavyksta susigrąžinti kas penktą nutolusį klientą. Skaičiavimas iliustracinis, maržos nutekėjimas čia neįskaičiuotas.</p>
+        <div class="loss__result">
+          <p class="ex__card-tag" data-i18n="ex.card.tag">Pavyzdys</p>
+          <div class="loss__row"><span class="loss__k" data-i18n="ex.k1">Klientai, kurie perka 40 % mažiau ar nustojo</span><b class="loss__v">23</b></div>
+          <div class="loss__row loss__row--hot"><span class="loss__k" data-i18n="ex.k2">Jų pirkimų sumažėjimas per metus</span><b class="loss__v">≈ 46 000 €</b></div>
+          <div class="loss__row"><span class="loss__k" data-i18n="ex.k3">Prekės, parduodamos sena kaina po brangimo</span><b class="loss__v">14 · ≈ 3 900 €</b></div>
+          <div class="loss__row"><span class="loss__k" data-i18n="ex.k4">Sprendimo kaina per metus</span><b class="loss__v">≈ 1 800 €</b></div>
+          <p class="loss__note ex__sum" data-i18n="ex.sum">Vien maržos pataisymai padengia metų kainą du kartus. Klientai atsiperka, jei susigrąžinate maždaug 5 iš 23 (esant ~20 % maržai).</p>
+          <a href="#kontaktai" class="btn btn--primary" data-i18n="ex.cta">Patikrinti su mano duomenimis</a>
         </div>
       </div>
     </div>
@@ -638,6 +640,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=7" defer></script>
+<script src="script.js?v=8" defer></script>
 </body>
 </html>
