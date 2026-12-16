@@ -287,13 +287,8 @@ section[id] {
   align-items: center;
   gap: 0.6rem;
 }
-.wordmark::before {
-  content: "";
-  width: 9px;
-  height: 9px;
-  background: var(--accent-500);
-  border-radius: 1px;
-}
+.logo-mark { height: 1.75em; width: auto; flex-shrink: 0; display: block; }
+.wordmark--sm .logo-mark { height: 1.6em; }
 .main-nav ul {
   display: flex;
   gap: 1.75rem;
